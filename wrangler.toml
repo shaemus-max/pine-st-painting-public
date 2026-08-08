@@ -1,0 +1,39 @@
+# Cloudflare Pages configuration for pinest-painting-site.
+#
+# This is a DIRECT UPLOAD project (Git Provider: No) — Cloudflare does not build
+# it. The build runs locally and `wrangler pages deploy` uploads dist/.
+#
+# IMPORTANT — production vs preview is NOT configured here.
+# Cloudflare derives it from the branch a deployment is attached to: it is a
+# production deployment when the branch matches the project's production branch,
+# and a preview deployment otherwise. No wrangler.toml key overrides this.
+#
+# This project's production branch is `production` (NOT `main`). Deploying from
+# the local git branch name would attach to `main` and silently publish to a
+# preview URL, leaving www.pinestpainting.com untouched.
+#
+# So always deploy with:
+#
+#     npm run deploy
+#
+# which pins `wrangler pages deploy dist --branch=production` (see package.json).
+# Verify afterwards with:
+#
+#     npx wrangler pages deployment list --project-name=pinest-painting-site
+#
+# and confirm the newest row reads Environment=Production.
+
+name = "pinest-painting-site"
+
+# Vite writes the client build here, then scripts/prerender.mjs adds the 42
+# prerendered route files plus 404.html into the same tree. Deploy only after
+# `npm run build`, never after a bare `vite build` — that skips prerendering.
+pages_build_output_dir = "./dist"
+
+# Governs Workers runtime semantics for Pages Functions. There is no functions/
+# directory today; the pinned date keeps behaviour stable if one is added later.
+#
+# Must not be newer than the date the installed workerd binary supports, or
+# `wrangler pages dev` fails to boot with "This Worker requires compatibility
+# date X, but the newest date supported by this server binary is Y".
+compatibility_date = "2026-08-06"

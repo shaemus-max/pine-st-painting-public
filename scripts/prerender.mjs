@@ -67,18 +67,21 @@ if (missing.length) {
 const STRIP_DEFAULTS =
   /[ \t]*<!--seo-default-start-->[\s\S]*?<!--seo-default-end-->\n?/;
 
-function emit(route, outFile) {
+/** Render one route and splice it into the built client template. */
+function renderPage(route) {
   const { html, head } = render(route);
 
   if (!head.includes("<title")) {
     console.warn(`  !  ${route} produced no <title> — missing an <SEO> tag?`);
   }
 
-  const page = template
+  return template
     .replace(STRIP_DEFAULTS, "")
     .replace("<!--app-head-->", head)
     .replace('<div id="root"></div>', `<div id="root">${html}</div>`);
+}
 
+function writePage(outFile, page) {
   const outPath = path.join(distDir, outFile);
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(outPath, page);
@@ -86,18 +89,42 @@ function emit(route, outFile) {
 }
 
 let bytes = 0;
+let files = 0;
+
 for (const route of routes) {
-  const outFile =
-    route === "/" ? "index.html" : path.join(route.slice(1), "index.html");
-  bytes += emit(route, outFile);
-  console.log(`  ${route.padEnd(46)} -> dist/${outFile}`);
+  const page = renderPage(route);
+
+  if (route === "/") {
+    bytes += writePage("index.html", page);
+    files += 1;
+    console.log(`  ${route.padEnd(42)} -> dist/index.html`);
+    continue;
+  }
+
+  const slug = route.slice(1);
+
+  // Two copies of the same render, because Cloudflare Pages resolves an asset
+  // path by trying, in order: an exact file match, then `<path>.html`, then a
+  // `<path>/index.html` directory index — and the directory index case is
+  // served via a 308 redirect to the trailing-slash URL.
+  //
+  // Sitemap <loc> values and our canonical tags both use the non-trailing-slash
+  // form, so writing `<path>.html` lets Pages answer those URLs with a direct
+  // 200 and no redirect hop. The directory copy stays so the trailing-slash
+  // variant is prerendered too rather than falling through to the SPA shell.
+  // Both carry the same canonical, so the pair consolidates cleanly.
+  bytes += writePage(`${slug}.html`, page);
+  bytes += writePage(path.join(slug, "index.html"), page);
+  files += 2;
+  console.log(`  ${route.padEnd(42)} -> dist/${slug}.html  +  dist/${slug}/index.html`);
 }
 
 // A dedicated 404 shell. Cloudflare Pages serves the nearest 404.html for
 // unmatched requests, giving a real 404 status instead of a soft 200.
-bytes += emit("/__not-found__", "404.html");
-console.log(`  ${"(404 shell)".padEnd(46)} -> dist/404.html`);
+bytes += writePage("404.html", renderPage("/__not-found__"));
+files += 1;
+console.log(`  ${"(404 shell)".padEnd(42)} -> dist/404.html`);
 
 console.log(
-  `\n${routes.length + 1} files written, ${(bytes / 1024 / 1024).toFixed(1)} MB total.`,
+  `\n${files} files written for ${routes.length} routes, ${(bytes / 1024 / 1024).toFixed(1)} MB total.`,
 );
