@@ -17,6 +17,7 @@ import {
 import Autoplay from "embla-carousel-autoplay";
 import { SEO } from "@/seo/SEO";
 import { imgAttrs, SIZES } from "@/lib/images";
+import { LazyIframe } from "@/components/LazyIframe";
 
 const Index = () => {
   const autoplayPlugin = useRef(
@@ -141,15 +142,12 @@ const Index = () => {
       {/* Live Reviews Widget */}
       <section className="py-24 bg-card border-y border-border">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <iframe
+          <LazyIframe
             title="Customer reviews for Pine St. Painting"
-            loading="lazy"
             className="lc_reviews_widget"
             src="https://reputationhub.site/reputation/widgets/review_widget/YABGk2rDOh7nDOEG9EYQ?widgetId=6a5ba7372c90db1e4f0aba5d"
-            frameBorder="0"
-            scrolling="no"
-            style={{ minWidth: "100%", width: "100%" }}
-          ></iframe>
+            style={{ minWidth: "100%", width: "100%", minHeight: "420px" }}
+          />
         </div>
       </section>
 
