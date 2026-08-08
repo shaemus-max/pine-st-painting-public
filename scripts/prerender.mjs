@@ -22,7 +22,34 @@ if (!fs.existsSync(templatePath)) {
   process.exit(1);
 }
 
-const template = fs.readFileSync(templatePath, "utf8");
+let template = fs.readFileSync(templatePath, "utf8");
+
+// ---------------------------------------------------------------------------
+// Inline the stylesheet
+// ---------------------------------------------------------------------------
+// Vite emits a single ~17 KB stylesheet and links it from <head>, which makes it
+// render-blocking: on a throttled mobile connection nothing paints until that
+// extra request completes, and it competes for bandwidth with the JS bundle and
+// the fonts. The whole file is small enough to inline, which removes a round
+// trip from the critical path entirely.
+//
+// The trade-off is that the CSS is no longer separately cacheable across pages.
+// That is the right call here because HTML is served must-revalidate while the
+// stylesheet is content-hashed and immutable, so first paint matters more than
+// the repeat-visit saving.
+const cssLink = template.match(
+  /\s*<link rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)"[^>]*>/,
+);
+if (cssLink) {
+  const cssPath = path.join(distDir, cssLink[1]);
+  const css = fs.readFileSync(cssPath, "utf8");
+  template = template.replace(cssLink[0], `\n    <style>${css}</style>`);
+  console.log(
+    `  inlined ${cssLink[1]} (${(css.length / 1024).toFixed(1)} KB) — no longer render-blocking\n`,
+  );
+} else {
+  console.warn("  !  no stylesheet link found to inline\n");
+}
 const { render, routeData } = await import(
   path.join(root, "dist-ssr", "entry-server.js")
 );
