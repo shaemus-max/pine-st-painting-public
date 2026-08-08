@@ -1,5 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
+import { imgAttrs, SIZES } from "@/lib/images";
 import {
   DEFAULT_DESCRIPTION,
   DEFAULT_OG_IMAGE,
@@ -25,6 +26,8 @@ export interface SEOProps {
   image?: string;
   type?: "website" | "article";
   noindex?: boolean;
+  /** `sizes` for the hero preload; must match the hero <img>. */
+  imageSizes?: string;
   /** One or more JSON-LD nodes, baked into the prerendered HTML at build time. */
   jsonLd?: object | object[];
 }
@@ -44,6 +47,7 @@ export function SEO({
   image = DEFAULT_OG_IMAGE,
   type = "website",
   noindex = false,
+  imageSizes = SIZES.full,
   jsonLd,
 }: SEOProps) {
   const { pathname } = useLocation();
@@ -51,6 +55,7 @@ export function SEO({
   // Images are served from our own domain as root-relative paths, but og:image
   // and twitter:image must be absolute for scrapers to resolve them.
   const imageUrl = absoluteUrl(image);
+  const heroAttrs = imgAttrs(image, imageSizes) as { srcSet?: string };
   const ldBlocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
   return (
@@ -60,11 +65,22 @@ export function SEO({
       <link rel="canonical" href={canonical} />
 
       {/* Each page passes its hero image as `image`, and that hero is the LCP
-          element on essentially every route. Preloading it lets the fetch start
-          from the HTML rather than waiting on the React bundle to render the
-          <img>. Same-origin relative path so it matches the img src exactly. */}
-      {image.startsWith("/") && (
-        <link rel="preload" as="image" href={image} fetchPriority="high" />
+          element on essentially every route. Preloading starts the fetch from
+          the HTML instead of waiting on the React bundle.
+
+          imageSrcSet/imageSizes must mirror the <img> exactly. Without them the
+          preload fetches the full-width file while the img's srcset picks a
+          smaller variant — the browser then downloads both, wasting the larger
+          one and pushing LCP out until the second request finishes. */}
+      {image.startsWith("/") && heroAttrs.srcSet && (
+        <link
+          rel="preload"
+          as="image"
+          href={image}
+          imageSrcSet={heroAttrs.srcSet}
+          imageSizes={imageSizes}
+          fetchPriority="high"
+        />
       )}
       <meta
         name="robots"
