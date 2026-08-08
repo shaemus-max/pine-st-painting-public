@@ -162,27 +162,27 @@ export default function Interior() {
         steps={[
           {
             title: "Setup",
-            description: "Your furniture and décor are placed in the center of the room, covered with new plastic, and all flooring is protected with drop cloths.",
+            description: "We agree which rooms come out of use and in what order, so you still have a working house. Beds and bookcases are moved to the centre and sheeted, and floors are covered.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
           },
           {
             title: "Preparation",
-            description: "We will fill cracks and holes in ceilings and walls, seal stains, and scuff-sand surfaces to ensure perfect adhesion.",
+            description: "Nail pops are refastened and filler is sanded flat. Any patch or bare spot is spot-primed so it doesn't flash through the topcoat.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
           },
           {
             title: "Painting",
-            description: "Any repaired areas are primed, then premium-quality paint is applied to create a uniform, flawless finish.",
+            description: "Ceilings are done first, then walls, then trim, which keeps the cut lines clean. Two coats are standard unless the colour change calls for more.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
           },
           {
             title: "Clean Up",
-            description: "We treat your home just like it is our own. We remove all materials and sweep/vacuum the floors, returning furniture to its original place.",
+            description: "Switch plates and hardware go back on once the last coat has set. Tape, liner and empty tins leave with us the same day.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
           },
           {
             title: "Inspection",
-            description: "After our own inspection, we will invite you on a detailed walk-through of our work to ensure it meets your expectations.",
+            description: <>We check the cut lines and corners ourselves, then go through each room with you. Trim and built-ins can be taken further with <Link to="/services/fine-finish" className="text-primary hover:underline">fine finish work</Link> if you want that level of detail.</>,
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
           }
         ]}

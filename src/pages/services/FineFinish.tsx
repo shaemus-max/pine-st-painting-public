@@ -170,27 +170,27 @@ export default function Detailing() {
         steps={[
           {
             title: "Setup",
-            description: "Surrounding areas are meticulously masked and protected to ensure zero overspray or drips on adjacent surfaces.",
+            description: "Rooms are cleared further than a normal repaint needs, because dust is what ruins a smooth finish. Doorways are sealed off and extraction is set up before any coating starts.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
           },
           {
             title: "Preparation",
-            description: "Intricate details are hand-sanded. We fill fine cracks, wood grain, and imperfections to create an ultra-smooth foundation.",
+            description: "Old build-up is sanded flat and dents are filled with a hard-setting compound. Profiles are worked by hand so the mouldings read crisp again.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
           },
           {
             title: "Painting",
-            description: "Using specialized spray equipment or fine-bristle brushes, we apply leveling enamels for a flawless, factory-like finish.",
+            description: "Material is sprayed or laid off with a fine brush depending on the profile, in thin coats. Between coats the whole run is denibbed so the surface stays flat to the touch.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
           },
           {
             title: "Clean Up",
-            description: "All masking is carefully removed. We ensure the detailed areas and surrounding spaces are completely pristine.",
+            description: "Masking is pulled while the paint is still at the right stage to part cleanly. Sheeting and equipment go out the same day the last coat is applied.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
           },
           {
             title: "Inspection",
-            description: "We review the finish under critical lighting to ensure every line is crisp and every surface is perfectly smooth.",
+            description: <>We check the work at a low angle under a strong light, which shows anything head-on daylight hides. Kitchen doors and drawer fronts are handled the same way under <Link to="/services/cabinetry" className="text-primary hover:underline">cabinet refinishing</Link>.</>,
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
           }
         ]}

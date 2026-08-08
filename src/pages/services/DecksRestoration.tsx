@@ -172,27 +172,27 @@ export default function Decks() {
         steps={[
           {
             title: "Setup & Cleaning",
-            description: "Surrounding landscaping is protected. The deck is thoroughly power washed and treated with specialized cleaners to remove dirt, mildew, and old finishes.",
+            description: "Furniture and planters are lifted clear and the planting around the deck is covered before any water is used. Loose boards and fixings are checked while everything is still dry.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
           },
           {
             title: "Preparation",
-            description: "Once dry, we scrape loose material, sand rough areas, and replace any severely damaged boards. We ensure the wood is perfectly prepped to absorb the finish.",
+            description: "Grey, worn fibre is cleaned off with a wood-safe stripper rather than a harsh caustic. Once the boards are dry they are sanded so the finish can soak in instead of sitting on top.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
           },
           {
             title: "Staining & Sealing",
-            description: "We apply premium, deep-penetrating stains or high-build solid coatings tailored to your wood type, providing ultimate UV and moisture protection.",
+            description: "Stain is worked along the length of each board and the excess is wiped back before it goes tacky. Cut ends and end grain get an extra pass, since that is where a deck fails first.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
           },
           {
             title: "Clean Up",
-            description: "All equipment and protective coverings are removed. We ensure your yard and landscaping are left exactly as we found them.",
+            description: "Dust is vacuumed out from between the boards rather than blown around the garden. Furniture goes back once the finish is hard enough not to mark.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
           },
           {
             title: "Inspection",
-            description: "We review the finished deck with you, providing maintenance tips to ensure your new finish lasts as long as possible.",
+            description: <>We check the deck underfoot, along the rails and around the posts. Siding and trim are covered under <Link to="/services/exterior" className="text-primary hover:underline">exterior painting</Link> if the whole outside needs doing at once.</>,
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
           }
         ]}

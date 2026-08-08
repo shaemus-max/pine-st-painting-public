@@ -326,27 +326,27 @@ const Index = () => {
         steps={[
           {
             title: "Setup",
-            description: "Your furniture and décor are carefully protected, and all flooring is covered with premium drop cloths. For exteriors, areas are power washed or hand washed.",
+            description: "Furniture is moved back and covered, and floors are protected with drop cloths before anything else begins. Exterior surfaces are washed down and given time to dry.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
           },
           {
             title: "Preparation",
-            description: "We fill cracks, seal stains, and scuff-sand surfaces for interiors. For exteriors, we scrape loose paint and caulk gaps to prevent water intrusion.",
+            description: "Cracks are filled, stains are sealed so they don't bleed through, and surfaces are scuff-sanded. Outside, loose paint is scraped back and open joints are caulked.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
           },
           {
             title: "Painting",
-            description: "Repaired areas are primed before premium-quality paint is applied, creating a uniform, flawless finish that elevates your space.",
+            description: "Repairs are primed first, then premium paint is applied in even coats. We stick to the conditions each product needs so the finish cures the way it should.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
           },
           {
             title: "Clean Up",
-            description: "We treat your home with the utmost respect, leaving everything exactly as we found it. We pay close attention to doing a thorough job cleaning the work area.",
+            description: "The work area is tidied at the end of every day, not just at the end of the job. Furniture and fixtures go back where they started.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
           },
           {
             title: "Inspection",
-            description: "After our own quality check, we invite you on a detailed walk-through of our work to ensure it meets your highest expectations.",
+            description: <>We run our own check before you see anything, then walk the finished work with you. It is the same five steps on every job, in every <Link to="/areas" className="text-primary hover:underline">area we serve</Link>.</>,
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
           }
         ]}

@@ -172,27 +172,27 @@ export default function Cabinets() {
         steps={[
           {
             title: "Setup & Removal",
-            description: "Doors and drawer fronts are removed and taken to our shop. The kitchen is thoroughly masked off to create a sealed spray environment.",
+            description: <>Every door, drawer front and hinge is numbered before it comes off, so the kitchen goes back exactly as it was. Where the schedule allows, the components come to <Link to="/spray-studio" className="text-primary hover:underline">our spray studio</Link> so the dust and smell stay out of your house.</>,
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
           },
           {
             title: "Preparation",
-            description: "All surfaces are degreased, de-glossed, and sanded. Wood grain and imperfections are filled for a perfectly smooth base.",
+            description: "Cooking grease is cut back with a degreaser before anything is sanded, otherwise sanding drives it in deeper. Faces are then scuffed to an even matte and sealed with a bonding primer.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
           },
           {
             title: "Painting",
-            description: "We apply a high-adhesion bonding primer followed by multiple coats of ultra-durable, leveling cabinet enamel using fine-finish sprayers.",
+            description: "Coats are sprayed with proper flash-off between them to build a hard, washable film. Frames are cut in on site to match, so the whole kitchen reads as one finish.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
           },
           {
             title: "Reassembly",
-            description: "Once cured, doors and drawers are carefully transported back, reinstalled, and new hardware is fitted if requested.",
+            description: "Doors go back on their own hinges in their own openings, then each one is adjusted so the gaps sit even. Soft-close mechanisms are reset and tested.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
           },
           {
             title: "Inspection",
-            description: "We perform a final alignment of all doors and drawers, ensuring smooth operation and a flawless visual finish.",
+            description: "We open and close every door with you and check the edges where fingers actually land. You get the cure times in writing, since a new kitchen finish hardens over a couple of weeks.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
           }
         ]}

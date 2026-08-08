@@ -1,8 +1,10 @@
 import { motion } from "framer-motion";
+import type { ReactNode } from "react";
 
 interface ProcessStep {
   title: string;
-  description: string;
+  /** ReactNode so step copy can carry inline <Link>s to related pages. */
+  description: ReactNode;
   image: string;
 }
 

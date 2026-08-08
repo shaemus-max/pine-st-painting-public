@@ -172,27 +172,27 @@ export default function Commercial() {
         steps={[
           {
             title: "Consultation & Planning",
-            description: "We work closely with you to understand your brand's aesthetic and schedule, ensuring our work aligns perfectly with your business needs.",
+            description: <>We meet on site and agree the phasing, so you know which areas close and when. Most of this work runs evenings or weekends, and either can be quoted at <Link to="/contact" className="text-primary hover:underline">a site visit</Link>.</>,
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
           },
           {
             title: "Setup & Protection",
-            description: "All inventory, office equipment, and flooring are meticulously protected. We establish a clean, safe work zone before beginning any work.",
+            description: "Stock and equipment are sheeted and the work zone is closed off with its own access route. Signage, exits and fire equipment stay visible throughout.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
           },
           {
             title: "Execution",
-            description: "Our skilled team applies premium commercial-grade coatings with precision, ensuring a flawless and highly durable finish.",
+            description: "Coatings are chosen for the environment, whether that means scrubbable, low odour or a fast return to service. Crews work section by section so each area is finished and usable before the next opens.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
           },
           {
             title: "Site Restoration",
-            description: "We conduct a thorough cleanup, removing all materials and protective coverings, so your space is immediately ready for business.",
+            description: "Protection is taken down overnight rather than left up through trading hours. Floors are left clean enough that your staff can open without touching anything.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
           },
           {
             title: "Final Walkthrough",
-            description: "We review the completed project with your management team to guarantee our work meets your uncompromising standards.",
+            description: "We sign off area by area with your manager and note anything outstanding with a date against it. Leftover paint is labelled with the batch numbers for future touch-ups.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
           }
         ]}

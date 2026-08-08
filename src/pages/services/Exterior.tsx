@@ -174,27 +174,27 @@ export default function Exterior() {
         steps={[
           {
             title: "Setup",
-            description: "Areas to be painted are either power washed or hand washed to remove dirt and mildew. Landscaping is carefully protected.",
+            description: "Work is booked around the forecast, since siding needs dry surfaces and a mild overnight temperature. Gardens are covered and light fixtures are unclipped rather than painted around.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
           },
           {
             title: "Preparation",
-            description: "We scrape off loose paint and scuff-sand glossy areas. We then caulk previously caulked gaps to prevent water intrusion.",
+            description: "Chalky and failing paint is washed off and scraped back to a sound edge. Bare wood is sanded, and gaps and end grain are caulked before anything is coated.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
           },
           {
             title: "Painting",
-            description: "The repaired areas are primed before premium-quality, weather-resistant paint is applied to your home's exterior, creating a uniform finish.",
+            description: "Primer goes on the same day a surface is opened up so nothing sits exposed overnight. We follow the shade around the house to keep a wet edge and avoid lap marks.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
           },
           {
             title: "Clean Up",
-            description: "We clean up daily and upon completion. All materials are removed, and we ensure your property is left spotless.",
+            description: "Ladders and drop sheets come down as each side is finished rather than stacking up until the end. Beds are uncovered and fixtures are refitted.",
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
           },
           {
             title: "Inspection",
-            description: "After our own thorough inspection, we invite you on a detailed walk-through of the exterior to ensure complete satisfaction.",
+            description: <>We walk the outside with you from the street and again up close. Exposed spots like <Link to="/areas/wasaga-beach" className="text-primary hover:underline">Wasaga Beach</Link> take more sun and wind, so the coating is specified to match.</>,
             image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
           }
         ]}
