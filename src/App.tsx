@@ -46,6 +46,8 @@ export const AppShell = () => (
   <>
     <ScrollRestoration />
     <GlobalSEO />
+    <Toaster />
+    <Sonner />
     <div className="min-h-screen flex flex-col font-sans">
       <PromoBanner />
       <Navbar />
@@ -76,6 +78,7 @@ export const AppShell = () => (
       </main>
       <Footer />
     </div>
+    <ScrollToTop />
   </>
 );
 
@@ -83,11 +86,8 @@ const App = () => (
   <HelmetProvider>
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <Toaster />
-        <Sonner />
         <BrowserRouter>
           <AppShell />
-          <ScrollToTop />
         </BrowserRouter>
       </TooltipProvider>
     </QueryClientProvider>

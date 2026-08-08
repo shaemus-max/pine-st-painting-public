@@ -12,6 +12,7 @@ import {
 import Autoplay from "embla-carousel-autoplay";
 import { TrustBanner } from "@/components/TrustBanner";
 import { SEO } from "@/seo/SEO";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 const services = [
   {
@@ -82,6 +83,7 @@ export default function Services() {
           <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/70 z-10" />
           <img loading="eager" fetchPriority="high"
             src="/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp"
+            {...imgAttrs("/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp", SIZES.full)}
             alt="Premium painting services"
             className="w-full h-full object-cover"
           />
@@ -139,6 +141,7 @@ export default function Services() {
                   >
                     <img loading="lazy"
                       src={service.image}
+                      {...imgAttrs(service.image, SIZES.card)}
                       alt={service.title}
                       className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                     />

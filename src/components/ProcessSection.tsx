@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import type { ReactNode } from "react";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 interface ProcessStep {
   title: string;
@@ -55,6 +56,7 @@ export function ProcessSection({
               <div className="aspect-[16/9] overflow-hidden relative">
                 <img loading="lazy"
                   src={step.image}
+                  {...imgAttrs(step.image, SIZES.card)}
                   alt={step.title}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />

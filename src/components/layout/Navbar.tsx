@@ -11,6 +11,7 @@ import {
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu";
 import { cn } from "@/lib/utils";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 const servicesList = [
   { title: "Interior Painting", href: "/services/interior", description: "Flawless finishes for walls, ceilings, and trim." },
@@ -82,6 +83,7 @@ export const Navbar = () => {
             <Link to="/" className="flex items-center relative group">
               <img loading="lazy"
                 src="/images/a6bfeed4-22d4-43f7-a750-35c409be9ae7.webp"
+                {...imgAttrs("/images/a6bfeed4-22d4-43f7-a750-35c409be9ae7.webp", SIZES.logo)}
                 alt="Pine St. Painting"
                 className="relative z-10 h-20 md:h-28 w-auto object-contain"
                 style={{ filter: "brightness(0) invert(1)" }}

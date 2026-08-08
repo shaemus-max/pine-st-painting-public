@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 export const Footer = () => {
   return (
@@ -37,6 +38,7 @@ export const Footer = () => {
             <Link to="/" className="flex items-center mb-6 relative inline-block">
               <img loading="lazy"
                 src="/images/a6bfeed4-22d4-43f7-a750-35c409be9ae7.webp"
+                {...imgAttrs("/images/a6bfeed4-22d4-43f7-a750-35c409be9ae7.webp", SIZES.logo)}
                 alt="Pine St. Painting"
                 className="relative z-10 h-24 w-auto object-contain"
                 style={{ filter: "brightness(0) invert(1)" }}

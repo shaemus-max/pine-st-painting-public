@@ -16,6 +16,7 @@ import {
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { SEO } from "@/seo/SEO";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 const Index = () => {
   const autoplayPlugin = useRef(
@@ -62,6 +63,7 @@ const Index = () => {
           >
             <img loading="eager" fetchPriority="high"
               src="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp"
+            {...imgAttrs("/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp", SIZES.full)}
               alt="Luxury interior painting"
               className="w-full h-full object-cover"
             />
@@ -127,6 +129,7 @@ const Index = () => {
               <div className="absolute inset-0 bg-primary/20 translate-x-4 translate-y-4 -z-10" />
               <img loading="lazy"
                 src="/images/ec3931bb-37de-46ca-bac5-067e722d5bd2.webp"
+                      {...imgAttrs("/images/ec3931bb-37de-46ca-bac5-067e722d5bd2.webp", SIZES.card)}
                 alt="Jacob, Owner of Pine St. Painting"
                 className="w-full h-full object-cover object-top shadow-2xl"
               />
@@ -140,6 +143,7 @@ const Index = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <iframe
             title="Customer reviews for Pine St. Painting"
+            loading="lazy"
             className="lc_reviews_widget"
             src="https://reputationhub.site/reputation/widgets/review_widget/YABGk2rDOh7nDOEG9EYQ?widgetId=6a5ba7372c90db1e4f0aba5d"
             frameBorder="0"
@@ -177,6 +181,7 @@ const Index = () => {
                 >
                   <img loading="lazy"
                     src="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp"
+                      {...imgAttrs("/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp", SIZES.card)}
                     alt="Interior Painting"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -201,6 +206,7 @@ const Index = () => {
                 >
                   <img loading="lazy"
                     src="/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp"
+                      {...imgAttrs("/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp", SIZES.card)}
                     alt="Exterior Painting"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -225,6 +231,7 @@ const Index = () => {
                 >
                   <img loading="lazy"
                     src="/images/803563e4-7ea3-41da-866c-7f0531b3ea65.webp"
+                      {...imgAttrs("/images/803563e4-7ea3-41da-866c-7f0531b3ea65.webp", SIZES.card)}
                     alt="Fine Finish Painting"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -249,6 +256,7 @@ const Index = () => {
                 >
                   <img loading="lazy"
                     src="/images/91151031-e842-4741-a707-1ff4beae84eb.webp"
+                      {...imgAttrs("/images/91151031-e842-4741-a707-1ff4beae84eb.webp", SIZES.card)}
                     alt="Cabinet Refinishing"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -273,6 +281,7 @@ const Index = () => {
                 >
                   <img loading="lazy"
                     src="/images/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.webp"
+                      {...imgAttrs("/images/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.webp", SIZES.card)}
                     alt="Deck Staining/Painting"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -297,6 +306,7 @@ const Index = () => {
                 >
                   <img loading="lazy"
                     src="/images/b5125b98-579b-4cd1-bbdd-dbccbe16e4f7.webp"
+                      {...imgAttrs("/images/b5125b98-579b-4cd1-bbdd-dbccbe16e4f7.webp", SIZES.card)}
                     alt="Commercial & Specialty Projects"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />

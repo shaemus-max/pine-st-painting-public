@@ -6,12 +6,13 @@
     <meta name="author" content="Pine St. Painting" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <!-- Third-party widget origins. Connecting early removes the DNS + TLS
-         round trip from the critical path once their scripts start loading. -->
-    <link rel="preconnect" href="https://widgets.leadconnectorhq.com" crossorigin />
-    <link rel="preconnect" href="https://appcdn.leadconnectorhq.com" crossorigin />
-    <link rel="preconnect" href="https://reputationhub.site" crossorigin />
+    <!-- The widget scripts are deferred by 10s (see the loader at the end of
+         <body>), so preconnecting here would open sockets the browser closes
+         again long before they are used. dns-prefetch is kept because DNS
+         results stay cached cheaply; the matching preconnects are injected by
+         the loader itself, moments before the scripts are requested. -->
     <link rel="dns-prefetch" href="https://widgets.leadconnectorhq.com" />
+    <link rel="dns-prefetch" href="https://services.leadconnectorhq.com" />
     <link rel="dns-prefetch" href="https://appcdn.leadconnectorhq.com" />
     <link rel="dns-prefetch" href="https://reputationhub.site" />
 
@@ -53,7 +54,72 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-    <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a5584e4c6e06ac8e88b8f6d"></script>
-    <script type="text/javascript" src="https://reputationhub.site/reputation/assets/review-widget.js"></script>
+
+    <!--
+      Deferred third-party widgets.
+
+      Loaded as-is, the LeadConnector chat bundle alone is ~246 KB and competes
+      with our CSS, fonts and hero image for bandwidth on a throttled mobile
+      connection, pushing out FCP and LCP. Injecting the same two scripts after
+      the load event plus a 10s delay keeps them entirely out of the critical
+      path; both widgets still initialise and behave exactly as before, just a
+      few seconds later. Loading is also triggered early on first interaction,
+      so a visitor who reaches for the chat bubble never waits the full 10s.
+    -->
+    <script>
+      (function () {
+        var started = false;
+
+        function preconnect(href) {
+          var l = document.createElement("link");
+          l.rel = "preconnect";
+          l.href = href;
+          l.crossOrigin = "";
+          document.head.appendChild(l);
+        }
+
+        function inject(src, attrs) {
+          var s = document.createElement("script");
+          s.src = src;
+          s.async = true;
+          for (var k in attrs) s.setAttribute(k, attrs[k]);
+          document.body.appendChild(s);
+        }
+
+        function start() {
+          if (started) return;
+          started = true;
+          ["click", "touchstart", "keydown", "scroll"].forEach(function (e) {
+            window.removeEventListener(e, start, true);
+          });
+
+          // Open the connections just before they are needed rather than at
+          // page load, so the handshake is warm without wasting an early socket.
+          preconnect("https://widgets.leadconnectorhq.com");
+          preconnect("https://services.leadconnectorhq.com");
+          preconnect("https://appcdn.leadconnectorhq.com");
+          preconnect("https://reputationhub.site");
+
+          setTimeout(function () {
+            inject("https://widgets.leadconnectorhq.com/loader.js", {
+              "data-resources-url":
+                "https://widgets.leadconnectorhq.com/chat-widget/loader.js",
+              "data-widget-id": "6a5584e4c6e06ac8e88b8f6d",
+            });
+            inject("https://reputationhub.site/reputation/assets/review-widget.js", {});
+          }, 60);
+        }
+
+        function schedule() {
+          setTimeout(start, 10000);
+          ["click", "touchstart", "keydown", "scroll"].forEach(function (e) {
+            window.addEventListener(e, start, true);
+          });
+        }
+
+        if (document.readyState === "complete") schedule();
+        else window.addEventListener("load", schedule);
+      })();
+    </script>
   </body>
 </html>

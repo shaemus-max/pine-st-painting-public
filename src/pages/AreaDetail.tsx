@@ -23,6 +23,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 export default function AreaDetail() {
   const { cityId } = useParams<{ cityId: string }>();
