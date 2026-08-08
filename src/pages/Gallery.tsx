@@ -376,12 +376,12 @@ export default function Gallery() {
 
                 <div className="space-y-8">
                   <div>
-                    <h4 className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-2 border-b border-border pb-2">Scope of Work</h4>
+                    <h3 className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-2 border-b border-border pb-2">Scope of Work</h3>
                     <p className="text-lg">{selectedProject.scope}</p>
                   </div>
 
                   <div>
-                    <h4 className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-2 border-b border-border pb-2">The Project</h4>
+                    <h3 className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-2 border-b border-border pb-2">The Project</h3>
                     <p className="text-lg text-muted-foreground leading-relaxed whitespace-pre-wrap">
                       {selectedProject.description}
                     </p>

@@ -30,7 +30,7 @@ export default function Videos() {
               animate={{ opacity: 1, y: 0 }}
               className="text-5xl md:text-7xl font-serif mb-6"
             >
-              Work in Action
+              Our Painting Work in Action Across Georgian Bay, Simcoe County & Muskoka
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}

@@ -98,7 +98,7 @@ const Contact = () => {
           transition={{ duration: 0.6 }}
           className="text-center max-w-3xl mx-auto mb-16"
         >
-          <h1 className="text-5xl md:text-6xl font-serif mb-6">Contact Us</h1>
+          <h1 className="text-5xl md:text-6xl font-serif mb-6">Contact Our Painters in Southern Georgian Bay, Simcoe County & Muskoka</h1>
           <p className="text-xl text-muted-foreground">
             Ready to elevate your space? Reach out to schedule your complimentary consultation.
           </p>

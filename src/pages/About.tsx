@@ -19,7 +19,7 @@ const About = () => {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <h1 className="text-5xl md:text-6xl font-serif mb-6">Our Story</h1>
+            <h1 className="text-5xl md:text-6xl font-serif mb-6">Our Story: Luxury Painters Serving Southern Georgian Bay, Simcoe County & Muskoka</h1>
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
               Founded on the principles of integrity, precision, and unparalleled craftsmanship, Pine St. Painting has grown to become the premier choice for luxury residential painting in Central Ontario.
             </p>
@@ -73,7 +73,7 @@ const About = () => {
               className="p-8 border border-border bg-card"
             >
               {val.icon}
-              <h3 className="text-2xl font-serif mb-3">{val.title}</h3>
+              <h2 className="text-2xl font-serif mb-3">{val.title}</h2>
               <p className="text-muted-foreground">{val.description}</p>
             </motion.div>
           ))}

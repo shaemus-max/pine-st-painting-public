@@ -100,7 +100,7 @@ export default function Services() {
               transition={{ delay: 0.2 }}
               className="text-5xl md:text-7xl font-serif text-white mb-6 leading-tight drop-shadow-lg"
             >
-              Our <span className="text-[#c9a84c] italic">Services</span>
+              Painting <span className="text-[#c9a84c] italic">Services</span> in Southern Georgian Bay, Simcoe County & Muskoka
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -151,13 +151,15 @@ export default function Services() {
                     <div className="relative z-10 p-8 w-full h-full flex flex-col justify-end">
                       {/* Default View */}
                       <div className="group-hover:opacity-0 group-hover:pointer-events-none transition-all duration-300 transform group-hover:-translate-y-4">
-                        <h3 className="text-3xl font-serif text-white mb-2">{service.title}</h3>
+                        <h2 className="text-3xl font-serif text-white mb-2">{service.title}</h2>
                         <div className="h-1 w-12 bg-primary mb-4" />
                       </div>
 
                       {/* Revealed Content on Hover */}
                       <div className="absolute inset-0 z-20 p-10 flex flex-col justify-center items-center text-center opacity-0 group-hover:opacity-100 transition-all duration-500 transform translate-y-8 group-hover:translate-y-0 pointer-events-none group-hover:pointer-events-auto">
-                        <h3 className="text-4xl font-serif text-white mb-4">{service.title}</h3>
+                        {/* Visual duplicate of the card's <h2> shown on hover — kept
+                            out of the heading outline so each service is announced once. */}
+                        <div className="text-4xl font-serif text-white mb-4">{service.title}</div>
                         <div className="h-1 w-16 bg-primary mb-6" />
                         <p className="text-white/80 mb-8 leading-relaxed max-w-xs">{service.description}</p>
                         <ul className="space-y-3 mb-10 text-left">
