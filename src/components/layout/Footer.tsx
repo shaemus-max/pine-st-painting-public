@@ -1,8 +1,36 @@
 import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
 
 export const Footer = () => {
   return (
     <footer className="bg-black/95 backdrop-blur-md text-white border-t border-white/10 mt-auto">
+      {/* Spray Studio announcement — mirrors the banner at the top of the site
+          so the page carries the same call to action at both ends. */}
+      <div className="relative bg-[#0d0d0d] overflow-hidden border-b border-primary/20">
+        <motion.div
+          className="absolute inset-0 bg-[linear-gradient(45deg,transparent_25%,rgba(201,168,76,0.15)_50%,transparent_75%)] bg-[length:250%_250%,100%_100%]"
+          animate={{ backgroundPosition: ["-100% 0", "200% 0"] }}
+          transition={{ repeat: Infinity, duration: 6, ease: "linear" }}
+        />
+        <div className="container mx-auto px-4 py-5 sm:px-6 lg:px-8 relative z-10 flex flex-col md:flex-row items-center justify-center text-center gap-2 md:gap-3">
+          <span className="uppercase tracking-widest font-medium text-primary text-xs">
+            Special Announcement
+          </span>
+          <span className="hidden md:inline text-primary/50">&mdash;</span>
+          <span className="text-white/90 font-light tracking-wide">
+            Pine St. Paintshop: Fine Finish Spray Studio launching September 1, 2026!
+          </span>
+          <Link
+            to="/spray-studio"
+            className="inline-flex items-center text-primary hover:text-primary/80 transition-colors font-medium md:ml-1 group"
+          >
+            Learn More
+            <ArrowRight className="ml-1 h-3.5 w-3.5 transform group-hover:translate-x-1 transition-transform" />
+          </Link>
+        </div>
+      </div>
+
       <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
           <div className="col-span-1 md:col-span-2">

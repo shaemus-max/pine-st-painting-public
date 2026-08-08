@@ -6,6 +6,25 @@ import { Button } from "@/components/ui/button";
 import { SEO } from "@/seo/SEO";
 import { articleSchema } from "@/seo/schema";
 
+const MONTHS = [
+  "January", "February", "March", "April", "May", "June",
+  "July", "August", "September", "October", "November", "December",
+];
+
+/**
+ * Format an ISO date as "June 1, 2026".
+ *
+ * Parsed by hand rather than via `new Date(iso)`, because that treats a bare
+ * YYYY-MM-DD as UTC midnight — which renders as the previous day in any
+ * negative-offset timezone, including ours. Doing it this way also guarantees
+ * the prerender in Node and the browser produce identical text.
+ */
+const formatPublishDate = (iso: string) => {
+  const [year, month, day] = iso.split("-").map(Number);
+  if (!year || !month || !day) return "";
+  return `${MONTHS[month - 1]} ${day}, ${year}`;
+};
+
 const ArticleDetail = () => {
   const { articleId } = useParams();
   const article = articles.find((a) => a.id === articleId);
@@ -116,6 +135,14 @@ const ArticleDetail = () => {
             <div>
               <p className="text-sm font-medium uppercase tracking-wider">Written by</p>
               <p className="font-serif text-lg">Jacob, Pine St. Painting</p>
+              {article.datePublished && (
+                <p className="text-sm text-muted-foreground mt-1">
+                  Published{" "}
+                  <time dateTime={article.datePublished}>
+                    {formatPublishDate(article.datePublished)}
+                  </time>
+                </p>
+              )}
             </div>
           </div>
           <Button asChild variant="outline" className="rounded-none uppercase tracking-wider">
