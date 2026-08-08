@@ -37,7 +37,7 @@ export const ImageComparison = ({
   }, []);
 
   return (
-    <div 
+    <div
       ref={containerRef}
       className="relative w-full aspect-[16/9] overflow-hidden select-none cursor-ew-resize group bg-muted"
       onMouseDown={() => setIsDragging(true)}
@@ -48,24 +48,24 @@ export const ImageComparison = ({
       onTouchMove={(e) => handleMove(e.touches[0].clientX)}
     >
       {/* After Image (Base) */}
-      <img src={afterImage} alt={afterLabel} className="absolute inset-0 w-full h-full object-cover pointer-events-none" />
+      <img loading="lazy" src={afterImage} alt={afterLabel} className="absolute inset-0 w-full h-full object-cover pointer-events-none" />
       <div className="absolute top-4 right-4 bg-background/80 backdrop-blur-sm text-foreground px-3 py-1 text-sm font-medium uppercase tracking-wider z-10 pointer-events-none shadow-sm">
         {afterLabel}
       </div>
 
       {/* Before Image (Clipped) */}
-      <div 
+      <div
         className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none"
         style={{ clipPath: `inset(0 ${100 - sliderPosition}% 0 0)` }}
       >
-        <img src={beforeImage} alt={beforeLabel} className="absolute inset-0 w-full h-full object-cover" />
+        <img loading="lazy" src={beforeImage} alt={beforeLabel} className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute top-4 left-4 bg-background/80 backdrop-blur-sm text-foreground px-3 py-1 text-sm font-medium uppercase tracking-wider z-10 shadow-sm">
           {beforeLabel}
         </div>
       </div>
 
       {/* Slider Handle */}
-      <div 
+      <div
         className="absolute top-0 bottom-0 w-1 bg-primary cursor-ew-resize pointer-events-none"
         style={{ left: `${sliderPosition}%`, transform: 'translateX(-50%)' }}
       >

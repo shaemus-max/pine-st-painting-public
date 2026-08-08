@@ -14,13 +14,13 @@ export const ColorConsultationBlock = () => {
             transition={{ duration: 0.6 }}
             className="relative aspect-[4/3] w-full overflow-hidden"
           >
-            <img 
-              src="https://vibe.filesafe.space/1782173157380806648/assets/08451f76-2786-43ed-ae2d-d442181a0332.png" 
-              alt="Color Consultation" 
+            <img loading="lazy"
+              src="https://vibe.filesafe.space/1782173157380806648/assets/08451f76-2786-43ed-ae2d-d442181a0332.png"
+              alt="Color Consultation"
               className="w-full h-full object-cover"
             />
           </motion.div>
-          
+
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}

@@ -26,22 +26,22 @@ export default function Exterior() {
       {/* Hero */}
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img 
-            src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png" 
-            alt="Luxury Exterior Painting" 
+          <img loading="eager" fetchPriority="high"
+            src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png"
+            alt="Luxury Exterior Painting"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/60" />
         </div>
         <div className="container relative z-10 px-4 text-center">
-          <motion.h1 
+          <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             className="text-5xl md:text-7xl font-serif text-white mb-6"
           >
             Exterior Painting
           </motion.h1>
-          <motion.p 
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
@@ -76,9 +76,9 @@ export default function Exterior() {
               </Button>
             </div>
             <div className="aspect-[4/5] relative">
-              <img 
-                src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png" 
-                alt="Exterior Painting Detail" 
+              <img loading="lazy"
+                src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png"
+                alt="Exterior Painting Detail"
                 className="w-full h-full object-cover shadow-2xl"
               />
               <div className="absolute inset-0 border-2 border-primary/20 translate-x-4 translate-y-4 -z-10" />
@@ -87,9 +87,10 @@ export default function Exterior() {
         </div>
       </section>
 
-      <WhyInvestSection 
+      <WhyInvestSection
         title="Why Invest in Professional Exterior Painting?"
         image="https://vibe.filesafe.space/1782173157380806648/assets/7c5d9553-01b9-4478-a073-14d07de3ce25.png"
+        imageAlt="Freshly painted home exterior with premium weather-resistant finish"
         reasons={[
           {
             title: "Weather Protection",
@@ -110,7 +111,7 @@ export default function Exterior() {
         ]}
       />
 
-      <ProcessSection 
+      <ProcessSection
         title="Our Exterior Process"
         description="A thorough approach to protecting and beautifying your home's exterior."
         steps={[
@@ -142,7 +143,7 @@ export default function Exterior() {
         ]}
       />
 
-      <ReasonsSection 
+      <ReasonsSection
         title="8 Reasons Why You Should Paint Your Home's Exterior"
         description="A professional exterior paint job is about much more than just color. It's your home's first line of defense against the elements."
         reasons={[
@@ -202,50 +203,50 @@ export default function Exterior() {
         ]}
       />
 
-      <CategorizedFAQ 
+      <CategorizedFAQ
         categories={[
           {
             category: "Comprehensive Exterior Painting FAQs",
             questions: [
-              { 
-                q: "How much does it cost to paint the exterior of a house in Southern Georgian Bay or Muskoka?", 
-                a: <span>Because exterior projects vary depending on home size, siding materials, height, accessibility, and the amount of preparation needed (scraping, sanding, caulking), every quote is custom-crafted. Pine St. Painting is known throughout Southern Georgian Bay and Muskoka for exceptional craftsmanship and fair pricing. We provide a <Link to="/contact" className="text-primary hover:underline">free, detailed consultation and quote</Link> tailored specifically to your home's unique requirements.</span> 
+              {
+                q: "How much does it cost to paint the exterior of a house in Southern Georgian Bay or Muskoka?",
+                a: <span>Because exterior projects vary depending on home size, siding materials, height, accessibility, and the amount of preparation needed (scraping, sanding, caulking), every quote is custom-crafted. Pine St. Painting is known throughout Southern Georgian Bay and Muskoka for exceptional craftsmanship and fair pricing. We provide a <Link to="/contact" className="text-primary hover:underline">free, detailed consultation and quote</Link> tailored specifically to your home's unique requirements.</span>
               },
-              { 
-                q: "When is the best time of year to paint the exterior of a house in Ontario?", 
-                a: "The ideal exterior painting season in Ontario (including Barrie, Orillia, and Fenelon Falls) runs from late May through mid-October. We monitor weather conditions closely to ensure temperatures remain above the manufacturer's recommended minimums (usually 2°C to 10°C depending on the product) and that surfaces are completely dry from rain or morning dew before applying any coatings." 
+              {
+                q: "When is the best time of year to paint the exterior of a house in Ontario?",
+                a: "The ideal exterior painting season in Ontario (including Barrie, Orillia, and Fenelon Falls) runs from late May through mid-October. We monitor weather conditions closely to ensure temperatures remain above the manufacturer's recommended minimums (usually 2°C to 10°C depending on the product) and that surfaces are completely dry from rain or morning dew before applying any coatings."
               },
-              { 
-                q: "How long does exterior paint last in the harsh Canadian climate?", 
-                a: "A high-quality exterior paint job applied by professionals can last 7 to 10 years on wood siding, and up to 15 years on stucco, brick, or vinyl siding. This depends on the home's exposure to direct UV sunlight and harsh winter conditions. Proper preparation and using ultra-premium paints are the keys to longevity." 
+              {
+                q: "How long does exterior paint last in the harsh Canadian climate?",
+                a: "A high-quality exterior paint job applied by professionals can last 7 to 10 years on wood siding, and up to 15 years on stucco, brick, or vinyl siding. This depends on the home's exposure to direct UV sunlight and harsh winter conditions. Proper preparation and using ultra-premium paints are the keys to longevity."
               },
-              { 
-                q: "Do you power wash the house before painting?", 
-                a: "Always. Proper adhesion is impossible on a dirty surface. We perform a soft-wash using specialized cleaning solutions to safely remove mildew, dirt, algae, and chalking without damaging the wood fibers or forcing water behind the siding. We then allow the home to dry completely before any scraping or sanding begins." 
+              {
+                q: "Do you power wash the house before painting?",
+                a: "Always. Proper adhesion is impossible on a dirty surface. We perform a soft-wash using specialized cleaning solutions to safely remove mildew, dirt, algae, and chalking without damaging the wood fibers or forcing water behind the siding. We then allow the home to dry completely before any scraping or sanding begins."
               },
-              { 
-                q: "Do you repair damaged or rotting wood before painting?", 
-                a: "Yes. Identifying and addressing failing wood is a critical part of our prep process. Minor wood rot is treated with specialized hardeners and epoxies. If fascia boards or siding panels are significantly rotted, we will recommend having them replaced by a carpenter before we apply any primer or paint." 
+              {
+                q: "Do you repair damaged or rotting wood before painting?",
+                a: "Yes. Identifying and addressing failing wood is a critical part of our prep process. Minor wood rot is treated with specialized hardeners and epoxies. If fascia boards or siding panels are significantly rotted, we will recommend having them replaced by a carpenter before we apply any primer or paint."
               },
-              { 
-                q: "Can you paint vinyl siding, and will it warp?", 
-                a: "Yes, vinyl siding can absolutely be painted and it provides an incredible transformation! However, it must be painted with premium 100% acrylic paints formulated specifically for vinyl. Crucially, you must choose 'vinyl-safe' colors (usually lighter shades). Painting vinyl with a dark color that isn't vinyl-safe will absorb too much heat from the sun and cause the siding to warp permanently." 
+              {
+                q: "Can you paint vinyl siding, and will it warp?",
+                a: "Yes, vinyl siding can absolutely be painted and it provides an incredible transformation! However, it must be painted with premium 100% acrylic paints formulated specifically for vinyl. Crucially, you must choose 'vinyl-safe' colors (usually lighter shades). Painting vinyl with a dark color that isn't vinyl-safe will absorb too much heat from the sun and cause the siding to warp permanently."
               },
-              { 
-                q: "What is the difference between solid stain and exterior paint?", 
-                a: <span>Solid stain penetrates the wood fibers slightly more and leaves a thinner film, which reduces the risk of peeling on rough-sawn surfaces like fences or <Link to="/services/decks" className="text-primary hover:underline">decks</Link>. Paint sits on top of the surface, creating a thicker, more protective film that provides a smoother finish and is available in higher sheens like Satin or Semi-Gloss.</span> 
+              {
+                q: "What is the difference between solid stain and exterior paint?",
+                a: <span>Solid stain penetrates the wood fibers slightly more and leaves a thinner film, which reduces the risk of peeling on rough-sawn surfaces like fences or <Link to="/services/decks" className="text-primary hover:underline">decks</Link>. Paint sits on top of the surface, creating a thicker, more protective film that provides a smoother finish and is available in higher sheens like Satin or Semi-Gloss.</span>
               },
-              { 
-                q: "What are elastomeric coatings and when are they used?", 
-                a: "Elastomeric coatings are high-build, extremely flexible paints used primarily for masonry, concrete, and stucco. They are designed to bridge hairline cracks and stretch with temperature fluctuations, creating a waterproof barrier that prevents moisture intrusion while still allowing the building to breathe." 
+              {
+                q: "What are elastomeric coatings and when are they used?",
+                a: "Elastomeric coatings are high-build, extremely flexible paints used primarily for masonry, concrete, and stucco. They are designed to bridge hairline cracks and stretch with temperature fluctuations, creating a waterproof barrier that prevents moisture intrusion while still allowing the building to breathe."
               },
-              { 
-                q: "What happens if it rains during my exterior painting project?", 
-                a: "We constantly monitor local weather radars. If rain is forecasted, we will not apply paint that won't have sufficient time to cure. If an unexpected shower occurs, we immediately pause work, protect wet areas if possible, and assess any surfaces that may need to be scuff-sanded and recoated once they are completely dry." 
+              {
+                q: "What happens if it rains during my exterior painting project?",
+                a: "We constantly monitor local weather radars. If rain is forecasted, we will not apply paint that won't have sufficient time to cure. If an unexpected shower occurs, we immediately pause work, protect wet areas if possible, and assess any surfaces that may need to be scuff-sanded and recoated once they are completely dry."
               },
-              { 
-                q: "Why should I hire professional exterior painters instead of doing it myself?", 
-                a: "Exterior painting is physically demanding, time-consuming, and dangerous without proper scaffolding, boom lifts, and ladder experience. Professionals have access to commercial-grade sprayers, premium coatings, and possess the expertise to perform rigorous prep work. We ensure the finish lasts for years, saving you money and protecting your biggest investment." 
+              {
+                q: "Why should I hire professional exterior painters instead of doing it myself?",
+                a: "Exterior painting is physically demanding, time-consuming, and dangerous without proper scaffolding, boom lifts, and ladder experience. Professionals have access to commercial-grade sprayers, premium coatings, and possess the expertise to perform rigorous prep work. We ensure the finish lasts for years, saving you money and protecting your biggest investment."
               }
             ]
           }

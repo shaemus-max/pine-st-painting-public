@@ -25,22 +25,22 @@ export default function Decks() {
     <div className="pt-24 min-h-screen bg-background">
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img 
-            src="https://vibe.filesafe.space/1782173157380806648/assets/d96946da-1a5f-4865-9f88-978e7bb53df8.png" 
-            alt="Professionally restored wooden deck in suburban backyard" 
+          <img loading="eager" fetchPriority="high"
+            src="https://vibe.filesafe.space/1782173157380806648/assets/d96946da-1a5f-4865-9f88-978e7bb53df8.png"
+            alt="Professionally restored wooden deck in suburban backyard"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/60" />
         </div>
         <div className="container relative z-10 px-4 text-center">
-          <motion.h1 
+          <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             className="text-5xl md:text-7xl font-serif text-white mb-6"
           >
             Decks, Staining & Wood Restoration
           </motion.h1>
-          <motion.p 
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
@@ -74,9 +74,9 @@ export default function Decks() {
               </Button>
             </div>
             <div className="aspect-[4/5] relative">
-              <img 
-                src="https://vibe.filesafe.space/1782173157380806648/assets/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.png" 
-                alt="Deck Staining Detail" 
+              <img loading="lazy"
+                src="https://vibe.filesafe.space/1782173157380806648/assets/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.png"
+                alt="Deck Staining Detail"
                 className="w-full h-full object-cover shadow-2xl"
               />
               <div className="absolute inset-0 border-2 border-primary/20 translate-x-4 translate-y-4 -z-10" />
@@ -85,9 +85,10 @@ export default function Decks() {
         </div>
       </section>
 
-      <WhyInvestSection 
+      <WhyInvestSection
         title="Why Invest in Professional Deck Restoration?"
         image="https://vibe.filesafe.space/1782173157380806648/assets/3b2bdc2a-0665-4e4d-89b6-6c570c2adeb4.png"
+        imageAlt="Restored and freshly stained wooden deck"
         reasons={[
           {
             title: "Extend Lifespan",
@@ -108,7 +109,7 @@ export default function Decks() {
         ]}
       />
 
-      <ProcessSection 
+      <ProcessSection
         title="Our Deck Restoration Process"
         description="A comprehensive approach to renewing and protecting your outdoor wood surfaces."
         steps={[
@@ -140,7 +141,7 @@ export default function Decks() {
         ]}
       />
 
-      <ReasonsSection 
+      <ReasonsSection
         title="8 Reasons Why You Should Restore Your Deck"
         description="Your deck is constantly exposed to the harshest elements. Proper restoration is essential for its survival and your enjoyment."
         reasons={[
@@ -200,50 +201,50 @@ export default function Decks() {
         ]}
       />
 
-      <CategorizedFAQ 
+      <CategorizedFAQ
         categories={[
           {
             category: "Comprehensive Deck Restoration FAQs",
             questions: [
-              { 
-                q: "Can you just stain over my old, peeling deck?", 
-                a: "No, we will not simply paint over a peeling deck. Applying new stain over failing stain guarantees the new coat will also peel. We thoroughly strip, power wash with specialized wood cleaners, and heavily sand the failing coating off to ensure the new product can properly penetrate the bare wood." 
+              {
+                q: "Can you just stain over my old, peeling deck?",
+                a: "No, we will not simply paint over a peeling deck. Applying new stain over failing stain guarantees the new coat will also peel. We thoroughly strip, power wash with specialized wood cleaners, and heavily sand the failing coating off to ensure the new product can properly penetrate the bare wood."
               },
-              { 
-                q: "How often do I need to re-stain or maintain my deck in Muskoka and Southern Georgian Bay?", 
-                a: "It depends on the product used and sun exposure in the Muskoka and Southern Georgian Bay regions. Solid film-forming stains may last 3-5 years before they begin to crack and peel. Premium penetrating oils (like Cutek) never peel, but they do fade. They require a simple wash and a maintenance coat every 1 to 3 years to maintain maximum protection and color." 
+              {
+                q: "How often do I need to re-stain or maintain my deck in Muskoka and Southern Georgian Bay?",
+                a: "It depends on the product used and sun exposure in the Muskoka and Southern Georgian Bay regions. Solid film-forming stains may last 3-5 years before they begin to crack and peel. Premium penetrating oils (like Cutek) never peel, but they do fade. They require a simple wash and a maintenance coat every 1 to 3 years to maintain maximum protection and color."
               },
-              { 
-                q: "How long does the deck restoration process take?", 
-                a: "Typically, we spend one day chemically cleaning and washing the deck. The wood must then dry for a minimum of 24-48 hours (depending on weather). We then return to sand the surfaces and apply the finish. Expect the entire process to span 3 to 5 days, weather permitting." 
+              {
+                q: "How long does the deck restoration process take?",
+                a: "Typically, we spend one day chemically cleaning and washing the deck. The wood must then dry for a minimum of 24-48 hours (depending on weather). We then return to sand the surfaces and apply the finish. Expect the entire process to span 3 to 5 days, weather permitting."
               },
-              { 
-                q: "Why do you recommend penetrating oils instead of acrylic solid stains?", 
-                a: "Acrylic solid stains form a film on top of the wood, much like paint. When moisture inevitably gets trapped in the wood, the sun bakes it, causing the acrylic film to blister and peel. Penetrating oils soak deep into the timber, protecting it from the inside out while allowing the wood to breathe. They will never peel, making future maintenance drastically easier." 
+              {
+                q: "Why do you recommend penetrating oils instead of acrylic solid stains?",
+                a: "Acrylic solid stains form a film on top of the wood, much like paint. When moisture inevitably gets trapped in the wood, the sun bakes it, causing the acrylic film to blister and peel. Penetrating oils soak deep into the timber, protecting it from the inside out while allowing the wood to breathe. They will never peel, making future maintenance drastically easier."
               },
-              { 
-                q: "Why shouldn't I just pressure wash and stain the deck myself?", 
-                a: "DIY deck staining often fails within the first year due to improper prep (like using too much pressure and destroying the wood fibers, or not sanding). Renting heavy sanders, buying specialized wood strippers, and purchasing premium oils quickly adds up. Professional application ensures the wood is properly pH balanced and the finish lasts, saving you money and frustration." 
+              {
+                q: "Why shouldn't I just pressure wash and stain the deck myself?",
+                a: "DIY deck staining often fails within the first year due to improper prep (like using too much pressure and destroying the wood fibers, or not sanding). Renting heavy sanders, buying specialized wood strippers, and purchasing premium oils quickly adds up. Professional application ensures the wood is properly pH balanced and the finish lasts, saving you money and frustration."
               },
-              { 
-                q: "Do you use solid stain or semi-transparent?", 
-                a: "If your deck is relatively new or has been fully stripped to bare wood, we highly recommend a semi-transparent penetrating oil to highlight the natural grain. If your deck is older, heavily weathered, or has a stubborn existing coating that cannot be fully removed, a premium solid stain is usually the best option." 
+              {
+                q: "Do you use solid stain or semi-transparent?",
+                a: "If your deck is relatively new or has been fully stripped to bare wood, we highly recommend a semi-transparent penetrating oil to highlight the natural grain. If your deck is older, heavily weathered, or has a stubborn existing coating that cannot be fully removed, a premium solid stain is usually the best option."
               },
-              { 
-                q: "What happens if it rains right after you stain the deck?", 
-                a: "We monitor local weather radars meticulously. Penetrating oils usually need 24-48 hours of dry weather to soak in and cure properly without spotting. If rain is forecasted within that window, we will delay the application to ensure your investment is protected." 
+              {
+                q: "What happens if it rains right after you stain the deck?",
+                a: "We monitor local weather radars meticulously. Penetrating oils usually need 24-48 hours of dry weather to soak in and cure properly without spotting. If rain is forecasted within that window, we will delay the application to ensure your investment is protected."
               },
-              { 
-                q: "Do you replace rotten deck boards?", 
-                a: "Yes, during our initial inspection and prep phase, we identify any boards that are structurally failing or severely rotted. We can replace these individual boards before the staining process begins to ensure your deck is safe and looks uniform." 
+              {
+                q: "Do you replace rotten deck boards?",
+                a: "Yes, during our initial inspection and prep phase, we identify any boards that are structurally failing or severely rotted. We can replace these individual boards before the staining process begins to ensure your deck is safe and looks uniform."
               },
-              { 
-                q: "What is the difference between deck staining and deck painting?", 
-                a: <span>Deck painting uses a thick, opaque coating that completely hides the wood grain. While it offers a uniform look, it is highly prone to peeling on horizontal surfaces where water sits. Deck staining (especially penetrating oils) enhances the natural wood grain and sinks into the pores, offering superior protection against peeling. For more on exterior coatings, see our <Link to="/services/exterior" className="text-primary hover:underline">Exterior Painting</Link> page.</span> 
+              {
+                q: "What is the difference between deck staining and deck painting?",
+                a: <span>Deck painting uses a thick, opaque coating that completely hides the wood grain. While it offers a uniform look, it is highly prone to peeling on horizontal surfaces where water sits. Deck staining (especially penetrating oils) enhances the natural wood grain and sinks into the pores, offering superior protection against peeling. For more on exterior coatings, see our <Link to="/services/exterior" className="text-primary hover:underline">Exterior Painting</Link> page.</span>
               },
-              { 
-                q: "How much does professional deck restoration cost?", 
-                a: <span>Deck restoration is customized based on square footage, current stain condition, required sanding or stripping, and intricate railings or spindles. Pine St. Painting is recognized across Southern Georgian Bay and Muskoka for delivering lasting wood protection at fair pricing. We offer a <Link to="/contact" className="text-primary hover:underline">free, detailed consultation and quote</Link> to give you a transparent, exact proposal for your outdoor living space.</span> 
+              {
+                q: "How much does professional deck restoration cost?",
+                a: <span>Deck restoration is customized based on square footage, current stain condition, required sanding or stripping, and intricate railings or spindles. Pine St. Painting is recognized across Southern Georgian Bay and Muskoka for delivering lasting wood protection at fair pricing. We offer a <Link to="/contact" className="text-primary hover:underline">free, detailed consultation and quote</Link> to give you a transparent, exact proposal for your outdoor living space.</span>
               }
             ]
           }

@@ -25,22 +25,22 @@ export default function Detailing() {
     <div className="pt-24 min-h-screen bg-background">
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img 
-            src="https://vibe.filesafe.space/1782173157380806648/assets/2bcddac2-8539-4ba4-b941-ae2b998561e4.png" 
-            alt="Fine Finish Painting Trim and Molding" 
+          <img loading="eager" fetchPriority="high"
+            src="https://vibe.filesafe.space/1782173157380806648/assets/2bcddac2-8539-4ba4-b941-ae2b998561e4.png"
+            alt="Fine Finish Painting Trim and Molding"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/60" />
         </div>
         <div className="container relative z-10 px-4 text-center">
-          <motion.h1 
+          <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             className="text-5xl md:text-7xl font-serif text-white mb-6"
           >
             Fine Finish Painting
           </motion.h1>
-          <motion.p 
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
@@ -72,9 +72,9 @@ export default function Detailing() {
               </Button>
             </div>
             <div className="aspect-[4/5] relative">
-              <img 
-                src="https://vibe.filesafe.space/1782173157380806648/assets/089da56f-549b-49ce-9d26-0f0204d43d97.png" 
-                alt="Fine Finish Staircase and Millwork Detail" 
+              <img loading="lazy"
+                src="https://vibe.filesafe.space/1782173157380806648/assets/089da56f-549b-49ce-9d26-0f0204d43d97.png"
+                alt="Fine Finish Staircase and Millwork Detail"
                 className="w-full h-full object-cover shadow-2xl"
               />
               <div className="absolute inset-0 border-2 border-primary/20 translate-x-4 translate-y-4 -z-10" />
@@ -83,9 +83,10 @@ export default function Detailing() {
         </div>
       </section>
 
-      <WhyInvestSection 
+      <WhyInvestSection
         title="Why Invest in Fine Finish Painting?"
         image="https://vibe.filesafe.space/1782173157380806648/assets/e45a5e33-711c-4bd6-a253-c56f2db7ad37.png"
+        imageAlt="Fine finish painted trim and millwork detail"
         reasons={[
           {
             title: "Architectural Enhancement",
@@ -106,7 +107,7 @@ export default function Detailing() {
         ]}
       />
 
-      <ProcessSection 
+      <ProcessSection
         title="Our Detailing Process"
         description="A specialized approach to architectural elements requiring the utmost precision."
         steps={[
@@ -138,7 +139,7 @@ export default function Detailing() {
         ]}
       />
 
-      <ReasonsSection 
+      <ReasonsSection
         title="8 Reasons to Invest in Fine Finish Detailing"
         description="Your home's trim, doors, and built-ins are the architectural backbone of your interior design. Here is why finishing them perfectly matters."
         reasons={[
@@ -198,50 +199,50 @@ export default function Detailing() {
         ]}
       />
 
-      <CategorizedFAQ 
+      <CategorizedFAQ
         categories={[
           {
             category: "Comprehensive Fine Finish Painting FAQs",
             questions: [
-              { 
-                q: "How much do painters charge for trim and fine finish work in Collingwood and Simcoe County?", 
-                a: <span>Fine finish painting is customized to the linear footage of trim, architectural complexity, door counts, surface prep, and whether off-site spray booth finishing is required. Pine St. Painting is renowned in Collingwood and Simcoe County for delivering glass-smooth, factory-grade finishes at fair, honest pricing. Contact us for a <Link to="/contact" className="text-primary hover:underline">free, detailed consultation and quote</Link> tailored specifically to your home.</span> 
+              {
+                q: "How much do painters charge for trim and fine finish work in Collingwood and Simcoe County?",
+                a: <span>Fine finish painting is customized to the linear footage of trim, architectural complexity, door counts, surface prep, and whether off-site spray booth finishing is required. Pine St. Painting is renowned in Collingwood and Simcoe County for delivering glass-smooth, factory-grade finishes at fair, honest pricing. Contact us for a <Link to="/contact" className="text-primary hover:underline">free, detailed consultation and quote</Link> tailored specifically to your home.</span>
               },
-              { 
-                q: "Do you spray or brush the trim and doors?", 
-                a: <span>Whenever possible, we prefer to spray interior doors, wainscoting, and intricate woodwork using our <Link to="/spray-studio" className="text-primary hover:underline">Fine Finish Spray Studio</Link> techniques. Spraying allows us to achieve a flawless, factory-like finish without any brush marks. When spraying isn't feasible, we use premium leveling enamels and ultra-fine brushes to mimic a sprayed look.</span> 
+              {
+                q: "Do you spray or brush the trim and doors?",
+                a: <span>Whenever possible, we prefer to spray interior doors, wainscoting, and intricate woodwork using our <Link to="/spray-studio" className="text-primary hover:underline">Fine Finish Spray Studio</Link> techniques. Spraying allows us to achieve a flawless, factory-like finish without any brush marks. When spraying isn't feasible, we use premium leveling enamels and ultra-fine brushes to mimic a sprayed look.</span>
               },
-              { 
-                q: "Can you paint my 90s oak staircase to look modern?", 
-                a: "Yes. Updating heavy, honey-oak staircases is one of our specialties. The process involves extensive deglossing, applying specialized wood grain fillers to hide the deep oak texture, sanding it perfectly smooth, and applying high-adhesion bonding primers followed by ultra-durable urethane enamels." 
+              {
+                q: "Can you paint my 90s oak staircase to look modern?",
+                a: "Yes. Updating heavy, honey-oak staircases is one of our specialties. The process involves extensive deglossing, applying specialized wood grain fillers to hide the deep oak texture, sanding it perfectly smooth, and applying high-adhesion bonding primers followed by ultra-durable urethane enamels."
               },
-              { 
-                q: "How do you control dust during the extensive sanding process?", 
-                a: "We utilize advanced HEPA-filtered, dust-extracting sanding systems. These vacuums capture up to 99% of the fine dust at the source before it ever enters your home's air, keeping your environment clean and safe while allowing us to achieve a perfectly smooth surface." 
+              {
+                q: "How do you control dust during the extensive sanding process?",
+                a: "We utilize advanced HEPA-filtered, dust-extracting sanding systems. These vacuums capture up to 99% of the fine dust at the source before it ever enters your home's air, keeping your environment clean and safe while allowing us to achieve a perfectly smooth surface."
               },
-              { 
-                q: "What is a 'leveling enamel' and why do you use it?", 
-                a: <span>We use premium urethane and waterborne alkyd enamels (hybrid paints). These coatings are formulated with special resins that 'level out' as they dry. This self-leveling property naturally eliminates brush marks and roller stipple, creating a hard, durable, glass-like shell. Learn more in our <Link to="/insights/paint-types" className="text-primary hover:underline">Guide to Paint Types</Link>.</span> 
+              {
+                q: "What is a 'leveling enamel' and why do you use it?",
+                a: <span>We use premium urethane and waterborne alkyd enamels (hybrid paints). These coatings are formulated with special resins that 'level out' as they dry. This self-leveling property naturally eliminates brush marks and roller stipple, creating a hard, durable, glass-like shell. Learn more in our <Link to="/insights/paint-types" className="text-primary hover:underline">Guide to Paint Types</Link>.</span>
               },
-              { 
-                q: "How long does the enamel paint take to cure?", 
-                a: "While modern hybrid enamels dry to the touch within a few hours (allowing you to use the room), they undergo a chemical curing process that takes up to 14-30 days to reach their maximum hardness and scuff-resistance. We advise treating newly painted doors and trim with extra care during this curing period." 
+              {
+                q: "How long does the enamel paint take to cure?",
+                a: "While modern hybrid enamels dry to the touch within a few hours (allowing you to use the room), they undergo a chemical curing process that takes up to 14-30 days to reach their maximum hardness and scuff-resistance. We advise treating newly painted doors and trim with extra care during this curing period."
               },
-              { 
-                q: "Should baseboards and trim be painted in a satin or gloss finish?", 
-                a: <span>Baseboards, doors, and architectural trim should be painted in a Pearl, Satin, or Semi-Gloss finish. These sheens create a tight, non-porous film that is highly durable, scuff-resistant, and easy to wipe clean. It also provides a beautiful architectural contrast against flat or eggshell walls. Check out our <Link to="/insights/paint-finish" className="text-primary hover:underline">Sheen Guide</Link> for visual examples.</span> 
+              {
+                q: "Should baseboards and trim be painted in a satin or gloss finish?",
+                a: <span>Baseboards, doors, and architectural trim should be painted in a Pearl, Satin, or Semi-Gloss finish. These sheens create a tight, non-porous film that is highly durable, scuff-resistant, and easy to wipe clean. It also provides a beautiful architectural contrast against flat or eggshell walls. Check out our <Link to="/insights/paint-finish" className="text-primary hover:underline">Sheen Guide</Link> for visual examples.</span>
               },
-              { 
-                q: "Should interior doors be the exact same color as the trim?", 
-                a: "In most traditional and modern designs, interior doors are painted the exact same color and sheen as the baseboards and casings for a seamless, unified look. However, painting interior doors a contrasting dark color (like charcoal, navy, or black) while keeping the trim white is a stunning, highly requested modern design trend." 
+              {
+                q: "Should interior doors be the exact same color as the trim?",
+                a: "In most traditional and modern designs, interior doors are painted the exact same color and sheen as the baseboards and casings for a seamless, unified look. However, painting interior doors a contrasting dark color (like charcoal, navy, or black) while keeping the trim white is a stunning, highly requested modern design trend."
               },
-              { 
-                q: "Can you paint over old oil-based trim paint with new water-based paint?", 
-                a: "Not directly. If you apply water-based paint directly over a glossy oil finish, it will peel off easily. We must first thoroughly degloss the surface by sanding, clean it with a degreaser, and apply a specialized high-adhesion bonding primer. Once primed, we can safely apply modern, non-yellowing waterborne enamels." 
+              {
+                q: "Can you paint over old oil-based trim paint with new water-based paint?",
+                a: "Not directly. If you apply water-based paint directly over a glossy oil finish, it will peel off easily. We must first thoroughly degloss the surface by sanding, clean it with a degreaser, and apply a specialized high-adhesion bonding primer. Once primed, we can safely apply modern, non-yellowing waterborne enamels."
               },
-              { 
-                q: "Do you fix cracked caulking before painting trim?", 
-                a: "Absolutely. Cracked or separating caulking along baseboards, door casings, and wainscoting ruins the look of fine millwork. We cut out failing caulking and re-caulk all seams with premium, highly flexible acrylic-urethane sealants to ensure crisp, seamless architectural lines before any paint is applied." 
+              {
+                q: "Do you fix cracked caulking before painting trim?",
+                a: "Absolutely. Cracked or separating caulking along baseboards, door casings, and wainscoting ruins the look of fine millwork. We cut out failing caulking and re-caulk all seams with premium, highly flexible acrylic-urethane sealants to ensure crisp, seamless architectural lines before any paint is applied."
               }
             ]
           }

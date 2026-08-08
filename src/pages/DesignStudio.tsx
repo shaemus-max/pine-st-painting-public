@@ -678,16 +678,16 @@ export default function DesignStudio() {
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-background/30 mix-blend-multiply z-10" />
           <div className="absolute inset-0 w-full h-full">
-            <img 
-              src="https://vibe.filesafe.space/1782173157380806648/assets/a9330da6-29cf-422b-9838-34b60085f01e.png" 
-              alt="Design Studio" 
+            <img loading="eager" fetchPriority="high"
+              src="https://vibe.filesafe.space/1782173157380806648/assets/a9330da6-29cf-422b-9838-34b60085f01e.png"
+              alt="Design Studio"
               className="w-full h-full object-cover"
             />
           </div>
         </div>
-        
+
         <div className="container relative z-20 px-4 sm:px-6 lg:px-8 mx-auto text-center mt-10">
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
@@ -701,7 +701,7 @@ export default function DesignStudio() {
             >
               <Palette className="w-6 h-6 text-primary" />
             </motion.div>
-            <motion.h1 
+            <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
@@ -709,7 +709,7 @@ export default function DesignStudio() {
             >
               Design Studio
             </motion.h1>
-            <motion.p 
+            <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4 }}
@@ -727,7 +727,7 @@ export default function DesignStudio() {
       {/* Main Content */}
       <section className="py-16 md:py-24">
         <div className="container mx-auto px-4 max-w-7xl">
-          
+
           {/* Filters */}
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 mb-16 pb-8 border-b border-border">
             <div className="space-y-3 w-full md:w-auto">
@@ -738,8 +738,8 @@ export default function DesignStudio() {
                     key={cat}
                     onClick={() => setSelectedCategory(cat)}
                     className={`px-4 py-2 text-sm font-medium transition-colors border ${
-                      selectedCategory === cat 
-                        ? "bg-primary text-primary-foreground border-primary" 
+                      selectedCategory === cat
+                        ? "bg-primary text-primary-foreground border-primary"
                         : "bg-card text-foreground hover:bg-zinc-200/50 border-border"
                     }`}
                   >
@@ -757,8 +757,8 @@ export default function DesignStudio() {
                     key={vibe}
                     onClick={() => setSelectedVibe(vibe)}
                     className={`px-4 py-2 text-sm font-medium transition-colors border ${
-                      selectedVibe === vibe 
-                        ? "bg-foreground text-background border-foreground" 
+                      selectedVibe === vibe
+                        ? "bg-foreground text-background border-foreground"
                         : "bg-card text-foreground hover:bg-zinc-200/50 border-border"
                     }`}
                   >
@@ -784,8 +784,8 @@ export default function DesignStudio() {
                 >
                   {/* Image */}
                   <div className="relative aspect-[4/3] overflow-hidden">
-                    <img 
-                      src={item.image} 
+                    <img loading="lazy"
+                      src={item.image}
                       alt={item.title}
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />
@@ -803,13 +803,13 @@ export default function DesignStudio() {
                   <div className="p-8 flex flex-col flex-grow">
                     <h3 className="text-2xl font-serif text-foreground mb-3">{item.title}</h3>
                     <p className="text-muted-foreground mb-8 line-clamp-2">{item.description}</p>
-                    
+
                     <div className="mt-auto pt-6 border-t border-border">
                       <h4 className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-4">Get the Palette</h4>
                       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                         {item.palette.map((color, idx) => (
                           <div key={idx} className="flex items-center gap-3">
-                            <div 
+                            <div
                               className="w-10 h-10 rounded-full border border-border shadow-inner flex-shrink-0"
                               style={{ backgroundColor: color.hex }}
                             />
@@ -830,7 +830,7 @@ export default function DesignStudio() {
           {filteredItems.length === 0 && (
             <div className="text-center py-24">
               <p className="text-xl text-muted-foreground font-serif">No looks found matching your current filters.</p>
-              <button 
+              <button
                 onClick={() => { setSelectedCategory("All"); setSelectedVibe("All"); }}
                 className="mt-6 text-primary hover:text-primary/80 font-medium uppercase tracking-wider text-sm border-b border-primary pb-1"
               >

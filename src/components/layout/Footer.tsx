@@ -7,9 +7,9 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
           <div className="col-span-1 md:col-span-2">
             <Link to="/" className="flex items-center mb-6 relative inline-block">
-              <img 
-                src="https://vibe.filesafe.space/1782173157380806648/attachments/a6bfeed4-22d4-43f7-a750-35c409be9ae7.webp?v=4" 
-                alt="Pine St. Painting" 
+              <img loading="lazy"
+                src="https://vibe.filesafe.space/1782173157380806648/attachments/a6bfeed4-22d4-43f7-a750-35c409be9ae7.webp?v=4"
+                alt="Pine St. Painting"
                 className="relative z-10 h-24 w-auto object-contain"
                 style={{ filter: "brightness(0) invert(1)" }}
               />
@@ -18,7 +18,7 @@ export const Footer = () => {
               Ultra-premium residential interior & exterior painting serving Southern Georgian Bay, Simcoe County & Muskoka.
             </p>
           </div>
-          
+
           <div>
             <h3 className="font-serif text-lg font-semibold mb-4 text-white">Quick Links</h3>
             <ul className="space-y-3">
@@ -32,7 +32,7 @@ export const Footer = () => {
               <li><Link to="/contact" className="text-white/70 hover:text-primary transition-colors">Contact</Link></li>
             </ul>
           </div>
-          
+
           <div>
             <h3 className="font-serif text-lg font-semibold mb-4 text-white">Contact</h3>
             <ul className="space-y-3 text-white/70">
@@ -42,7 +42,7 @@ export const Footer = () => {
             </ul>
           </div>
         </div>
-        
+
         <div className="border-t border-white/10 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-white/50">
             &copy; {new Date().getFullYear()} Pine St. Painting. All rights reserved.

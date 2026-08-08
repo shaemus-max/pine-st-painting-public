@@ -106,9 +106,9 @@ const PaintFinish = () => {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-black/50 mix-blend-multiply z-10" />
-          <img 
-            src="https://vibe.filesafe.space/1782173157380806648/assets/fd1698de-a131-4b7a-89b6-8f6eebbd60bf.png" 
-            alt="Beautifully painted interior" 
+          <img loading="eager" fetchPriority="high"
+            src="https://vibe.filesafe.space/1782173157380806648/assets/fd1698de-a131-4b7a-89b6-8f6eebbd60bf.png"
+            alt="Beautifully painted interior"
             className="w-full h-full object-cover"
           />
         </div>
@@ -139,9 +139,9 @@ const PaintFinish = () => {
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeIn} className="mb-24">
             <h3 className="text-3xl font-serif mb-12 text-center">The Sheen Spectrum</h3>
             <div className="relative w-full max-w-5xl mx-auto rounded-2xl overflow-hidden mix-blend-multiply dark:mix-blend-normal dark:bg-white/5 p-4">
-              <img 
-                src="https://vibe.filesafe.space/1782173157380806648/attachments/dee57509-e743-4423-8044-dff48c283ce8.jpg" 
-                alt="The Sheen Spectrum" 
+              <img loading="lazy"
+                src="https://vibe.filesafe.space/1782173157380806648/attachments/dee57509-e743-4423-8044-dff48c283ce8.jpg"
+                alt="The Sheen Spectrum"
                 className="w-full h-auto object-contain drop-shadow-2xl"
               />
             </div>
@@ -158,7 +158,7 @@ const PaintFinish = () => {
               <motion.div key={i} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeIn} className="grid md:grid-cols-2 gap-12 items-center">
                 <div className={"order-2 " + (i % 2 === 0 ? 'md:order-1' : 'md:order-2')}>
                   <div className="flex items-center gap-6 mb-6">
-                    <div 
+                    <div
                       className={"w-24 h-24 flex flex-col items-center justify-center text-xs font-medium tracking-wider text-center shrink-0 " + type.splotStyle}
                       style={{ borderRadius: type.blobShape }}
                     >
@@ -179,7 +179,7 @@ const PaintFinish = () => {
                   </ul>
                 </div>
                 <div className={"order-1 " + (i % 2 === 0 ? 'md:order-2' : 'md:order-1')}>
-                  <img src={type.image} alt={type.title} className="w-full aspect-[4/3] object-cover shadow-2xl" />
+                  <img loading="lazy" src={type.image} alt={type.title} className="w-full aspect-[4/3] object-cover shadow-2xl" />
                 </div>
               </motion.div>
             ))}
@@ -192,7 +192,7 @@ const PaintFinish = () => {
         <div className="container mx-auto px-4 max-w-4xl">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeIn}>
             <h2 className="text-4xl font-serif mb-12 text-center">Additional Sheens</h2>
-            
+
             <div className="space-y-12">
               <div>
                 <h3 className="text-2xl font-serif mb-4">High Gloss</h3>
@@ -280,7 +280,7 @@ const PaintFinish = () => {
         <div className="container mx-auto px-4 min-w-[1000px]">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeIn}>
             <h2 className="text-4xl font-serif mb-12 text-center">Find the Best Sheens for Each Room</h2>
-            
+
             <div className="bg-background border border-border">
               <table className="w-full text-sm text-center">
                 <thead>
@@ -310,7 +310,7 @@ const PaintFinish = () => {
                 </tbody>
               </table>
             </div>
-            
+
             <p className="mt-8 text-muted-foreground text-center max-w-3xl mx-auto">
               Choosing the right interior wall paint finish is essential for both aesthetics and durability. Whether you are painting a bedroom, kitchen, or bathroom, understanding the differences in paint finishes will help you achieve the perfect look.
             </p>

@@ -25,7 +25,7 @@ const Areas = () => {
   return (
     <div className="w-full pt-24 bg-background">
       <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
@@ -41,7 +41,7 @@ const Areas = () => {
 
         <div className="space-y-24 mb-20 mt-16">
           {Object.entries(regions).map(([regionName, areas], index) => (
-            <motion.div 
+            <motion.div
               key={regionName}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -56,15 +56,15 @@ const Areas = () => {
 
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {areas.map((area) => (
-                  <Link 
-                    key={area.id} 
+                  <Link
+                    key={area.id}
                     to={`/areas/${area.id}`}
                     className="group block overflow-hidden border border-border bg-card hover:border-primary/50 transition-colors"
                   >
                     <div className="aspect-[16/9] overflow-hidden relative">
-                      <img 
-                        src={area.heroImage} 
-                        alt={area.name} 
+                      <img loading="lazy"
+                        src={area.heroImage}
+                        alt={area.name}
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                       />
                       <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500" />
@@ -83,7 +83,7 @@ const Areas = () => {
           ))}
         </div>
 
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}

@@ -50,20 +50,20 @@ const Index = () => {
       <section ref={heroRef} className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-background/30 mix-blend-multiply z-10" />
-          <motion.div 
+          <motion.div
             className="absolute inset-0 w-full h-[120%] -top-[10%]"
             style={{ y: backgroundY }}
           >
-            <img 
-              src="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png" 
-              alt="Luxury interior painting" 
+            <img loading="eager" fetchPriority="high"
+              src="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png"
+              alt="Luxury interior painting"
               className="w-full h-full object-cover"
             />
           </motion.div>
         </div>
-        
+
         <div className="container relative z-20 px-4 sm:px-6 lg:px-8 mx-auto text-center mt-20">
-          <motion.div 
+          <motion.div
             initial="hidden"
             animate="visible"
             variants={staggerContainer}
@@ -93,7 +93,7 @@ const Index = () => {
       <section className="py-24 bg-background">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <motion.div 
+            <motion.div
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, margin: "-100px" }}
@@ -110,8 +110,8 @@ const Index = () => {
                 Our Story <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </motion.div>
-            
-            <motion.div 
+
+            <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.8 }}
@@ -119,9 +119,9 @@ const Index = () => {
               className="relative aspect-[3/4] max-w-md mx-auto lg:ml-auto"
             >
               <div className="absolute inset-0 bg-primary/20 translate-x-4 translate-y-4 -z-10" />
-              <img 
-                src="https://vibe.filesafe.space/1782173157380806648/attachments/ec3931bb-37de-46ca-bac5-067e722d5bd2.png" 
-                alt="Jacob, Owner of Pine St. Painting" 
+              <img loading="lazy"
+                src="https://vibe.filesafe.space/1782173157380806648/attachments/ec3931bb-37de-46ca-bac5-067e722d5bd2.png"
+                alt="Jacob, Owner of Pine St. Painting"
                 className="w-full h-full object-cover object-top shadow-2xl"
               />
             </motion.div>
@@ -132,11 +132,11 @@ const Index = () => {
       {/* Live Reviews Widget */}
       <section className="py-24 bg-card border-y border-border">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <iframe 
-            className="lc_reviews_widget" 
-            src="https://reputationhub.site/reputation/widgets/review_widget/YABGk2rDOh7nDOEG9EYQ?widgetId=6a5ba7372c90db1e4f0aba5d" 
-            frameBorder="0" 
-            scrolling="no" 
+          <iframe
+            className="lc_reviews_widget"
+            src="https://reputationhub.site/reputation/widgets/review_widget/YABGk2rDOh7nDOEG9EYQ?widgetId=6a5ba7372c90db1e4f0aba5d"
+            frameBorder="0"
+            scrolling="no"
             style={{ minWidth: "100%", width: "100%" }}
           ></iframe>
         </div>
@@ -150,7 +150,7 @@ const Index = () => {
             <h2 className="text-4xl md:text-5xl font-serif mb-4">Our Expertise</h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">Comprehensive painting solutions tailored to luxury residences.</p>
           </div>
-          
+
           <Carousel
             opts={{
               align: "start",
@@ -161,16 +161,16 @@ const Index = () => {
           >
             <CarouselContent>
               <CarouselItem className="md:basis-2/3 lg:basis-3/5">
-                <motion.div 
+                <motion.div
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6 }}
                   className="group relative overflow-hidden aspect-[16/9] md:aspect-auto md:h-[500px] w-full"
                 >
-                  <img 
-                    src="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png" 
-                    alt="Interior Painting" 
+                  <img loading="lazy"
+                    src="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png"
+                    alt="Interior Painting"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
@@ -185,16 +185,16 @@ const Index = () => {
               </CarouselItem>
 
               <CarouselItem className="md:basis-1/3 lg:basis-2/5">
-                <motion.div 
+                <motion.div
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6, delay: 0.2 }}
                   className="group relative overflow-hidden aspect-square md:aspect-auto md:h-[500px] w-full"
                 >
-                  <img 
-                    src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png" 
-                    alt="Exterior Painting" 
+                  <img loading="lazy"
+                    src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png"
+                    alt="Exterior Painting"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
@@ -207,18 +207,18 @@ const Index = () => {
                   </div>
                 </motion.div>
               </CarouselItem>
-              
+
               <CarouselItem className="md:basis-1/2 lg:basis-2/5">
-                <motion.div 
+                <motion.div
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6, delay: 0.4 }}
                   className="group relative overflow-hidden aspect-[4/3] md:aspect-auto md:h-[500px] w-full"
                 >
-                  <img 
-                    src="https://vibe.filesafe.space/1782173157380806648/assets/803563e4-7ea3-41da-866c-7f0531b3ea65.png" 
-                    alt="Fine Finish Painting" 
+                  <img loading="lazy"
+                    src="https://vibe.filesafe.space/1782173157380806648/assets/803563e4-7ea3-41da-866c-7f0531b3ea65.png"
+                    alt="Fine Finish Painting"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
@@ -233,16 +233,16 @@ const Index = () => {
               </CarouselItem>
 
               <CarouselItem className="md:basis-1/2 lg:basis-2/5">
-                <motion.div 
+                <motion.div
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6, delay: 0.6 }}
                   className="group relative overflow-hidden aspect-[4/3] md:aspect-auto md:h-[500px] w-full"
                 >
-                  <img 
-                    src="https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png" 
-                    alt="Cabinet Refinishing" 
+                  <img loading="lazy"
+                    src="https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png"
+                    alt="Cabinet Refinishing"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
@@ -257,16 +257,16 @@ const Index = () => {
               </CarouselItem>
 
               <CarouselItem className="md:basis-1/2 lg:basis-2/5">
-                <motion.div 
+                <motion.div
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6, delay: 0.8 }}
                   className="group relative overflow-hidden aspect-[4/3] md:aspect-auto md:h-[500px] w-full"
                 >
-                  <img 
-                    src="https://vibe.filesafe.space/1782173157380806648/assets/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.png" 
-                    alt="Deck Staining/Painting" 
+                  <img loading="lazy"
+                    src="https://vibe.filesafe.space/1782173157380806648/assets/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.png"
+                    alt="Deck Staining/Painting"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
@@ -281,16 +281,16 @@ const Index = () => {
               </CarouselItem>
 
               <CarouselItem className="md:basis-1/2 lg:basis-2/5">
-                <motion.div 
+                <motion.div
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6, delay: 1.0 }}
                   className="group relative overflow-hidden aspect-[4/3] md:aspect-auto md:h-[500px] w-full"
                 >
-                  <img 
-                    src="https://vibe.filesafe.space/1782173157380806648/assets/b5125b98-579b-4cd1-bbdd-dbccbe16e4f7.png" 
-                    alt="Commercial & Specialty Projects" 
+                  <img loading="lazy"
+                    src="https://vibe.filesafe.space/1782173157380806648/assets/b5125b98-579b-4cd1-bbdd-dbccbe16e4f7.png"
+                    alt="Commercial & Specialty Projects"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
@@ -304,7 +304,7 @@ const Index = () => {
                 </motion.div>
               </CarouselItem>
             </CarouselContent>
-            
+
             <div className="flex justify-center gap-4 mt-12">
               <CarouselPrevious className="static transform-none bg-primary text-primary-foreground border-primary hover:bg-primary/90 hover:text-primary-foreground h-12 w-12" />
               <CarouselNext className="static transform-none bg-primary text-primary-foreground border-primary hover:bg-primary/90 hover:text-primary-foreground h-12 w-12" />
@@ -314,7 +314,7 @@ const Index = () => {
       </section>
 
       {/* Process Section */}
-      <ProcessSection 
+      <ProcessSection
         title="Our Painting Process"
         description="At Pine St. Painting, we take pride in our rigorous work ethic and process. Here is a brief overview of the journey we'll take together on your project."
         steps={[
@@ -360,7 +360,7 @@ const Index = () => {
               See All Articles <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
           </div>
-          
+
           <Carousel
             opts={{
               align: "start",
@@ -402,7 +402,7 @@ const Index = () => {
                 }
               ].map((article, i) => (
                 <CarouselItem key={i} className="md:basis-1/2 lg:basis-1/3">
-                  <motion.div 
+                  <motion.div
                     initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
@@ -411,8 +411,8 @@ const Index = () => {
                   >
                     <Link to={`/insights/${article.id}`} className="block h-full border border-border bg-background overflow-hidden hover:border-primary/50 transition-colors">
                       <div className="aspect-[4/3] overflow-hidden relative">
-                        <img 
-                          src={article.image} 
+                        <img loading="lazy"
+                          src={article.image}
                           alt={article.title}
                           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                         />
@@ -431,7 +431,7 @@ const Index = () => {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            
+
             <div className="flex justify-center md:justify-end gap-4 mt-8">
               <CarouselPrevious className="static transform-none bg-background border-border hover:bg-primary hover:text-primary-foreground h-12 w-12" />
               <CarouselNext className="static transform-none bg-background border-border hover:bg-primary hover:text-primary-foreground h-12 w-12" />

@@ -80,22 +80,22 @@ export const Navbar = () => {
           {/* Logo - Left */}
           <div className="flex-shrink-0 xl:flex-1">
             <Link to="/" className="flex items-center relative group">
-              <img 
-                src="https://vibe.filesafe.space/1782173157380806648/attachments/a6bfeed4-22d4-43f7-a750-35c409be9ae7.webp?v=4" 
-                alt="Pine St. Painting" 
+              <img loading="lazy"
+                src="https://vibe.filesafe.space/1782173157380806648/attachments/a6bfeed4-22d4-43f7-a750-35c409be9ae7.webp?v=4"
+                alt="Pine St. Painting"
                 className="relative z-10 h-20 md:h-28 w-auto object-contain"
                 style={{ filter: "brightness(0) invert(1)" }}
               />
             </Link>
           </div>
-          
+
           {/* Navigation - Centered */}
           <div className="hidden xl:flex justify-center">
             <div className="flex items-center space-x-2">
               <Link to="/" className="text-white hover:text-primary transition-colors text-sm font-medium uppercase tracking-wider px-2 py-2">
                 Home
               </Link>
-              
+
               <NavigationMenu>
                 <NavigationMenuList>
                   <NavigationMenuItem>
@@ -110,7 +110,7 @@ export const Navbar = () => {
                               className="flex h-full w-full select-none flex-col justify-end rounded-none p-6 no-underline outline-none focus:shadow-md relative overflow-hidden group z-0"
                               to="/services"
                             >
-                              <img src="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png" alt="Services" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
+                              <img loading="lazy" src="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png" alt="Services" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
                               <div className="absolute inset-0 bg-gradient-to-b from-black/10 to-black/80 -z-10" />
                               <div className="mb-2 mt-4 text-lg font-serif text-white">
                                 All Services
@@ -152,7 +152,7 @@ export const Navbar = () => {
                               className="flex h-full w-full select-none flex-col justify-end rounded-none p-6 no-underline outline-none focus:shadow-md relative overflow-hidden group z-0"
                               to="/areas"
                             >
-                              <img src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png" alt="Areas" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
+                              <img loading="lazy" src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png" alt="Areas" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
                               <div className="absolute inset-0 bg-gradient-to-b from-black/10 to-black/80 -z-10" />
                               <div className="mb-2 mt-4 text-lg font-serif text-white">
                                 Coverage Map
@@ -196,7 +196,7 @@ export const Navbar = () => {
                               className="flex h-full w-full select-none flex-col justify-end rounded-none p-6 no-underline outline-none focus:shadow-md relative overflow-hidden group z-0"
                               to="/gallery"
                             >
-                              <img src="https://vibe.filesafe.space/1782173157380806648/assets/2ffce5be-6e9c-4132-9b67-1341c9a4f94d.png" alt="Portfolio" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
+                              <img loading="lazy" src="https://vibe.filesafe.space/1782173157380806648/assets/2ffce5be-6e9c-4132-9b67-1341c9a4f94d.png" alt="Portfolio" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
                               <div className="absolute inset-0 bg-gradient-to-b from-black/10 to-black/80 -z-10" />
                               <div className="mb-2 mt-4 text-lg font-serif text-white">
                                 Our Work
@@ -247,7 +247,7 @@ export const Navbar = () => {
                               className="flex h-full w-full select-none flex-col justify-end rounded-none p-6 no-underline outline-none focus:shadow-md relative overflow-hidden group z-0"
                               to="/insights"
                             >
-                              <img src="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png" alt="Insights" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
+                              <img loading="lazy" src="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png" alt="Insights" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
                               <div className="absolute inset-0 bg-gradient-to-b from-black/10 to-black/80 -z-10" />
                               <div className="mb-2 mt-4 text-lg font-serif text-white">
                                 Expert Advice
@@ -278,7 +278,7 @@ export const Navbar = () => {
                   </NavigationMenuItem>
                 </NavigationMenuList>
               </NavigationMenu>
-              
+
               <Link to="/about" className="text-white hover:text-primary transition-colors text-sm font-medium uppercase tracking-wider px-2 py-2">
                 About
               </Link>
@@ -295,7 +295,7 @@ export const Navbar = () => {
               <Link to="/contact">Get a Quote</Link>
             </Button>
           </div>
-          
+
           <div className="xl:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
@@ -318,10 +318,10 @@ export const Navbar = () => {
             >
               Home
             </Link>
-            
+
             {/* Mobile Services Accordion */}
             <div>
-              <button 
+              <button
                 onClick={() => setMobileServicesOpen(!mobileServicesOpen)}
                 className="w-full flex items-center justify-between px-3 py-3 rounded-none text-base font-medium text-white hover:text-primary hover:bg-white/5 border-b border-white/10"
               >
@@ -353,7 +353,7 @@ export const Navbar = () => {
 
             {/* Mobile Areas Accordion */}
             <div>
-              <button 
+              <button
                 onClick={() => setMobileAreasOpen(!mobileAreasOpen)}
                 className="w-full flex items-center justify-between px-3 py-3 rounded-none text-base font-medium text-white hover:text-primary hover:bg-white/5 border-b border-white/10"
               >
@@ -390,7 +390,7 @@ export const Navbar = () => {
 
             {/* Mobile Portfolio Accordion */}
             <div>
-              <button 
+              <button
                 onClick={() => setMobilePortfolioOpen(!mobilePortfolioOpen)}
                 className="w-full flex items-center justify-between px-3 py-3 rounded-none text-base font-medium text-white hover:text-primary hover:bg-white/5 border-b border-white/10"
               >
@@ -423,7 +423,7 @@ export const Navbar = () => {
 
             {/* Mobile Insights Accordion */}
             <div>
-              <button 
+              <button
                 onClick={() => setMobileInsightsOpen(!mobileInsightsOpen)}
                 className="w-full flex items-center justify-between px-3 py-3 rounded-none text-base font-medium text-white hover:text-primary hover:bg-white/5 border-b border-white/10"
               >
@@ -453,7 +453,7 @@ export const Navbar = () => {
             >
               About Us
             </Link>
-            
+
             <a
               href="tel:9059957015"
               className="flex items-center px-3 py-4 text-base font-medium text-white hover:text-primary"
@@ -461,7 +461,7 @@ export const Navbar = () => {
               <Phone className="w-5 h-5 mr-3" />
               905 995 7015
             </a>
-            
+
             <div className="pt-4">
               <Button asChild className="w-full bg-primary text-primary-foreground hover:bg-primary/90 rounded-none py-6 text-lg">
                 <Link to="/contact" onClick={() => setIsOpen(false)}>Get a Quote</Link>

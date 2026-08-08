@@ -12,9 +12,9 @@ const Insights = () => {
   return (
     <div className="w-full pt-24 bg-background min-h-screen">
       <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
-        
+
         {/* Header */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
@@ -29,7 +29,7 @@ const Insights = () => {
         </motion.div>
 
         {/* Featured Article (Magazine Style) */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -40,8 +40,8 @@ const Insights = () => {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center">
               <div className="lg:col-span-8 overflow-hidden relative">
                 <div className="aspect-[16/9] lg:aspect-[21/9] w-full">
-                  <img 
-                    src={featuredArticle.image} 
+                  <img loading="lazy"
+                    src={featuredArticle.image}
                     alt={featuredArticle.title}
                     className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
                   />
@@ -74,7 +74,7 @@ const Insights = () => {
         {/* Article Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
           {regularArticles.map((article, index) => (
-            <motion.div 
+            <motion.div
               key={article.id}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -83,8 +83,8 @@ const Insights = () => {
             >
               <Link to={`/insights/${article.id}`} className="group block">
                 <div className="aspect-[4/5] overflow-hidden mb-6 relative">
-                  <img 
-                    src={article.image} 
+                  <img loading="lazy"
+                    src={article.image}
                     alt={article.title}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />

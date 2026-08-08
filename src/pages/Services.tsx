@@ -74,7 +74,7 @@ export default function Services() {
       <section className="relative min-h-[70vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/70 z-10" />
-          <img
+          <img loading="eager" fetchPriority="high"
             src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png"
             alt="Premium painting services"
             className="w-full h-full object-cover"
@@ -131,16 +131,16 @@ export default function Services() {
                     transition={{ delay: index * 0.1 }}
                     className="group relative h-[600px] overflow-hidden bg-muted flex items-end"
                   >
-                    <img 
-                      src={service.image} 
-                      alt={service.title} 
+                    <img loading="lazy"
+                      src={service.image}
+                      alt={service.title}
                       className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent transition-opacity duration-500 group-hover:opacity-0" />
-                    
+
                     {/* Hover Overlay - Premium Dark Blur */}
                     <div className="absolute inset-0 bg-black/80 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-center p-10" />
-                    
+
                     {/* Content */}
                     <div className="relative z-10 p-8 w-full h-full flex flex-col justify-end">
                       {/* Default View */}
@@ -171,7 +171,7 @@ export default function Services() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            
+
             <div className="flex justify-center gap-4 mt-12">
               <CarouselPrevious className="static transform-none bg-primary text-primary-foreground border-primary hover:bg-primary/90 hover:text-primary-foreground h-12 w-12" />
               <CarouselNext className="static transform-none bg-primary text-primary-foreground border-primary hover:bg-primary/90 hover:text-primary-foreground h-12 w-12" />

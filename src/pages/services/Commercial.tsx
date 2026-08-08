@@ -25,22 +25,22 @@ export default function Commercial() {
     <div className="pt-24 min-h-screen bg-background">
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img 
-            src="https://vibe.filesafe.space/1782173157380806648/assets/8ef372fb-0453-444e-aba8-fc4b2b9a804d.png" 
-            alt="Bright modern luxury commercial boutique interior" 
+          <img loading="eager" fetchPriority="high"
+            src="https://vibe.filesafe.space/1782173157380806648/assets/8ef372fb-0453-444e-aba8-fc4b2b9a804d.png"
+            alt="Bright modern luxury commercial boutique interior"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/50" />
         </div>
         <div className="container relative z-10 px-4 text-center">
-          <motion.h1 
+          <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             className="text-5xl md:text-7xl font-serif text-white mb-6"
           >
             Commercial & Specialty Projects
           </motion.h1>
-          <motion.p 
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
@@ -74,9 +74,9 @@ export default function Commercial() {
               </Button>
             </div>
             <div className="aspect-[4/5] relative">
-              <img 
-                src="https://vibe.filesafe.space/1782173157380806648/assets/0986b57c-25ac-4c52-878b-8317453e5cfa.png" 
-                alt="Bright commercial retail space painting detail" 
+              <img loading="lazy"
+                src="https://vibe.filesafe.space/1782173157380806648/assets/0986b57c-25ac-4c52-878b-8317453e5cfa.png"
+                alt="Bright commercial retail space painting detail"
                 className="w-full h-full object-cover shadow-2xl"
               />
               <div className="absolute inset-0 border-2 border-primary/20 translate-x-4 translate-y-4 -z-10" />
@@ -85,9 +85,10 @@ export default function Commercial() {
         </div>
       </section>
 
-      <WhyInvestSection 
+      <WhyInvestSection
         title="Why Invest in Premium Commercial Painting?"
         image="https://vibe.filesafe.space/1782173157380806648/assets/60c8adf1-8d62-4d65-a70c-033f071996cc.png"
+        imageAlt="Modern commercial interior with professionally painted walls"
         reasons={[
           {
             title: "Brand Perception",
@@ -108,7 +109,7 @@ export default function Commercial() {
         ]}
       />
 
-      <ProcessSection 
+      <ProcessSection
         title="Our Commercial Process"
         description="A streamlined approach designed to deliver premium results with minimal impact on your business operations."
         steps={[
@@ -140,7 +141,7 @@ export default function Commercial() {
         ]}
       />
 
-      <ReasonsSection 
+      <ReasonsSection
         title="8 Reasons Why You Should Paint Your Commercial Space"
         description="Your physical business environment is one of your most powerful marketing tools. Here is why keeping it pristine matters."
         reasons={[
@@ -200,50 +201,50 @@ export default function Commercial() {
         ]}
       />
 
-      <CategorizedFAQ 
+      <CategorizedFAQ
         categories={[
           {
             category: "Comprehensive Commercial Painting FAQs",
             questions: [
-              { 
-                q: "Can you paint our retail store or office overnight?", 
-                a: "Absolutely. We offer flexible, after-hours, weekend, and overnight scheduling to ensure zero disruption to your daily operations or retail hours. We use fast-drying, low-VOC and zero-VOC products so the space is completely ready, clean, and odor-free for your customers and staff the very next morning." 
+              {
+                q: "Can you paint our retail store or office overnight?",
+                a: "Absolutely. We offer flexible, after-hours, weekend, and overnight scheduling to ensure zero disruption to your daily operations or retail hours. We use fast-drying, low-VOC and zero-VOC products so the space is completely ready, clean, and odor-free for your customers and staff the very next morning."
               },
-              { 
-                q: "Are you fully insured and WSIB compliant?", 
-                a: "Yes. Pine St. Painting is fully insured with extensive $5M+ commercial liability coverage, and all of our workers are fully covered and in good standing under WSIB. We provide all necessary clearance certificates and insurance documentation to your property managers prior to starting any project." 
+              {
+                q: "Are you fully insured and WSIB compliant?",
+                a: "Yes. Pine St. Painting is fully insured with extensive $5M+ commercial liability coverage, and all of our workers are fully covered and in good standing under WSIB. We provide all necessary clearance certificates and insurance documentation to your property managers prior to starting any project."
               },
-              { 
-                q: "Do you handle new commercial builds or just repaints?", 
-                a: "We handle both. We work closely with general contractors, architects, and designers on new luxury commercial build-outs, and we work directly with business owners or property managers for premium repaints, rebranding rollouts, and tenant improvements." 
+              {
+                q: "Do you handle new commercial builds or just repaints?",
+                a: "We handle both. We work closely with general contractors, architects, and designers on new luxury commercial build-outs, and we work directly with business owners or property managers for premium repaints, rebranding rollouts, and tenant improvements."
               },
-              { 
-                q: "How much do commercial painters charge in Orillia, Barrie, or Collingwood?", 
-                a: <span>Commercial painting investment depends entirely on the building size, operational hours, safety requirements, and specialized coatings needed. Pine St. Painting is known throughout Orillia, Barrie, Collingwood, and surrounding regions for delivering high-durability commercial work at fair, competitive rates. We provide a comprehensive <Link to="/contact" className="text-primary hover:underline">free consultation and itemized proposal</Link> specific to your commercial property.</span> 
+              {
+                q: "How much do commercial painters charge in Orillia, Barrie, or Collingwood?",
+                a: <span>Commercial painting investment depends entirely on the building size, operational hours, safety requirements, and specialized coatings needed. Pine St. Painting is known throughout Orillia, Barrie, Collingwood, and surrounding regions for delivering high-durability commercial work at fair, competitive rates. We provide a comprehensive <Link to="/contact" className="text-primary hover:underline">free consultation and itemized proposal</Link> specific to your commercial property.</span>
               },
-              { 
-                q: "What kind of paint do you use for high-traffic commercial spaces?", 
-                a: "Standard residential paint will not survive in a commercial environment. We specify commercial-grade coatings tailored to the space. This includes advanced scuff-resistant acrylics for retail walls, pre-catalyzed waterborne epoxies for high-durability areas, and specialized industrial enamels for high-touch surfaces." 
+              {
+                q: "What kind of paint do you use for high-traffic commercial spaces?",
+                a: "Standard residential paint will not survive in a commercial environment. We specify commercial-grade coatings tailored to the space. This includes advanced scuff-resistant acrylics for retail walls, pre-catalyzed waterborne epoxies for high-durability areas, and specialized industrial enamels for high-touch surfaces."
               },
-              { 
-                q: "Do you apply fire-retardant or specialty coatings?", 
-                a: "Yes. Depending on your building code requirements and specific industry needs, we can apply certified fire-retardant intumescent coatings, anti-graffiti paints for exterior surfaces, and specialized industrial epoxies for floors or demanding environments." 
+              {
+                q: "Do you apply fire-retardant or specialty coatings?",
+                a: "Yes. Depending on your building code requirements and specific industry needs, we can apply certified fire-retardant intumescent coatings, anti-graffiti paints for exterior surfaces, and specialized industrial epoxies for floors or demanding environments."
               },
-              { 
-                q: "What is a DTM coating and when is it used?", 
-                a: <span>Direct-To-Metal (DTM) coatings are specialized industrial paints formulated to adhere directly to steel and aluminum without requiring a separate primer. They contain rust-inhibitive properties and are perfect for commercial metal doors, window frames, and exposed structural beams. Learn more in our <Link to="/insights/paint-types" className="text-primary hover:underline">Paint Types Guide</Link>.</span> 
+              {
+                q: "What is a DTM coating and when is it used?",
+                a: <span>Direct-To-Metal (DTM) coatings are specialized industrial paints formulated to adhere directly to steel and aluminum without requiring a separate primer. They contain rust-inhibitive properties and are perfect for commercial metal doors, window frames, and exposed structural beams. Learn more in our <Link to="/insights/paint-types" className="text-primary hover:underline">Paint Types Guide</Link>.</span>
               },
-              { 
-                q: "Can you match our brand's specific corporate colors?", 
-                a: "Yes. Brand consistency is critical for commercial spaces. We can perfectly color-match any corporate hex code, Pantone color, or physical sample you provide using advanced spectrophotometer technology to ensure your physical space exactly matches your brand guidelines." 
+              {
+                q: "Can you match our brand's specific corporate colors?",
+                a: "Yes. Brand consistency is critical for commercial spaces. We can perfectly color-match any corporate hex code, Pantone color, or physical sample you provide using advanced spectrophotometer technology to ensure your physical space exactly matches your brand guidelines."
               },
-              { 
-                q: "How do you protect our inventory and office equipment during painting?", 
-                a: "We treat your commercial space with the same care as a luxury residence. All inventory, desks, computers, and retail displays are carefully moved or covered with new, pristine plastic sheeting. Floors are protected with heavy-duty commercial drop cloths and Ram Board where necessary." 
+              {
+                q: "How do you protect our inventory and office equipment during painting?",
+                a: "We treat your commercial space with the same care as a luxury residence. All inventory, desks, computers, and retail displays are carefully moved or covered with new, pristine plastic sheeting. Floors are protected with heavy-duty commercial drop cloths and Ram Board where necessary."
               },
-              { 
-                q: "Do you offer maintenance painting contracts?", 
-                a: "Yes. For property managers and high-traffic retail brands, we offer ongoing maintenance contracts. This ensures that high-wear areas, scuffed walls, and damaged trim are regularly touched up on a scheduled basis, keeping your commercial space looking pristine year-round." 
+              {
+                q: "Do you offer maintenance painting contracts?",
+                a: "Yes. For property managers and high-traffic retail brands, we offer ongoing maintenance contracts. This ensures that high-wear areas, scuffed walls, and damaged trim are regularly touched up on a scheduled basis, keeping your commercial space looking pristine year-round."
               }
             ]
           }

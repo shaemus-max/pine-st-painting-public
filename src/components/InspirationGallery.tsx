@@ -17,7 +17,7 @@ export const InspirationGallery = ({ title, description, items }: { title: strin
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {items.map((item, idx) => (
-            <motion.div 
+            <motion.div
               key={idx}
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -26,7 +26,7 @@ export const InspirationGallery = ({ title, description, items }: { title: strin
               className="group relative overflow-hidden aspect-[4/5] border border-border"
             >
               {item.image ? (
-                <img src={item.image} alt={item.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                <img loading="lazy" src={item.image} alt={item.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
               ) : (
                 <div className="w-full h-full" style={{ backgroundColor: item.color }}></div>
               )}

@@ -178,27 +178,27 @@ export default function Gallery() {
       <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden mb-20 pt-20">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-background/30 mix-blend-multiply z-10" />
-          <motion.div 
+          <motion.div
             className="absolute inset-0 w-full h-[120%] -top-[10%]"
             initial={{ y: "0%" }}
             animate={{ y: "10%" }}
             transition={{ duration: 1.5, ease: "easeOut" }}
           >
-            <img 
-              src="https://vibe.filesafe.space/1782173157380806648/assets/953518d7-72c9-4c43-b9fd-db37ec501633.png" 
-              alt="Beautifully painted country kitchen" 
+            <img loading="eager" fetchPriority="high"
+              src="https://vibe.filesafe.space/1782173157380806648/assets/953518d7-72c9-4c43-b9fd-db37ec501633.png"
+              alt="Beautifully painted country kitchen"
               className="w-full h-full object-cover"
             />
           </motion.div>
         </div>
-        
+
         <div className="container relative z-20 px-4 sm:px-6 lg:px-8 mx-auto text-center mt-10">
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             className="max-w-5xl mx-auto bg-black/40 backdrop-blur-md border border-white/10 p-8 md:p-16 shadow-2xl"
           >
-            <motion.h1 
+            <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1 }}
@@ -206,7 +206,7 @@ export default function Gallery() {
             >
               Masterful Transformations & <span className="text-[#c9a84c] italic">Fine Finish Painting</span>
             </motion.h1>
-            <motion.p 
+            <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
@@ -221,7 +221,7 @@ export default function Gallery() {
           {/* Projects Transformations */}
           <div className="mb-32">
             <h2 className="text-4xl md:text-5xl font-serif mb-12 text-center">Projects Transformations</h2>
-            
+
             <Carousel
               opts={{
                 align: "start",
@@ -241,13 +241,13 @@ export default function Gallery() {
                       className="group relative overflow-hidden rounded-none cursor-pointer aspect-[4/3] md:aspect-[16/10]"
                       onClick={() => setSelectedProject(project)}
                     >
-                      <img 
-                        src={project.thumbnail} 
+                      <img loading="lazy"
+                        src={project.thumbnail}
                         alt={project.title}
                         className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/10 opacity-80 group-hover:opacity-90 transition-opacity duration-500" />
-                      
+
                       <div className="absolute inset-0 p-8 md:p-10 flex flex-col justify-end">
                         <span className="text-primary text-sm tracking-widest uppercase mb-3 font-medium translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 delay-100">
                           {project.category}
@@ -255,7 +255,7 @@ export default function Gallery() {
                         <h3 className="text-white text-3xl md:text-4xl font-serif mb-6 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
                           {project.title}
                         </h3>
-                        
+
                         <div className="flex items-center gap-2 text-primary font-medium opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 delay-200">
                           <span>Explore Project</span>
                           <ArrowRight className="w-4 h-4" />
@@ -270,27 +270,6 @@ export default function Gallery() {
                 <CarouselNext className="static transform-none bg-primary text-primary-foreground border-primary hover:bg-primary/90 hover:text-primary-foreground h-12 w-12" />
               </div>
             </Carousel>
-          </div>
-
-          {/* SEO Buffer Heading */}
-          <div className="py-24 text-center max-w-4xl mx-auto px-4 border-t border-border/50">
-            <motion.h2 
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="text-3xl md:text-4xl lg:text-5xl font-serif leading-tight mb-6"
-            >
-              Elevating Spaces with Masterful Craftsmanship & Premium Finishes
-            </motion.h2>
-            <motion.p 
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1 }}
-              className="text-lg text-muted-foreground font-light"
-            >
-              From historic restorations to modern luxury homes, our portfolio showcases the meticulous attention to detail and uncompromising quality that defines Pine St. Painting. Explore our curated gallery of residential and commercial painting projects.
-            </motion.p>
           </div>
 
           {/* Grid Presentation */}
@@ -310,9 +289,9 @@ export default function Gallery() {
                 className="group relative w-full aspect-square rounded-none overflow-hidden cursor-pointer border border-border/50"
                 onClick={() => setSelectedImage(image)}
               >
-                <img 
-                  src={image.src} 
-                  alt={image.title} 
+                <img loading="lazy"
+                  src={image.src}
+                  alt={image.title}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-6 opacity-80 group-hover:opacity-100 transition-opacity duration-500">
@@ -336,7 +315,7 @@ export default function Gallery() {
             className="fixed inset-0 z-[100] flex items-center justify-center bg-black/95 p-4 md:p-12 backdrop-blur-md"
             onClick={() => setSelectedImage(null)}
           >
-            <button 
+            <button
               className="absolute top-6 right-6 md:top-10 md:right-10 text-white/70 hover:text-white bg-white/10 hover:bg-white/20 rounded-full p-3 transition-colors z-[110]"
               onClick={(e) => { e.stopPropagation(); setSelectedImage(null); }}
             >
@@ -350,10 +329,10 @@ export default function Gallery() {
               className="relative w-full max-w-7xl max-h-[90vh] flex flex-col rounded-xl overflow-hidden shadow-2xl"
               onClick={(e) => e.stopPropagation()}
             >
-              <img 
-                src={selectedImage.src} 
-                alt={selectedImage.title} 
-                className="w-full h-full object-contain max-h-[80vh]" 
+              <img loading="lazy"
+                src={selectedImage.src}
+                alt={selectedImage.title}
+                className="w-full h-full object-contain max-h-[80vh]"
               />
               <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent p-8 md:p-12">
                 <span className="text-primary text-sm tracking-widest uppercase mb-2 block font-medium">{selectedImage.category}</span>
@@ -374,7 +353,7 @@ export default function Gallery() {
             transition={{ duration: 0.4 }}
             className="fixed inset-0 z-[100] bg-background flex flex-col md:flex-row overflow-y-auto md:overflow-hidden"
           >
-            <button 
+            <button
               className="fixed top-4 right-4 md:top-8 md:right-8 text-white hover:text-black bg-black/50 hover:bg-white backdrop-blur-md rounded-full p-3 transition-all z-[110] shadow-lg border border-white/20"
               onClick={() => setSelectedProject(null)}
             >
@@ -383,7 +362,7 @@ export default function Gallery() {
 
             {/* Left Column (Sticky Editorial Sidebar) */}
             <div className="w-full md:w-[40%] lg:w-[35%] h-auto md:h-full bg-card border-b md:border-b-0 md:border-r border-border p-8 md:p-16 flex flex-col md:overflow-y-auto z-10 relative">
-              
+
               <div className="mt-8 md:mt-4 flex-grow">
                 <span className="text-primary text-sm tracking-widest uppercase mb-4 block font-medium">
                   {selectedProject.category}
@@ -391,13 +370,13 @@ export default function Gallery() {
                 <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif mb-8 leading-tight">
                   {selectedProject.title}
                 </h2>
-                
+
                 <div className="space-y-8">
                   <div>
                     <h4 className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-2 border-b border-border pb-2">Scope of Work</h4>
                     <p className="text-lg">{selectedProject.scope}</p>
                   </div>
-                  
+
                   <div>
                     <h4 className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-2 border-b border-border pb-2">The Project</h4>
                     <p className="text-lg text-muted-foreground leading-relaxed whitespace-pre-wrap">
@@ -412,7 +391,7 @@ export default function Gallery() {
             <div className="w-full md:w-[60%] lg:w-[65%] h-auto md:h-full md:overflow-y-auto bg-black relative">
               <div className="flex flex-col">
                 {selectedProject.media.map((item, i) => (
-                  <motion.div 
+                  <motion.div
                     key={i}
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -420,9 +399,9 @@ export default function Gallery() {
                     transition={{ duration: 0.6, delay: i * 0.1 }}
                     className="w-full"
                   >
-                    <img 
-                      src={item.url} 
-                      alt={`${selectedProject.title} - Image ${i + 1}`} 
+                    <img loading="lazy"
+                      src={item.url}
+                      alt={`${selectedProject.title} - Image ${i + 1}`}
                       className="w-full h-auto object-cover"
                     />
                   </motion.div>

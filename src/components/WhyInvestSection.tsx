@@ -6,9 +6,10 @@ export interface Reason {
   icon?: React.ReactNode;
 }
 
-export const WhyInvestSection = ({ title, reasons, image }: { title: string, reasons: Reason[], image?: string }) => {
+export const WhyInvestSection = ({ title, reasons, image, imageAlt }: { title: string, reasons: Reason[], image?: string, imageAlt?: string }) => {
   const defaultImage = "https://vibe.filesafe.space/1782173157380806648/assets/dbc874a6-d694-46ce-907d-b8e9ddf68788.png"; // Premium dark luxury interior
   const displayImage = image || defaultImage;
+  const displayImageAlt = imageAlt || "Luxury interior painted by Pine St. Painting";
 
   return (
     <section className="py-24 bg-zinc-950 text-white overflow-hidden">
@@ -21,9 +22,10 @@ export const WhyInvestSection = ({ title, reasons, image }: { title: string, rea
             className="relative aspect-[3/4] lg:aspect-auto lg:h-[750px] overflow-hidden"
           >
             <div className="absolute inset-0 bg-zinc-950/20 z-10" />
-            <img 
-              src={displayImage} 
-              alt="Luxury Interior" 
+            <img
+              src={displayImage}
+              alt={displayImageAlt}
+              loading="lazy"
               className="w-full h-full object-cover"
             />
             {/* Elegant border accent */}

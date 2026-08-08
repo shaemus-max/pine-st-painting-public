@@ -15,17 +15,17 @@ const ArticleDetail = () => {
   return (
     <div className="w-full pt-32 bg-background min-h-screen">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
-        
+
         {/* Back Link */}
-        <Link 
-          to="/insights" 
+        <Link
+          to="/insights"
           className="inline-flex items-center text-sm font-medium uppercase tracking-wider text-muted-foreground hover:text-primary transition-colors mb-12"
         >
           <ArrowLeft className="mr-2 w-4 h-4" /> Back to Insights
         </Link>
 
         {/* Article Header */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
@@ -46,14 +46,14 @@ const ArticleDetail = () => {
       </div>
 
       {/* Featured Image */}
-      <motion.div 
+      <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8, delay: 0.2 }}
         className="w-full aspect-[21/9] md:aspect-[21/9] max-h-[70vh] overflow-hidden mb-20"
       >
-        <img 
-          src={article.image} 
+        <img loading="lazy"
+          src={article.image}
           alt={article.title}
           className="w-full h-full object-cover"
         />
@@ -61,7 +61,7 @@ const ArticleDetail = () => {
 
       {/* Article Content */}
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-3xl pb-32">
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -101,7 +101,7 @@ const ArticleDetail = () => {
         <div className="mt-24 pt-12 border-t border-border flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 rounded-full bg-zinc-200 overflow-hidden">
-              <img src="https://vibe.filesafe.space/1782173157380806648/attachments/ec3931bb-37de-46ca-bac5-067e722d5bd2.png" alt="Author" className="w-full h-full object-cover object-top" />
+              <img loading="lazy" src="https://vibe.filesafe.space/1782173157380806648/attachments/ec3931bb-37de-46ca-bac5-067e722d5bd2.png" alt="Author" className="w-full h-full object-cover object-top" />
             </div>
             <div>
               <p className="text-sm font-medium uppercase tracking-wider">Written by</p>

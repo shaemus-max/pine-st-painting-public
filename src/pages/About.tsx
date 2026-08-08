@@ -8,7 +8,7 @@ const About = () => {
     <div className="w-full pt-24 bg-background">
       <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
@@ -24,17 +24,17 @@ const About = () => {
               Led by Jacob, our crew brings years of specialized experience in high-end finishes, ensuring that every brushstroke contributes to the flawless aesthetic of your home.
             </p>
           </motion.div>
-          
-          <motion.div 
+
+          <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8 }}
             className="relative aspect-[4/5] max-w-md mx-auto lg:ml-auto"
           >
             <div className="absolute inset-0 bg-primary/20 translate-x-4 translate-y-4 -z-10" />
-            <img 
-              src="https://vibe.filesafe.space/1782173157380806648/attachments/d19c26c5-3642-4593-8164-401a44d51fdb.png" 
-              alt="Jacob, Owner of Pine St. Painting" 
+            <img loading="eager" fetchPriority="high"
+              src="https://vibe.filesafe.space/1782173157380806648/attachments/d19c26c5-3642-4593-8164-401a44d51fdb.png"
+              alt="Jacob, Owner of Pine St. Painting"
               className="w-full h-full object-cover object-top shadow-2xl"
             />
           </motion.div>
@@ -58,7 +58,7 @@ const About = () => {
               description: "Transparent pricing and reliable scheduling. We respect your time and your investment."
             }
           ].map((val, index) => (
-            <motion.div 
+            <motion.div
               key={index}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -73,7 +73,7 @@ const About = () => {
           ))}
         </div>
 
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}

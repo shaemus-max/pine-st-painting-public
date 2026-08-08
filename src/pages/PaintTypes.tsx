@@ -114,9 +114,9 @@ const PaintTypes = () => {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-black/60 mix-blend-multiply z-10" />
-          <img 
-            src="https://vibe.filesafe.space/1782173157380806648/assets/4aa35f9a-8c0b-4fc9-ac10-c4ff7cae14b3.png" 
-            alt="Different types of paint" 
+          <img loading="eager" fetchPriority="high"
+            src="https://vibe.filesafe.space/1782173157380806648/assets/4aa35f9a-8c0b-4fc9-ac10-c4ff7cae14b3.png"
+            alt="Different types of paint"
             className="w-full h-full object-cover"
           />
         </div>
@@ -144,7 +144,7 @@ const PaintTypes = () => {
                 <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
                   While they may look similar in the can, interior and exterior paints are engineered for entirely different environments. Using the wrong type can lead to premature failure, peeling, or poor indoor air quality.
                 </p>
-                
+
                 <div className="space-y-8 mt-8">
                   <div className="bg-background p-6 border border-border shadow-sm">
                     <h3 className="text-2xl font-serif mb-3 text-foreground">Exterior Paint</h3>
@@ -157,9 +157,9 @@ const PaintTypes = () => {
                 </div>
               </div>
               <div className="relative h-[600px] w-full">
-                <img 
-                  src="https://vibe.filesafe.space/1782173157380806648/assets/f9f6aabd-795a-45c6-8e00-f95caeac5caf.png" 
-                  alt="Interior and exterior painting differences" 
+                <img loading="lazy"
+                  src="https://vibe.filesafe.space/1782173157380806648/assets/f9f6aabd-795a-45c6-8e00-f95caeac5caf.png"
+                  alt="Interior and exterior painting differences"
                   className="absolute inset-0 w-full h-full object-cover shadow-2xl"
                 />
                 <div className="absolute inset-0 border-8 border-background/20 m-4 pointer-events-none"></div>
@@ -181,7 +181,7 @@ const PaintTypes = () => {
 
           <div className="grid md:grid-cols-3 gap-8">
             {baseTypes.map((base, index) => (
-              <motion.div 
+              <motion.div
                 key={index}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -190,9 +190,9 @@ const PaintTypes = () => {
                 className="group bg-card border border-border overflow-hidden hover:shadow-xl transition-all duration-300"
               >
                 <div className="aspect-[4/3] overflow-hidden relative">
-                  <img 
-                    src={base.image} 
-                    alt={base.title} 
+                  <img loading="lazy"
+                    src={base.image}
+                    alt={base.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
@@ -226,7 +226,7 @@ const PaintTypes = () => {
       {/* Specialty Coatings */}
       <section className="py-24 bg-zinc-900 text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 pointer-events-none">
-           <img src="https://vibe.filesafe.space/1782173157380806648/assets/8bf14819-4cff-45df-b803-78467aed1e10.png" alt="Texture" className="w-full h-full object-cover" />
+           <img loading="lazy" src="https://vibe.filesafe.space/1782173157380806648/assets/8bf14819-4cff-45df-b803-78467aed1e10.png" alt="Texture" className="w-full h-full object-cover" />
         </div>
         <div className="container mx-auto px-4 max-w-6xl relative z-10">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeIn} className="mb-16">
@@ -238,7 +238,7 @@ const PaintTypes = () => {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {specialtyCoatings.map((coating, index) => (
-              <motion.div 
+              <motion.div
                 key={index}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -265,15 +265,15 @@ const PaintTypes = () => {
         <div className="container mx-auto px-4 max-w-5xl">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeIn} className="flex flex-col md:flex-row items-center gap-12 bg-card border border-border p-8 md:p-12 shadow-lg relative overflow-hidden">
             <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -mr-20 -mt-20"></div>
-            
+
             <div className="md:w-2/5 shrink-0">
-              <img 
-                src="https://vibe.filesafe.space/1782173157380806648/attachments/3c76d391-66a9-420f-8e62-86c5df339991.jpg" 
-                alt="Applying primer" 
+              <img loading="lazy"
+                src="https://vibe.filesafe.space/1782173157380806648/attachments/3c76d391-66a9-420f-8e62-86c5df339991.jpg"
+                alt="Applying primer"
                 className="w-full aspect-square object-cover shadow-xl border-4 border-white dark:border-zinc-800"
               />
             </div>
-            
+
             <div className="md:w-3/5 relative z-10">
               <span className="text-primary font-medium tracking-widest uppercase text-sm mb-3 block">The Foundation</span>
               <h2 className="text-4xl font-serif mb-6">The Power of Primer</h2>

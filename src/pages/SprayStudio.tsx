@@ -21,16 +21,16 @@ const SprayStudio = () => {
       {/* Hero Section */}
       <section className="relative min-h-[80vh] flex items-center justify-center overflow-hidden bg-[#0d0d0d]">
         <div className="absolute inset-0 z-0">
-          <img 
-            src="https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png" 
-            alt="Fine Finish Spray Studio" 
+          <img loading="eager" fetchPriority="high"
+            src="https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png"
+            alt="Fine Finish Spray Studio"
             className="w-full h-full object-cover opacity-40"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
         </div>
-        
+
         <div className="container relative z-10 px-4 text-center mt-20">
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
@@ -83,10 +83,10 @@ const SprayStudio = () => {
                     </div>
                     <div className="space-y-2">
                       <Label htmlFor="project">Project Details</Label>
-                      <Textarea 
-                        id="project" 
+                      <Textarea
+                        id="project"
                         name="project"
-                        placeholder="Tell us about your project (e.g., Kitchen cabinets, built-in bookshelves)..." 
+                        placeholder="Tell us about your project (e.g., Kitchen cabinets, built-in bookshelves)..."
                         className="min-h-[100px] rounded-none bg-card border-border"
                         required
                       />
@@ -111,21 +111,21 @@ const SprayStudio = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl text-center">
           <h2 className="text-4xl md:text-5xl font-serif mb-8">Elevating the Standard of Finish</h2>
           <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-            While we've always delivered exceptional fine finish work on-site, our new dedicated spray studio allows us to achieve true factory-grade perfection in a completely controlled environment. 
+            While we've always delivered exceptional fine finish work on-site, our new dedicated spray studio allows us to achieve true factory-grade perfection in a completely controlled environment.
           </p>
           <p className="text-lg text-muted-foreground leading-relaxed">
             From custom kitchen cabinetry to heritage doors and bespoke millwork, our climate-controlled, dust-free facility will feature state-of-the-art ventilation and drying racks, ensuring every piece receives the flawless, durable finish it deserves.
           </p>
         </div>
       </section>
-      
+
       {/* Fenelon Falls Promotion Section */}
       <section className="py-24 bg-[#0d0d0d] relative overflow-hidden border-t border-primary/20">
         <div className="absolute inset-0 z-0 opacity-20">
           <div className="absolute inset-0 bg-[url('https://vibe.filesafe.space/1782173157380806648/assets/1f51a75a-a4ee-4dc6-bcd9-baba47f10e51.png')] bg-cover bg-center mix-blend-overlay"></div>
           <div className="absolute inset-0 bg-gradient-to-b from-[#0d0d0d] via-transparent to-[#0d0d0d]"></div>
         </div>
-        
+
         <div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl text-center">
           <div className="inline-block border border-primary/30 px-4 py-1.5 mb-8 rounded-full text-primary tracking-widest uppercase text-sm font-medium bg-black/50 backdrop-blur-sm">
             Community Initiative
@@ -144,7 +144,7 @@ const SprayStudio = () => {
               "We believe in building lasting relationships through uncompromising quality, honest communication, and true craftsmanship. We look forward to bringing our standard of excellence to your home."
             </p>
           </div>
-          
+
           <div className="mt-12 flex flex-col sm:flex-row gap-6 justify-center items-center">
             <Dialog>
               <DialogTrigger asChild>
@@ -182,10 +182,10 @@ const SprayStudio = () => {
                   </div>
                   <div className="space-y-2">
                     <Label htmlFor="ff-project">Project Details</Label>
-                    <Textarea 
-                      id="ff-project" 
+                    <Textarea
+                      id="ff-project"
                       name="project"
-                      placeholder="Tell us about your project (e.g., Interior painting, exterior deck, kitchen cabinets)..." 
+                      placeholder="Tell us about your project (e.g., Interior painting, exterior deck, kitchen cabinets)..."
                       className="min-h-[100px] rounded-none bg-card border-border"
                       required
                     />
@@ -208,7 +208,7 @@ const SprayStudio = () => {
         </div>
       </section>
 
-      <ProcessSection 
+      <ProcessSection
         title="The Studio Process"
         description="A glimpse into how our new facility will transform your cabinetry and millwork."
         steps={[
