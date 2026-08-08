@@ -130,7 +130,7 @@ const ArticleDetail = () => {
         <div className="mt-24 pt-12 border-t border-border flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 rounded-full bg-zinc-200 overflow-hidden">
-              <img loading="lazy" src="https://vibe.filesafe.space/1782173157380806648/attachments/ec3931bb-37de-46ca-bac5-067e722d5bd2.png" alt="Author" className="w-full h-full object-cover object-top" />
+              <img loading="lazy" src="/images/ec3931bb-37de-46ca-bac5-067e722d5bd2.webp" alt="Author" className="w-full h-full object-cover object-top" />
             </div>
             <div>
               <p className="text-sm font-medium uppercase tracking-wider">Written by</p>

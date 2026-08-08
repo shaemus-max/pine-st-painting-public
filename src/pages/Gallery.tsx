@@ -13,42 +13,42 @@ import { SEO } from "@/seo/SEO";
 
 const galleryImages = [
   {
-    src: "https://vibe.filesafe.space/1782173157380806648/attachments/2cb4fc9b-fbae-432d-88bb-28806ab8201c.jpg",
+    src: "/images/2cb4fc9b-fbae-432d-88bb-28806ab8201c.webp",
     title: "Modern Living Room",
     category: "Interior"
   },
   {
-    src: "https://vibe.filesafe.space/1782173157380806648/attachments/59dd703c-99be-4712-b9dd-da5b3407a34c.jpg",
+    src: "/images/59dd703c-99be-4712-b9dd-da5b3407a34c.webp",
     title: "Kitchen Transformation",
     category: "Cabinets"
   },
   {
-    src: "https://vibe.filesafe.space/1782173157380806648/attachments/29390593-255b-48f2-8340-941994c96d68.jpg",
+    src: "/images/29390593-255b-48f2-8340-941994c96d68.webp",
     title: "Porch Restoration",
     category: "Decks"
   },
   {
-    src: "https://vibe.filesafe.space/1782173157380806648/attachments/9f73274d-ed70-46bc-a5b6-831aa730fa56.jpg",
+    src: "/images/9f73274d-ed70-46bc-a5b6-831aa730fa56.webp",
     title: "Bathroom Refresh",
     category: "Interior"
   },
   {
-    src: "https://vibe.filesafe.space/1782173157380806648/attachments/7f0a1d25-5b8c-48d4-9f69-0ba1e4546f17.jpg",
+    src: "/images/7f0a1d25-5b8c-48d4-9f69-0ba1e4546f17.webp",
     title: "Deck Staining",
     category: "Decks"
   },
   {
-    src: "https://vibe.filesafe.space/1782173157380806648/attachments/63a434db-b2ac-40c5-b723-d90a01c7c0d0.jpg",
+    src: "/images/63a434db-b2ac-40c5-b723-d90a01c7c0d0.webp",
     title: "Wall Restoration",
     category: "Interior"
   },
   {
-    src: "https://vibe.filesafe.space/1782173157380806648/attachments/39b11a71-0116-4a05-b8e7-4096279bb546.jpg",
+    src: "/images/39b11a71-0116-4a05-b8e7-4096279bb546.webp",
     title: "Drywall Repair",
     category: "Interior"
   },
   {
-    src: "https://vibe.filesafe.space/1782173157380806648/attachments/420c5eb4-cb9f-4f2f-aaee-8a4d8f6be248.jpg",
+    src: "/images/420c5eb4-cb9f-4f2f-aaee-8a4d8f6be248.webp",
     title: "Bathroom Restoration",
     category: "Interior"
   }
@@ -61,26 +61,26 @@ const projects = [
     category: "Cottage Restoration",
     scope: "Interior, Exterior, Custom Millwork",
     description: "Some projects don't just transform a home.\nThey help bring a vision to life.\nThis project on Oaks Island, Georgian Bay, gave me the opportunity to be part of a remarkable cottage restoration, where every detail mattered—from exposed framing and raw wood to the finished spaces you see here.\n\nThroughout the project we:\n• Sealed and spray-finished knotty pine ceilings and exposed beams.\n• Finished premium custom interior millwork throughout the cottage.\n• Restored weathered cedar and exterior woodwork.\n• Custom colour matched the existing charred timber cladding so the new cedar soffits and screened porch blended seamlessly with the original architecture.\n• Completed extensive masking and surface preparation before every stage of spraying to ensure crisp, clean finishes throughout.\n\nThe finished photos are always the easiest to appreciate.\nWhat they don't show are the countless hours of preparation, coordination, and attention to detail that make a project like this possible.\nBeing part of a project like this was an experience I'll always be grateful for, and watching it evolve from exposed framing to finished craftsmanship made every hour worthwhile.\n\n📍 Oaks Island, Georgian Bay\nProudly serving Southern Georgian Bay, Simcoe County & Muskoka.",
-    thumbnail: "https://vibe.filesafe.space/1782173157380806648/attachments/443a4502-1e2d-47c5-bca4-6433a99cede5.jpg",
+    thumbnail: "/images/443a4502-1e2d-47c5-bca4-6433a99cede5.webp",
     media: [
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/443a4502-1e2d-47c5-bca4-6433a99cede5.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/3a7cbbab-0303-4885-9ed6-b12397dece4c.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/36490e77-abc9-4d1c-91ad-5d96d7cda394.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/c33eaa72-9711-457b-a1c4-7f9fe386fb6b.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/f65bafb7-bb69-459c-a946-c245ad61cb60.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/e743aad2-c020-4847-9a91-01155f781cbc.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/d0a25c62-9cda-491c-97cd-1a1ab807a1c3.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/fa7df31a-f5fb-40be-a68d-80ef03afbdc0.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/0672b007-3df9-4db8-bfd2-28b513e80fd8.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/7679fec8-bc96-443f-9b1a-59f250d57f48.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/dee9b14d-5507-4bb9-960f-0300cd5a9e95.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/85396fb2-384a-464e-b775-e665f030e94b.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/f58fdebb-5625-4c98-800d-8f7f9705585c.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/5b740f65-04c3-470f-9714-89d3c9d6493d.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/86363e41-b1a3-49a1-bc76-d719e90fada3.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/910a7a6e-d538-446e-9697-57e128fc022e.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/4e89ba96-e33c-4bcc-96ba-63326b4639ed.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/5a9611a9-8ac3-4da7-91c4-bc6995512672.jpg" },
+      { type: "image", url: "/images/443a4502-1e2d-47c5-bca4-6433a99cede5.webp" },
+      { type: "image", url: "/images/3a7cbbab-0303-4885-9ed6-b12397dece4c.webp" },
+      { type: "image", url: "/images/36490e77-abc9-4d1c-91ad-5d96d7cda394.webp" },
+      { type: "image", url: "/images/c33eaa72-9711-457b-a1c4-7f9fe386fb6b.webp" },
+      { type: "image", url: "/images/f65bafb7-bb69-459c-a946-c245ad61cb60.webp" },
+      { type: "image", url: "/images/e743aad2-c020-4847-9a91-01155f781cbc.webp" },
+      { type: "image", url: "/images/d0a25c62-9cda-491c-97cd-1a1ab807a1c3.webp" },
+      { type: "image", url: "/images/fa7df31a-f5fb-40be-a68d-80ef03afbdc0.webp" },
+      { type: "image", url: "/images/0672b007-3df9-4db8-bfd2-28b513e80fd8.webp" },
+      { type: "image", url: "/images/7679fec8-bc96-443f-9b1a-59f250d57f48.webp" },
+      { type: "image", url: "/images/dee9b14d-5507-4bb9-960f-0300cd5a9e95.webp" },
+      { type: "image", url: "/images/85396fb2-384a-464e-b775-e665f030e94b.webp" },
+      { type: "image", url: "/images/f58fdebb-5625-4c98-800d-8f7f9705585c.webp" },
+      { type: "image", url: "/images/5b740f65-04c3-470f-9714-89d3c9d6493d.webp" },
+      { type: "image", url: "/images/86363e41-b1a3-49a1-bc76-d719e90fada3.webp" },
+      { type: "image", url: "/images/910a7a6e-d538-446e-9697-57e128fc022e.webp" },
+      { type: "image", url: "/images/4e89ba96-e33c-4bcc-96ba-63326b4639ed.webp" },
+      { type: "image", url: "/images/5a9611a9-8ac3-4da7-91c4-bc6995512672.webp" },
     ]
   },
   {
@@ -89,17 +89,17 @@ const projects = [
     category: "Deck Restoration",
     scope: "Preparation, Sanding, Staining",
     description: "Seven years of Ontario weather, countless summer barbecues, and years of everyday use had left this pressure-treated deck looking tired and dry.\nInstead of covering the wood up, the goal was to restore it properly and protect it for years to come.\n\nEvery deck begins with preparation.\nThis project was cleaned using Activox, a hydrogen peroxide wood cleaner that removes dirt, mildew and weathering without the harsh effects of chlorine bleach or aggressive caustic cleaners. After a thorough pressure wash, every surface was sanded to remove raised wood fibres and create the ideal surface for stain penetration.\n\nPreparation determines the finish.\nFor protection, we chose Cutek Extreme in Espresso.\nUnlike film-forming coatings that sit on top of the wood and eventually peel, Cutek penetrates deep into the timber, allowing it to breathe while helping repel water and protect against UV damage. That means easier maintenance in the future, longer service life, and a finish that continues to highlight the natural character of the wood instead of hiding it.\n\nWhen quality preparation is paired with premium products, the results speak for themselves.\nThis family now has an outdoor space that's ready for many more summers while giving the wood the protection it deserves against the Canadian climate.\n\nProudly serving Southern Georgian Bay, Simcoe County, and Muskoka.\n#DeckRestoration #DeckStaining #Cutek #PressureTreated",
-    thumbnail: "https://vibe.filesafe.space/1782173157380806648/attachments/ce1c52e9-48c2-4f24-ab7c-3b0fb630effe.jpg",
+    thumbnail: "/images/ce1c52e9-48c2-4f24-ab7c-3b0fb630effe.webp",
     media: [
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/ce1c52e9-48c2-4f24-ab7c-3b0fb630effe.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/c69bf640-adef-4974-9922-77fa83c07f75.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/f89f052c-29cd-4568-8c8b-3bc5bd16c87b.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/7db18b85-3dd9-4565-ac03-319cf1e87cb7.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/6ef96a1b-0e20-4ebf-82d5-ad3268aed4a4.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/e7e27df1-2aee-4910-8e6b-68b5cd96a2b0.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/e9cc3552-1600-4b90-9704-6258799c972b.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/5998c238-24dc-43ad-8ba2-3dd67e7d0e05.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/32fd96bc-0416-41ca-a9fc-79c86ff4b4fd.jpg" },
+      { type: "image", url: "/images/ce1c52e9-48c2-4f24-ab7c-3b0fb630effe.webp" },
+      { type: "image", url: "/images/c69bf640-adef-4974-9922-77fa83c07f75.webp" },
+      { type: "image", url: "/images/f89f052c-29cd-4568-8c8b-3bc5bd16c87b.webp" },
+      { type: "image", url: "/images/7db18b85-3dd9-4565-ac03-319cf1e87cb7.webp" },
+      { type: "image", url: "/images/6ef96a1b-0e20-4ebf-82d5-ad3268aed4a4.webp" },
+      { type: "image", url: "/images/e7e27df1-2aee-4910-8e6b-68b5cd96a2b0.webp" },
+      { type: "image", url: "/images/e9cc3552-1600-4b90-9704-6258799c972b.webp" },
+      { type: "image", url: "/images/5998c238-24dc-43ad-8ba2-3dd67e7d0e05.webp" },
+      { type: "image", url: "/images/32fd96bc-0416-41ca-a9fc-79c86ff4b4fd.webp" },
     ]
   },
   {
@@ -108,17 +108,17 @@ const projects = [
     category: "Exterior Restoration",
     scope: "Preparation, Sanding, Solid Stain",
     description: "Exterior season is officially in full swing.\nThis hot tub gazebo had failing coating across the roof and surrounding woodwork, so this was not just a quick colour refresh.\nAll loose and failed coating was removed, problem areas were sanded back to bare or sound wood, and the structure was cleaned, prepped, and recoated with Cabot solid stain matched closely to the existing brown tone.\nThe goal was to bring the colour back while handling the coating failure properly, so the gazebo looks sharper, cleaner, and ready for the season around the pool.\nIf your deck, gazebo, fence, siding, or exterior wood is peeling, fading, or starting to look tired, now is the time to get it looked after.\n\nPine St. Painting\nPremium interior and exterior painting\nServing Southern Georgian Bay, Simcoe County, and Muskoka",
-    thumbnail: "https://vibe.filesafe.space/1782173157380806648/attachments/53ad7f68-ef11-4dcc-b22c-c5f7a6f1595c.jpg",
+    thumbnail: "/images/53ad7f68-ef11-4dcc-b22c-c5f7a6f1595c.webp",
     media: [
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/53ad7f68-ef11-4dcc-b22c-c5f7a6f1595c.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/0fd2b6b9-fac1-4ccb-a131-a7beddaadff9.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/3bd656f0-8ef4-4cd0-97be-6eef6eb1c6f6.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/6e443725-59ee-48b8-8224-dccde0155cf3.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/de5e17ec-15a3-4044-86ef-3a460fd39dd5.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/8b144097-9540-48e0-b8e9-9dd3beb21f1f.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/a5be7c45-0cc1-4fb9-ba74-763c294b3633.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/a25d5a36-cfa7-4191-9ccd-fb151e42f276.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/6af05759-8237-4d60-bf7f-4998b4f64f3d.jpg" },
+      { type: "image", url: "/images/53ad7f68-ef11-4dcc-b22c-c5f7a6f1595c.webp" },
+      { type: "image", url: "/images/0fd2b6b9-fac1-4ccb-a131-a7beddaadff9.webp" },
+      { type: "image", url: "/images/3bd656f0-8ef4-4cd0-97be-6eef6eb1c6f6.webp" },
+      { type: "image", url: "/images/6e443725-59ee-48b8-8224-dccde0155cf3.webp" },
+      { type: "image", url: "/images/de5e17ec-15a3-4044-86ef-3a460fd39dd5.webp" },
+      { type: "image", url: "/images/8b144097-9540-48e0-b8e9-9dd3beb21f1f.webp" },
+      { type: "image", url: "/images/a5be7c45-0cc1-4fb9-ba74-763c294b3633.webp" },
+      { type: "image", url: "/images/a25d5a36-cfa7-4191-9ccd-fb151e42f276.webp" },
+      { type: "image", url: "/images/6af05759-8237-4d60-bf7f-4998b4f64f3d.webp" },
     ]
   },
   {
@@ -127,19 +127,19 @@ const projects = [
     category: "Interior Refresh",
     scope: "Popcorn Ceiling Removal, Drywall Repair, Interior Repaint",
     description: "Not every repaint needs a brand new colour.\nSometimes the biggest transformation comes from making the home feel fresh again.\nFor this project, most of the existing wall colour was matched, with one smaller room changed to a new colour. The main focus was removing the popcorn ceilings, repairing the walls, properly priming, repainting the trim and doors, and bringing the whole space back to a cleaner, brighter finish.\n\nThe difference is in the prep.\nPopcorn ceilings removed.\nDrywall repairs completed.\nWalls properly primed.\nCeilings repainted.\nTrim and doors refreshed.\nExisting colours brought back to life.\n\nThe home still feels familiar, just cleaner, brighter, and more finished.\nPaint system included Sherwin Williams PVA primer, ProMar ceiling paint, Emerald on the walls, and Emerald Urethane Trim Enamel on the trim and doors.\n\nPine St Painting\nInterior repainting, popcorn ceiling removal, drywall repair, and detailed finish work\nServing Southern Georgian Bay, Simcoe County, and Muskoka",
-    thumbnail: "https://vibe.filesafe.space/1782173157380806648/attachments/978695aa-1168-46e4-ae27-085bbd891111.jpg",
+    thumbnail: "/images/978695aa-1168-46e4-ae27-085bbd891111.webp",
     media: [
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/978695aa-1168-46e4-ae27-085bbd891111.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/4cf4f07b-d7c8-4804-9d14-b43638ce207c.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/c7979a5a-d8fe-45a8-a300-ad90ed8500e4.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/4d855e20-2e80-4bc4-9577-10e89f5a79be.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/7c8f0196-6750-4998-97c8-329fe31bd74f.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/c5f1be2a-7052-4714-872a-0ea8a2da4369.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/4f86f59b-22a7-448c-8e31-3e0561a1cfce.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/770c0fe6-d408-4e48-85b9-1411ca32725f.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/ec43457d-6ec8-4130-ad24-ddba2561514a.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/8d720ffe-1180-4f2a-b377-8915770db7e5.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/bb82a4c7-c58a-4af6-943a-528d57a74fdc.jpg" },
+      { type: "image", url: "/images/978695aa-1168-46e4-ae27-085bbd891111.webp" },
+      { type: "image", url: "/images/4cf4f07b-d7c8-4804-9d14-b43638ce207c.webp" },
+      { type: "image", url: "/images/c7979a5a-d8fe-45a8-a300-ad90ed8500e4.webp" },
+      { type: "image", url: "/images/4d855e20-2e80-4bc4-9577-10e89f5a79be.webp" },
+      { type: "image", url: "/images/7c8f0196-6750-4998-97c8-329fe31bd74f.webp" },
+      { type: "image", url: "/images/c5f1be2a-7052-4714-872a-0ea8a2da4369.webp" },
+      { type: "image", url: "/images/4f86f59b-22a7-448c-8e31-3e0561a1cfce.webp" },
+      { type: "image", url: "/images/770c0fe6-d408-4e48-85b9-1411ca32725f.webp" },
+      { type: "image", url: "/images/ec43457d-6ec8-4130-ad24-ddba2561514a.webp" },
+      { type: "image", url: "/images/8d720ffe-1180-4f2a-b377-8915770db7e5.webp" },
+      { type: "image", url: "/images/bb82a4c7-c58a-4af6-943a-528d57a74fdc.webp" },
     ]
   },
   {
@@ -148,14 +148,14 @@ const projects = [
     category: "Interior Repaint",
     scope: "Drywall Repair, Sanding, Interior Repaint",
     description: "This full basement repaint was about a lot more than just changing colour.\nA big part of this project was correcting and refining wall surfaces before paint ever started. Multiple areas needed patching, crack correction, sanding, and cleanup to get everything looking clean, cohesive, and ready for finish coats.\n\nFor the colour palette, we used Sherwin Williams Accessible Beige in the main area and Evergreen Fog in the bedroom. Accessible Beige kept the larger spaces warm, grounded, and inviting, while Evergreen Fog added a softer, more elevated contrast in the bedroom without feeling too dark or heavy.\n\nThis is the part of painting that matters most. Clean prep, proper repairs, dust controlled sanding, and a colour direction that actually works with the space.\nThe end result is a basement that feels brighter, more intentional, and properly finished.\n\nPine ST Painting\nServing Southern Georgian Bay, Simcoe County, and Muskoka",
-    thumbnail: "https://vibe.filesafe.space/1782173157380806648/attachments/199e2bf6-1ebc-4bf9-a23b-943b54b469be.jpg",
+    thumbnail: "/images/199e2bf6-1ebc-4bf9-a23b-943b54b469be.webp",
     media: [
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/199e2bf6-1ebc-4bf9-a23b-943b54b469be.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/d698b693-35da-4674-84ee-4a0f87655b55.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/e079ca56-3ec2-44ca-b512-019bf88b7749.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/1be970f1-12f3-44ca-b0d9-50011f6e2756.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/cc8b3779-283c-4a8b-b470-53dc6cd5cf96.jpg" },
-      { type: "image", url: "https://vibe.filesafe.space/1782173157380806648/attachments/f2ba0a08-bb2e-4035-9e2a-b8254adf6906.jpg" },
+      { type: "image", url: "/images/199e2bf6-1ebc-4bf9-a23b-943b54b469be.webp" },
+      { type: "image", url: "/images/d698b693-35da-4674-84ee-4a0f87655b55.webp" },
+      { type: "image", url: "/images/e079ca56-3ec2-44ca-b512-019bf88b7749.webp" },
+      { type: "image", url: "/images/1be970f1-12f3-44ca-b0d9-50011f6e2756.webp" },
+      { type: "image", url: "/images/cc8b3779-283c-4a8b-b470-53dc6cd5cf96.webp" },
+      { type: "image", url: "/images/f2ba0a08-bb2e-4035-9e2a-b8254adf6906.webp" },
     ]
   }
 ];
@@ -173,7 +173,7 @@ export default function Gallery() {
       <SEO
         title="Project Gallery | Pine St. Painting"
         description="Browse completed interior, exterior, cabinetry and deck restoration projects by Pine St. Painting across Georgian Bay, Simcoe County and Muskoka."
-        image="https://vibe.filesafe.space/1782173157380806648/assets/953518d7-72c9-4c43-b9fd-db37ec501633.png"
+        image="/images/953518d7-72c9-4c43-b9fd-db37ec501633.webp"
       />
       <section className="py-20">
         <div className="container mx-auto px-4">
@@ -188,7 +188,7 @@ export default function Gallery() {
             transition={{ duration: 1.5, ease: "easeOut" }}
           >
             <img loading="eager" fetchPriority="high"
-              src="https://vibe.filesafe.space/1782173157380806648/assets/953518d7-72c9-4c43-b9fd-db37ec501633.png"
+              src="/images/953518d7-72c9-4c43-b9fd-db37ec501633.webp"
               alt="Beautifully painted country kitchen"
               className="w-full h-full object-cover"
             />

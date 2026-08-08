@@ -22,11 +22,11 @@ export default function Cabinets() {
             questions: [
               {
                 q: "How much does it cost to paint kitchen cabinets in Barrie or Muskoka?",
-                a: <span>Cabinet refinishing investment depends on kitchen size, door and drawer count, layout, oak grain filling requirements, and custom finishes. Cabinet refinishing remains one of the most cost-effective ways to transform your kitchen compared to a full replacement. Pine St. Painting is known for factory-grade quality at fair, transparent pricing. Contact us today for a <Link to="/contact" className="text-primary hover:underline">free, detailed consultation and quote</Link> specific to your kitchen.</span>
+                a: <span>Cabinet refinishing investment depends on kitchen size, door and drawer count, layout, oak grain filling requirements, and custom finishes. Cabinet refinishing remains one of the most cost-effective ways to transform your kitchen compared to a full replacement. Pine St. Painting is known for factory-grade quality at fair, transparent pricing. Contact us today for a <Link to="/contact" className="text-primary-strong hover:underline">free, detailed consultation and quote</Link> specific to your kitchen.</span>
               },
               {
                 q: "How long does the cabinet refinishing process take?",
-                a: <span>A typical kitchen takes about 1.5 to 2 weeks from start to finish. However, we are only in your home for 3-4 days to prep, mask, and spray the fixed cabinet boxes (frames). We take all your doors and drawer fronts to our <Link to="/spray-studio" className="text-primary hover:underline">Fine Finish Spray Studio</Link> to be prepped and sprayed in a controlled environment. This means you have full access to your kitchen for most of the project duration.</span>
+                a: <span>A typical kitchen takes about 1.5 to 2 weeks from start to finish. However, we are only in your home for 3-4 days to prep, mask, and spray the fixed cabinet boxes (frames). We take all your doors and drawer fronts to our <Link to="/spray-studio" className="text-primary-strong hover:underline">Fine Finish Spray Studio</Link> to be prepped and sprayed in a controlled environment. This means you have full access to your kitchen for most of the project duration.</span>
               },
               {
                 q: "Do I need to empty my cabinets completely?",
@@ -42,7 +42,7 @@ export default function Cabinets() {
               },
               {
                 q: "What kind of paint do you use on cabinets?",
-                a: <span>We do not use standard wall or trim paint. We utilize specialized 1K and 2K polyurethane enamels and waterborne alkyds that meet or exceed KCMA (Kitchen Cabinet Manufacturers Association) standards. These coatings are engineered specifically for cabinetry to provide extreme chemical, moisture, and scratch resistance. Read more in our <Link to="/insights/paint-types" className="text-primary hover:underline">Guide to Paint Types</Link>.</span>
+                a: <span>We do not use standard wall or trim paint. We utilize specialized 1K and 2K polyurethane enamels and waterborne alkyds that meet or exceed KCMA (Kitchen Cabinet Manufacturers Association) standards. These coatings are engineered specifically for cabinetry to provide extreme chemical, moisture, and scratch resistance. Read more in our <Link to="/insights/paint-types" className="text-primary-strong hover:underline">Guide to Paint Types</Link>.</span>
               },
               {
                 q: "How do you handle heavy oak grain texture?",
@@ -69,7 +69,7 @@ export default function Cabinets() {
       <SEO
         title="Cabinet Refinishing | Pine St. Painting"
         description="Ultra-premium cabinet refinishing for kitchens and bathrooms. Factory-like finish without the cost of replacement."
-        image="https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png"
+        image="/images/91151031-e842-4741-a707-1ff4beae84eb.webp"
         jsonLd={[
           serviceSchema({
             name: "Cabinet Refinishing",
@@ -82,7 +82,7 @@ export default function Cabinets() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
-            src="https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png"
+            src="/images/91151031-e842-4741-a707-1ff4beae84eb.webp"
             alt="Cabinet Refinishing"
             className="w-full h-full object-cover"
           />
@@ -131,7 +131,7 @@ export default function Cabinets() {
             </div>
             <div className="aspect-[4/5] relative">
               <img loading="lazy"
-                src="https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png"
+                src="/images/91151031-e842-4741-a707-1ff4beae84eb.webp"
                 alt="Cabinet Refinishing Detail"
                 className="w-full h-full object-cover shadow-2xl"
               />
@@ -143,7 +143,7 @@ export default function Cabinets() {
 
       <WhyInvestSection
         title="Why Invest in Cabinet Refinishing?"
-        image="https://vibe.filesafe.space/1782173157380806648/assets/9f25f511-0927-4c6b-ab6b-00b3518749c8.png"
+        image="/images/9f25f511-0927-4c6b-ab6b-00b3518749c8.webp"
         imageAlt="Refinished kitchen cabinetry with smooth sprayed finish"
         reasons={[
           {
@@ -171,28 +171,28 @@ export default function Cabinets() {
         steps={[
           {
             title: "Setup & Removal",
-            description: <>Every door, drawer front and hinge is numbered before it comes off, so the kitchen goes back exactly as it was. Where the schedule allows, the components come to <Link to="/spray-studio" className="text-primary hover:underline">our spray studio</Link> so the dust and smell stay out of your house.</>,
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+            description: <>Every door, drawer front and hinge is numbered before it comes off, so the kitchen goes back exactly as it was. Where the schedule allows, the components come to <Link to="/spray-studio" className="text-primary-strong hover:underline">our spray studio</Link> so the dust and smell stay out of your house.</>,
+            image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
           },
           {
             title: "Preparation",
             description: "Cooking grease is cut back with a degreaser before anything is sanded, otherwise sanding drives it in deeper. Faces are then scuffed to an even matte and sealed with a bonding primer.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+            image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
           },
           {
             title: "Painting",
             description: "Coats are sprayed with proper flash-off between them to build a hard, washable film. Frames are cut in on site to match, so the whole kitchen reads as one finish.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+            image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
           },
           {
             title: "Reassembly",
             description: "Doors go back on their own hinges in their own openings, then each one is adjusted so the gaps sit even. Soft-close mechanisms are reset and tested.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+            image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
           },
           {
             title: "Inspection",
             description: "We open and close every door with you and check the edges where fingers actually land. You get the cure times in writing, since a new kitchen finish hardens over a couple of weeks.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+            image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
           }
         ]}
       />

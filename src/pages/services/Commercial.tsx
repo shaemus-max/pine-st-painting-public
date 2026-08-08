@@ -34,7 +34,7 @@ export default function Commercial() {
               },
               {
                 q: "How much do commercial painters charge in Orillia, Barrie, or Collingwood?",
-                a: <span>Commercial painting investment depends entirely on the building size, operational hours, safety requirements, and specialized coatings needed. Pine St. Painting is known throughout Orillia, Barrie, Collingwood, and surrounding regions for delivering high-durability commercial work at fair, competitive rates. We provide a comprehensive <Link to="/contact" className="text-primary hover:underline">free consultation and itemized proposal</Link> specific to your commercial property.</span>
+                a: <span>Commercial painting investment depends entirely on the building size, operational hours, safety requirements, and specialized coatings needed. Pine St. Painting is known throughout Orillia, Barrie, Collingwood, and surrounding regions for delivering high-durability commercial work at fair, competitive rates. We provide a comprehensive <Link to="/contact" className="text-primary-strong hover:underline">free consultation and itemized proposal</Link> specific to your commercial property.</span>
               },
               {
                 q: "What kind of paint do you use for high-traffic commercial spaces?",
@@ -46,7 +46,7 @@ export default function Commercial() {
               },
               {
                 q: "What is a DTM coating and when is it used?",
-                a: <span>Direct-To-Metal (DTM) coatings are specialized industrial paints formulated to adhere directly to steel and aluminum without requiring a separate primer. They contain rust-inhibitive properties and are perfect for commercial metal doors, window frames, and exposed structural beams. Learn more in our <Link to="/insights/paint-types" className="text-primary hover:underline">Paint Types Guide</Link>.</span>
+                a: <span>Direct-To-Metal (DTM) coatings are specialized industrial paints formulated to adhere directly to steel and aluminum without requiring a separate primer. They contain rust-inhibitive properties and are perfect for commercial metal doors, window frames, and exposed structural beams. Learn more in our <Link to="/insights/paint-types" className="text-primary-strong hover:underline">Paint Types Guide</Link>.</span>
               },
               {
                 q: "Can you match our brand's specific corporate colors?",
@@ -69,7 +69,7 @@ export default function Commercial() {
       <SEO
         title="Commercial &amp; Specialty Projects | Pine St. Painting"
         description="Premium commercial and specialty painting services tailored for high-end businesses, boutiques, and large-scale luxury projects."
-        image="https://vibe.filesafe.space/1782173157380806648/assets/8ef372fb-0453-444e-aba8-fc4b2b9a804d.png"
+        image="/images/8ef372fb-0453-444e-aba8-fc4b2b9a804d.webp"
         jsonLd={[
           serviceSchema({
             name: "Commercial & Specialty Painting",
@@ -82,7 +82,7 @@ export default function Commercial() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
-            src="https://vibe.filesafe.space/1782173157380806648/assets/8ef372fb-0453-444e-aba8-fc4b2b9a804d.png"
+            src="/images/8ef372fb-0453-444e-aba8-fc4b2b9a804d.webp"
             alt="Bright modern luxury commercial boutique interior"
             className="w-full h-full object-cover"
           />
@@ -131,7 +131,7 @@ export default function Commercial() {
             </div>
             <div className="aspect-[4/5] relative">
               <img loading="lazy"
-                src="https://vibe.filesafe.space/1782173157380806648/assets/0986b57c-25ac-4c52-878b-8317453e5cfa.png"
+                src="/images/0986b57c-25ac-4c52-878b-8317453e5cfa.webp"
                 alt="Bright commercial retail space painting detail"
                 className="w-full h-full object-cover shadow-2xl"
               />
@@ -143,7 +143,7 @@ export default function Commercial() {
 
       <WhyInvestSection
         title="Why Invest in Premium Commercial Painting?"
-        image="https://vibe.filesafe.space/1782173157380806648/assets/60c8adf1-8d62-4d65-a70c-033f071996cc.png"
+        image="/images/60c8adf1-8d62-4d65-a70c-033f071996cc.webp"
         imageAlt="Modern commercial interior with professionally painted walls"
         reasons={[
           {
@@ -171,28 +171,28 @@ export default function Commercial() {
         steps={[
           {
             title: "Consultation & Planning",
-            description: <>We meet on site and agree the phasing, so you know which areas close and when. Most of this work runs evenings or weekends, and either can be quoted at <Link to="/contact" className="text-primary hover:underline">a site visit</Link>.</>,
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+            description: <>We meet on site and agree the phasing, so you know which areas close and when. Most of this work runs evenings or weekends, and either can be quoted at <Link to="/contact" className="text-primary-strong hover:underline">a site visit</Link>.</>,
+            image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
           },
           {
             title: "Setup & Protection",
             description: "Stock and equipment are sheeted and the work zone is closed off with its own access route. Signage, exits and fire equipment stay visible throughout.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+            image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
           },
           {
             title: "Execution",
             description: "Coatings are chosen for the environment, whether that means scrubbable, low odour or a fast return to service. Crews work section by section so each area is finished and usable before the next opens.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+            image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
           },
           {
             title: "Site Restoration",
             description: "Protection is taken down overnight rather than left up through trading hours. Floors are left clean enough that your staff can open without touching anything.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+            image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
           },
           {
             title: "Final Walkthrough",
             description: "We sign off area by area with your manager and note anything outstanding with a date against it. Leftover paint is labelled with the batch numbers for future touch-ups.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+            image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
           }
         ]}
       />

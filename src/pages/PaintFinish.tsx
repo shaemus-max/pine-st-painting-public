@@ -22,7 +22,7 @@ const PaintFinish = () => {
       title: "Gloss",
       description: "The shiniest option, high-gloss paint is perfect for surfaces that need a striking appearance and durability, such as cabinets and doors. Use a gloss sheen to highlight room elements like:",
       list: ["Wood trim", "Cabinets", "Doors", "Furniture"],
-      image: "https://vibe.filesafe.space/1782173157380806648/assets/083307de-ab9e-4d13-8025-0bd7b644fe5d.png",
+      image: "/images/083307de-ab9e-4d13-8025-0bd7b644fe5d.webp",
       splotStyle: "bg-gradient-to-br from-[#ffffff] via-[#d4b455] to-[#8f7122] shadow-[inset_10px_10px_20px_rgba(255,255,255,0.9),inset_-10px_-10px_20px_rgba(0,0,0,0.3),0_15px_30px_rgba(0,0,0,0.4)] text-zinc-900 border-none",
       blobShape: "40% 60% 70% 30% / 40% 50% 60% 50%"
     },
@@ -30,7 +30,7 @@ const PaintFinish = () => {
       title: "Semi-Gloss",
       description: "Great for trim and moldings, semi-gloss paint is easy to clean and adds a subtle shine. Use a semi-gloss finish in:",
       list: ["Kitchens", "Bathrooms", "Utility area", "Closet doors", "Trim"],
-      image: "https://vibe.filesafe.space/1782173157380806648/assets/5b1d4a9d-ad06-4b74-8909-4ecad3546e6a.png",
+      image: "/images/5b1d4a9d-ad06-4b74-8909-4ecad3546e6a.webp",
       splotStyle: "bg-gradient-to-br from-[#f0d78c] via-[#c9a84c] to-[#755b16] shadow-[inset_5px_5px_15px_rgba(255,255,255,0.7),inset_-5px_-5px_15px_rgba(0,0,0,0.4),0_15px_25px_rgba(0,0,0,0.3)] text-zinc-900 border-none",
       blobShape: "50% 50% 30% 70% / 60% 40% 60% 40%"
     },
@@ -38,7 +38,7 @@ const PaintFinish = () => {
       title: "Satin / Eg-Shel",
       description: "Satin offers a smoother finish and is ideal for high-traffic rooms, balancing durability and elegance. These finishes are easily washable and work well in areas that are prone to nicks and scuffs such as:",
       list: ["Hallways", "Woodwork", "Children's bedrooms", "Family rooms", "Exterior surfaces"],
-      image: "https://vibe.filesafe.space/1782173157380806648/assets/b9031157-c76f-4123-88cd-e1d256826ee0.png",
+      image: "/images/b9031157-c76f-4123-88cd-e1d256826ee0.webp",
       splotStyle: "bg-gradient-to-br from-[#c9a84c] via-[#a68630] to-[#594411] shadow-[inset_2px_2px_10px_rgba(255,255,255,0.4),inset_-5px_-5px_15px_rgba(0,0,0,0.5),0_10px_20px_rgba(0,0,0,0.3)] text-white border-none",
       splotText: "SATIN /\nEG-SHEL",
       blobShape: "60% 40% 50% 50% / 40% 60% 40% 60%"
@@ -47,7 +47,7 @@ const PaintFinish = () => {
       title: "Matte",
       description: "This flat finish is great for hiding surface imperfections, while its angular shine helps make walls smooth and washable. Use this sheen for:",
       list: ["Living rooms", "Dining rooms", "Exterior siding"],
-      image: "https://vibe.filesafe.space/1782173157380806648/assets/248b6d07-b6df-4466-8865-ee4a0a522aba.png",
+      image: "/images/248b6d07-b6df-4466-8865-ee4a0a522aba.webp",
       splotStyle: "bg-gradient-to-br from-[#a68630] to-[#755b16] shadow-[inset_-5px_-5px_20px_rgba(0,0,0,0.6),0_10px_20px_rgba(0,0,0,0.3)] text-white border-none",
       blobShape: "45% 55% 60% 40% / 55% 45% 50% 50%"
     },
@@ -55,7 +55,7 @@ const PaintFinish = () => {
       title: "Flat",
       description: "Flat paint is similar to matte in that it offers a completely non-reflective surface. While it provides excellent coverage and a rich color, flat paint can be more challenging to maintain, as it is prone to scuffs and stains. Use it in areas like:",
       list: ["Adult bedrooms", "Formal Living Rooms", "Ceilings", "Uneven or textured walls"],
-      image: "https://vibe.filesafe.space/1782173157380806648/assets/5e8b535f-fea2-479a-8e38-f0157ebee521.png",
+      image: "/images/5e8b535f-fea2-479a-8e38-f0157ebee521.webp",
       splotStyle: "bg-[#755b16] shadow-[inset_-10px_-10px_20px_rgba(0,0,0,0.7),0_8px_15px_rgba(0,0,0,0.3)] text-white border-none",
       blobShape: "50% 50% 50% 50% / 50% 50% 50% 50%"
     }
@@ -107,7 +107,7 @@ const PaintFinish = () => {
       <SEO
         title="How to Choose a Paint Finish | Sheen Guide | Pine St. Painting"
         description="A complete guide to paint sheen — matte, eggshell, satin, semi-gloss and high gloss — and which finish suits each room in your home."
-        image="https://vibe.filesafe.space/1782173157380806648/assets/fd1698de-a131-4b7a-89b6-8f6eebbd60bf.png"
+        image="/images/fd1698de-a131-4b7a-89b6-8f6eebbd60bf.webp"
         type="article"
         jsonLd={categorizedFaqSchema(faqs, "/insights/paint-finish")}
       />
@@ -116,7 +116,7 @@ const PaintFinish = () => {
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-black/50 mix-blend-multiply z-10" />
           <img loading="eager" fetchPriority="high"
-            src="https://vibe.filesafe.space/1782173157380806648/assets/fd1698de-a131-4b7a-89b6-8f6eebbd60bf.png"
+            src="/images/fd1698de-a131-4b7a-89b6-8f6eebbd60bf.webp"
             alt="Beautifully painted interior"
             className="w-full h-full object-cover"
           />
@@ -149,7 +149,7 @@ const PaintFinish = () => {
             <h3 className="text-3xl font-serif mb-12 text-center">The Sheen Spectrum</h3>
             <div className="relative w-full max-w-5xl mx-auto rounded-2xl overflow-hidden mix-blend-multiply dark:mix-blend-normal dark:bg-white/5 p-4">
               <img loading="lazy"
-                src="https://vibe.filesafe.space/1782173157380806648/attachments/dee57509-e743-4423-8044-dff48c283ce8.jpg"
+                src="/images/dee57509-e743-4423-8044-dff48c283ce8.webp"
                 alt="The Sheen Spectrum"
                 className="w-full h-auto object-contain drop-shadow-2xl"
               />

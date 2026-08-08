@@ -81,7 +81,7 @@ export const Navbar = () => {
           <div className="flex-shrink-0 xl:flex-1">
             <Link to="/" className="flex items-center relative group">
               <img loading="lazy"
-                src="https://vibe.filesafe.space/1782173157380806648/attachments/a6bfeed4-22d4-43f7-a750-35c409be9ae7.webp?v=4"
+                src="/images/a6bfeed4-22d4-43f7-a750-35c409be9ae7.webp"
                 alt="Pine St. Painting"
                 className="relative z-10 h-20 md:h-28 w-auto object-contain"
                 style={{ filter: "brightness(0) invert(1)" }}
@@ -110,7 +110,7 @@ export const Navbar = () => {
                               className="flex h-full w-full select-none flex-col justify-end rounded-none p-6 no-underline outline-none focus:shadow-md relative overflow-hidden group z-0"
                               to="/services"
                             >
-                              <img loading="lazy" src="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png" alt="Services" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
+                              <img loading="lazy" src="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp" alt="Services" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
                               <div className="absolute inset-0 bg-gradient-to-b from-black/10 to-black/80 -z-10" />
                               <div className="mb-2 mt-4 text-lg font-serif text-white">
                                 All Services
@@ -152,7 +152,7 @@ export const Navbar = () => {
                               className="flex h-full w-full select-none flex-col justify-end rounded-none p-6 no-underline outline-none focus:shadow-md relative overflow-hidden group z-0"
                               to="/areas"
                             >
-                              <img loading="lazy" src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png" alt="Areas" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
+                              <img loading="lazy" src="/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp" alt="Areas" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
                               <div className="absolute inset-0 bg-gradient-to-b from-black/10 to-black/80 -z-10" />
                               <div className="mb-2 mt-4 text-lg font-serif text-white">
                                 Coverage Map
@@ -196,7 +196,7 @@ export const Navbar = () => {
                               className="flex h-full w-full select-none flex-col justify-end rounded-none p-6 no-underline outline-none focus:shadow-md relative overflow-hidden group z-0"
                               to="/gallery"
                             >
-                              <img loading="lazy" src="https://vibe.filesafe.space/1782173157380806648/assets/2ffce5be-6e9c-4132-9b67-1341c9a4f94d.png" alt="Portfolio" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
+                              <img loading="lazy" src="/images/2ffce5be-6e9c-4132-9b67-1341c9a4f94d.webp" alt="Portfolio" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
                               <div className="absolute inset-0 bg-gradient-to-b from-black/10 to-black/80 -z-10" />
                               <div className="mb-2 mt-4 text-lg font-serif text-white">
                                 Our Work
@@ -247,7 +247,7 @@ export const Navbar = () => {
                               className="flex h-full w-full select-none flex-col justify-end rounded-none p-6 no-underline outline-none focus:shadow-md relative overflow-hidden group z-0"
                               to="/insights"
                             >
-                              <img loading="lazy" src="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png" alt="Insights" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
+                              <img loading="lazy" src="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp" alt="Insights" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
                               <div className="absolute inset-0 bg-gradient-to-b from-black/10 to-black/80 -z-10" />
                               <div className="mb-2 mt-4 text-lg font-serif text-white">
                                 Expert Advice
@@ -299,6 +299,9 @@ export const Navbar = () => {
           <div className="xl:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
+              aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+              aria-expanded={isOpen}
+              aria-controls="mobile-navigation"
               className="inline-flex items-center justify-center p-2 rounded-md text-white hover:text-primary focus:outline-none"
             >
               {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -309,7 +312,7 @@ export const Navbar = () => {
 
       {/* Mobile menu */}
       {isOpen && (
-        <div className="xl:hidden border-b border-white/10 bg-black/95 backdrop-blur-md h-screen overflow-y-auto pb-32">
+        <div id="mobile-navigation" className="xl:hidden border-b border-white/10 bg-black/95 backdrop-blur-md h-screen overflow-y-auto pb-32">
           <div className="px-4 pt-4 pb-6 space-y-2">
             <Link
               to="/"

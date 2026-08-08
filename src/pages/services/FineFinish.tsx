@@ -22,11 +22,11 @@ export default function Detailing() {
             questions: [
               {
                 q: "How much do painters charge for trim and fine finish work in Collingwood and Simcoe County?",
-                a: <span>Fine finish painting is customized to the linear footage of trim, architectural complexity, door counts, surface prep, and whether off-site spray booth finishing is required. Pine St. Painting is renowned in Collingwood and Simcoe County for delivering glass-smooth, factory-grade finishes at fair, honest pricing. Contact us for a <Link to="/contact" className="text-primary hover:underline">free, detailed consultation and quote</Link> tailored specifically to your home.</span>
+                a: <span>Fine finish painting is customized to the linear footage of trim, architectural complexity, door counts, surface prep, and whether off-site spray booth finishing is required. Pine St. Painting is renowned in Collingwood and Simcoe County for delivering glass-smooth, factory-grade finishes at fair, honest pricing. Contact us for a <Link to="/contact" className="text-primary-strong hover:underline">free, detailed consultation and quote</Link> tailored specifically to your home.</span>
               },
               {
                 q: "Do you spray or brush the trim and doors?",
-                a: <span>Whenever possible, we prefer to spray interior doors, wainscoting, and intricate woodwork using our <Link to="/spray-studio" className="text-primary hover:underline">Fine Finish Spray Studio</Link> techniques. Spraying allows us to achieve a flawless, factory-like finish without any brush marks. When spraying isn't feasible, we use premium leveling enamels and ultra-fine brushes to mimic a sprayed look.</span>
+                a: <span>Whenever possible, we prefer to spray interior doors, wainscoting, and intricate woodwork using our <Link to="/spray-studio" className="text-primary-strong hover:underline">Fine Finish Spray Studio</Link> techniques. Spraying allows us to achieve a flawless, factory-like finish without any brush marks. When spraying isn't feasible, we use premium leveling enamels and ultra-fine brushes to mimic a sprayed look.</span>
               },
               {
                 q: "Can you paint my 90s oak staircase to look modern?",
@@ -38,7 +38,7 @@ export default function Detailing() {
               },
               {
                 q: "What is a 'leveling enamel' and why do you use it?",
-                a: <span>We use premium urethane and waterborne alkyd enamels (hybrid paints). These coatings are formulated with special resins that 'level out' as they dry. This self-leveling property naturally eliminates brush marks and roller stipple, creating a hard, durable, glass-like shell. Learn more in our <Link to="/insights/paint-types" className="text-primary hover:underline">Guide to Paint Types</Link>.</span>
+                a: <span>We use premium urethane and waterborne alkyd enamels (hybrid paints). These coatings are formulated with special resins that 'level out' as they dry. This self-leveling property naturally eliminates brush marks and roller stipple, creating a hard, durable, glass-like shell. Learn more in our <Link to="/insights/paint-types" className="text-primary-strong hover:underline">Guide to Paint Types</Link>.</span>
               },
               {
                 q: "How long does the enamel paint take to cure?",
@@ -46,7 +46,7 @@ export default function Detailing() {
               },
               {
                 q: "Should baseboards and trim be painted in a satin or gloss finish?",
-                a: <span>Baseboards, doors, and architectural trim should be painted in a Pearl, Satin, or Semi-Gloss finish. These sheens create a tight, non-porous film that is highly durable, scuff-resistant, and easy to wipe clean. It also provides a beautiful architectural contrast against flat or eggshell walls. Check out our <Link to="/insights/paint-finish" className="text-primary hover:underline">Sheen Guide</Link> for visual examples.</span>
+                a: <span>Baseboards, doors, and architectural trim should be painted in a Pearl, Satin, or Semi-Gloss finish. These sheens create a tight, non-porous film that is highly durable, scuff-resistant, and easy to wipe clean. It also provides a beautiful architectural contrast against flat or eggshell walls. Check out our <Link to="/insights/paint-finish" className="text-primary-strong hover:underline">Sheen Guide</Link> for visual examples.</span>
               },
               {
                 q: "Should interior doors be the exact same color as the trim?",
@@ -69,7 +69,7 @@ export default function Detailing() {
       <SEO
         title="Fine Detailing &amp; Trim Painting | Pine St. Painting"
         description="Expert fine detailing, trim, and built-in cabinetry painting services for luxury homes."
-        image="https://vibe.filesafe.space/1782173157380806648/assets/2bcddac2-8539-4ba4-b941-ae2b998561e4.png"
+        image="/images/2bcddac2-8539-4ba4-b941-ae2b998561e4.webp"
         jsonLd={[
           serviceSchema({
             name: "Fine Finish & Trim Painting",
@@ -82,7 +82,7 @@ export default function Detailing() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
-            src="https://vibe.filesafe.space/1782173157380806648/assets/2bcddac2-8539-4ba4-b941-ae2b998561e4.png"
+            src="/images/2bcddac2-8539-4ba4-b941-ae2b998561e4.webp"
             alt="Fine Finish Painting Trim and Molding"
             className="w-full h-full object-cover"
           />
@@ -129,7 +129,7 @@ export default function Detailing() {
             </div>
             <div className="aspect-[4/5] relative">
               <img loading="lazy"
-                src="https://vibe.filesafe.space/1782173157380806648/assets/089da56f-549b-49ce-9d26-0f0204d43d97.png"
+                src="/images/089da56f-549b-49ce-9d26-0f0204d43d97.webp"
                 alt="Fine Finish Staircase and Millwork Detail"
                 className="w-full h-full object-cover shadow-2xl"
               />
@@ -141,7 +141,7 @@ export default function Detailing() {
 
       <WhyInvestSection
         title="Why Invest in Fine Finish Painting?"
-        image="https://vibe.filesafe.space/1782173157380806648/assets/e45a5e33-711c-4bd6-a253-c56f2db7ad37.png"
+        image="/images/e45a5e33-711c-4bd6-a253-c56f2db7ad37.webp"
         imageAlt="Fine finish painted trim and millwork detail"
         reasons={[
           {
@@ -170,27 +170,27 @@ export default function Detailing() {
           {
             title: "Setup",
             description: "Rooms are cleared further than a normal repaint needs, because dust is what ruins a smooth finish. Doorways are sealed off and extraction is set up before any coating starts.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+            image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
           },
           {
             title: "Preparation",
             description: "Old build-up is sanded flat and dents are filled with a hard-setting compound. Profiles are worked by hand so the mouldings read crisp again.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+            image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
           },
           {
             title: "Painting",
             description: "Material is sprayed or laid off with a fine brush depending on the profile, in thin coats. Between coats the whole run is denibbed so the surface stays flat to the touch.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+            image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
           },
           {
             title: "Clean Up",
             description: "Masking is pulled while the paint is still at the right stage to part cleanly. Sheeting and equipment go out the same day the last coat is applied.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+            image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
           },
           {
             title: "Inspection",
-            description: <>We check the work at a low angle under a strong light, which shows anything head-on daylight hides. Kitchen doors and drawer fronts are handled the same way under <Link to="/services/cabinetry" className="text-primary hover:underline">cabinet refinishing</Link>.</>,
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+            description: <>We check the work at a low angle under a strong light, which shows anything head-on daylight hides. Kitchen doors and drawer fronts are handled the same way under <Link to="/services/cabinetry" className="text-primary-strong hover:underline">cabinet refinishing</Link>.</>,
+            image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
           }
         ]}
       />

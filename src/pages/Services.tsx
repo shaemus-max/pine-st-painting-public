@@ -19,7 +19,7 @@ const services = [
     title: "Interior Painting",
     description: "Transform your living spaces with our premium interior painting services. We meticulously prepare every surface, ensuring crisp lines and flawless finishes.",
     features: ["Walls & Ceilings", "Trim & Baseboards", "Doors & Frames", "Cabinet Refinishing"],
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png",
+    image: "/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp",
     href: "/services/interior"
   },
   {
@@ -27,7 +27,7 @@ const services = [
     title: "Exterior Painting",
     description: "Protect and beautify your home's exterior against the harsh Canadian elements. We use high-grade, weather-resistant coatings for lasting durability.",
     features: ["Siding & Brick", "Decks & Fences", "Windows & Doors", "Stucco & Masonry"],
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png",
+    image: "/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp",
     href: "/services/exterior"
   },
   {
@@ -35,7 +35,7 @@ const services = [
     title: "Fine Finish Painting",
     description: "It's the little things that make a big difference. Our fine finish services handle the intricate work that requires a master's touch.",
     features: ["Wainscoting", "Crown Molding", "Built-in Cabinetry", "Staircases"],
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/577ea2f3-073b-4414-b3cd-1d9b7f5230c6.png",
+    image: "/images/577ea2f3-073b-4414-b3cd-1d9b7f5230c6.webp",
     href: "/services/fine-finish"
   },
   {
@@ -43,7 +43,7 @@ const services = [
     title: "Cabinetry, Built-Ins & Millwork",
     description: "Revitalize your kitchen or bathroom with our ultra-premium cabinet refinishing. We deliver a factory-like finish that breathes new life into your space.",
     features: ["Kitchen Cabinets", "Bathroom Vanities", "Built-ins", "Custom Color Matching"],
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png",
+    image: "/images/91151031-e842-4741-a707-1ff4beae84eb.webp",
     href: "/services/cabinetry"
   },
   {
@@ -51,7 +51,7 @@ const services = [
     title: "Decks, Staining & Wood Restoration",
     description: "Preserve and enhance your outdoor living areas. Our professional deck staining and painting services provide long-lasting protection against the elements.",
     features: ["Wood Decks", "Fences", "Pergolas", "Power Washing & Prep"],
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.png",
+    image: "/images/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.webp",
     href: "/services/decks"
   },
   {
@@ -59,7 +59,7 @@ const services = [
     title: "Commercial & Specialty Projects",
     description: "Unmatched commercial excellence for luxury boutiques, high-end offices, and specialty projects. We deliver a flawless, durable finish.",
     features: ["Boutique Retail", "High-End Offices", "Hospitality", "After-Hours Scheduling"],
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/60c8adf1-8d62-4d65-a70c-033f071996cc.png",
+    image: "/images/60c8adf1-8d62-4d65-a70c-033f071996cc.webp",
     href: "/services/commercial"
   }
 ];
@@ -74,14 +74,14 @@ export default function Services() {
       <SEO
         title="Painting Services | Interior, Exterior &amp; Fine Finish | Pine St. Painting"
         description="Interior, exterior, fine finish, cabinetry, deck restoration and commercial painting services across Southern Georgian Bay, Simcoe County and Muskoka."
-        image="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png"
+        image="/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp"
       />
       {/* Hero Section */}
       <section className="relative min-h-[70vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/70 z-10" />
           <img loading="eager" fetchPriority="high"
-            src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png"
+            src="/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp"
             alt="Premium painting services"
             className="w-full h-full object-cover"
           />
@@ -171,7 +171,7 @@ export default function Services() {
                           ))}
                         </ul>
                         <Button asChild size="lg" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 rounded-none border-none font-medium uppercase tracking-widest text-xs py-6">
-                          <Link to={service.href}>Learn More</Link>
+                          <Link to={service.href}>Learn More<span className="sr-only"> about {service.title}</span></Link>
                         </Button>
                       </div>
                     </div>

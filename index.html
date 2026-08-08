@@ -6,6 +6,15 @@
     <meta name="author" content="Pine St. Painting" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
+    <!-- Third-party widget origins. Connecting early removes the DNS + TLS
+         round trip from the critical path once their scripts start loading. -->
+    <link rel="preconnect" href="https://widgets.leadconnectorhq.com" crossorigin />
+    <link rel="preconnect" href="https://appcdn.leadconnectorhq.com" crossorigin />
+    <link rel="preconnect" href="https://reputationhub.site" crossorigin />
+    <link rel="dns-prefetch" href="https://widgets.leadconnectorhq.com" />
+    <link rel="dns-prefetch" href="https://appcdn.leadconnectorhq.com" />
+    <link rel="dns-prefetch" href="https://reputationhub.site" />
+
     <!--
       Fallback head tags for `vite dev` and for any route the prerender pass
       did not emit. scripts/prerender.mjs strips everything between the two
@@ -20,14 +29,14 @@
     <meta property="og:title" content="Pine St. Painting — Luxury Residential Painting" />
     <meta property="og:description" content="Fully insured residential interior & exterior painting serving Southern Georgian Bay, Simcoe County & Muskoka." />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://vibe.filesafe.space/1782173157380806648/assets/5c309a2d-da66-4a17-8500-0cdc8fdee76d.png" />
+    <meta property="og:image" content="https://www.pinestpainting.com/images/5c309a2d-da66-4a17-8500-0cdc8fdee76d.webp" />
     <meta property="og:url" content="https://www.pinestpainting.com/" />
     <meta property="og:locale" content="en_CA" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Pine St. Painting — Luxury Residential Painting" />
     <meta name="twitter:description" content="Fully insured residential interior & exterior painting serving Southern Georgian Bay, Simcoe County & Muskoka." />
-    <meta name="twitter:image" content="https://vibe.filesafe.space/1782173157380806648/assets/5c309a2d-da66-4a17-8500-0cdc8fdee76d.png" />
+    <meta name="twitter:image" content="https://www.pinestpainting.com/images/5c309a2d-da66-4a17-8500-0cdc8fdee76d.webp" />
     <!--seo-default-end-->
     <!--app-head-->
 

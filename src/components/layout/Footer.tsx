@@ -25,7 +25,7 @@ export const Footer = () => {
             to="/spray-studio"
             className="inline-flex items-center text-primary hover:text-primary/80 transition-colors font-medium md:ml-1 group"
           >
-            Learn More
+            Learn More<span className="sr-only"> about the Pine St. Paintshop Spray Studio</span>
             <ArrowRight className="ml-1 h-3.5 w-3.5 transform group-hover:translate-x-1 transition-transform" />
           </Link>
         </div>
@@ -36,7 +36,7 @@ export const Footer = () => {
           <div className="col-span-1 md:col-span-2">
             <Link to="/" className="flex items-center mb-6 relative inline-block">
               <img loading="lazy"
-                src="https://vibe.filesafe.space/1782173157380806648/attachments/a6bfeed4-22d4-43f7-a750-35c409be9ae7.webp?v=4"
+                src="/images/a6bfeed4-22d4-43f7-a750-35c409be9ae7.webp"
                 alt="Pine St. Painting"
                 className="relative z-10 h-24 w-auto object-contain"
                 style={{ filter: "brightness(0) invert(1)" }}

@@ -57,8 +57,8 @@ export const localBusinessSchema = () => ({
   url: SITE_URL,
   telephone: PHONE_E164,
   email: EMAIL,
-  image: DEFAULT_OG_IMAGE,
-  logo: DEFAULT_OG_IMAGE,
+  image: absoluteUrl(DEFAULT_OG_IMAGE),
+  logo: absoluteUrl(DEFAULT_OG_IMAGE),
   priceRange: "$$$",
   address: {
     "@type": "PostalAddress",
@@ -101,7 +101,7 @@ export const serviceSchema = ({
   url: absoluteUrl(path),
   provider: { "@id": BUSINESS_ID },
   areaServed,
-  ...(image ? { image } : {}),
+  ...(image ? { image: absoluteUrl(image) } : {}),
 });
 
 /** FAQPage from the plain-string FAQs on service-area pages. */
@@ -163,7 +163,7 @@ export const articleSchema = (article: Article) => ({
   },
   headline: article.title,
   description: article.excerpt,
-  image: article.image,
+  image: absoluteUrl(article.image),
   articleSection: article.category,
   wordCount: article.content
     .flatMap((s) => s.paragraphs)

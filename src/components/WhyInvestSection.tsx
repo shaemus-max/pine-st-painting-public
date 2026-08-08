@@ -7,7 +7,7 @@ export interface Reason {
 }
 
 export const WhyInvestSection = ({ title, reasons, image, imageAlt }: { title: string, reasons: Reason[], image?: string, imageAlt?: string }) => {
-  const defaultImage = "https://vibe.filesafe.space/1782173157380806648/assets/dbc874a6-d694-46ce-907d-b8e9ddf68788.png"; // Premium dark luxury interior
+  const defaultImage = "/images/dbc874a6-d694-46ce-907d-b8e9ddf68788.webp"; // Premium dark luxury interior
   const displayImage = image || defaultImage;
   const displayImageAlt = imageAlt || "Luxury interior painted by Pine St. Painting";
 

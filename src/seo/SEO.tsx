@@ -48,6 +48,9 @@ export function SEO({
 }: SEOProps) {
   const { pathname } = useLocation();
   const canonical = absoluteUrl(path ?? pathname);
+  // Images are served from our own domain as root-relative paths, but og:image
+  // and twitter:image must be absolute for scrapers to resolve them.
+  const imageUrl = absoluteUrl(image);
   const ldBlocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
   return (
@@ -55,6 +58,14 @@ export function SEO({
       <title>{title}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={canonical} />
+
+      {/* Each page passes its hero image as `image`, and that hero is the LCP
+          element on essentially every route. Preloading it lets the fetch start
+          from the HTML rather than waiting on the React bundle to render the
+          <img>. Same-origin relative path so it matches the img src exactly. */}
+      {image.startsWith("/") && (
+        <link rel="preload" as="image" href={image} fetchPriority="high" />
+      )}
       <meta
         name="robots"
         content={
@@ -69,13 +80,13 @@ export function SEO({
       <meta property="og:description" content={description} />
       <meta property="og:type" content={type} />
       <meta property="og:url" content={canonical} />
-      <meta property="og:image" content={image} />
+      <meta property="og:image" content={imageUrl} />
       <meta property="og:locale" content="en_CA" />
 
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
-      <meta name="twitter:image" content={image} />
+      <meta name="twitter:image" content={imageUrl} />
 
       {ldBlocks.map((block, i) => (
         <script key={i} type="application/ld+json">

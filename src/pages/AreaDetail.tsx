@@ -436,27 +436,27 @@ export default function AreaDetail() {
                 {
                   title: "Setup",
                   description: "Your furniture and décor are carefully protected, and all flooring is covered with premium drop cloths.",
-                  image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+                  image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
                 },
                 {
                   title: "Preparation",
                   description: "We fill cracks, seal stains, and scuff-sand surfaces to ensure a smooth, durable foundation.",
-                  image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+                  image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
                 },
                 {
                   title: "Painting",
                   description: "Premium coatings are meticulously applied for a uniform, flawless finish that withstands local climate demands.",
-                  image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+                  image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
                 },
                 {
                   title: "Clean Up",
                   description: "We treat your home with total respect, leaving your space spotless and completely tidy upon completion.",
-                  image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+                  image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
                 },
                 {
                   title: "Inspection",
                   description: "We conduct a thorough final walkthrough with you to verify every detail meets our uncompromising standards.",
-                  image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+                  image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
                 }
               ]
         }

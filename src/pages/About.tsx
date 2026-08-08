@@ -10,7 +10,7 @@ const About = () => {
       <SEO
         title="About Pine St. Painting | Fully Insured Painters in Central Ontario"
         description="Meet Pine St. Painting — a fully insured, detail-obsessed painting team serving luxury homes across Southern Georgian Bay, Simcoe County and Muskoka."
-        image="https://vibe.filesafe.space/1782173157380806648/attachments/d19c26c5-3642-4593-8164-401a44d51fdb.png"
+        image="/images/d19c26c5-3642-4593-8164-401a44d51fdb.webp"
       />
       <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
@@ -39,7 +39,7 @@ const About = () => {
           >
             <div className="absolute inset-0 bg-primary/20 translate-x-4 translate-y-4 -z-10" />
             <img loading="eager" fetchPriority="high"
-              src="https://vibe.filesafe.space/1782173157380806648/attachments/d19c26c5-3642-4593-8164-401a44d51fdb.png"
+              src="/images/d19c26c5-3642-4593-8164-401a44d51fdb.webp"
               alt="Jacob, Owner of Pine St. Painting"
               className="w-full h-full object-cover object-top shadow-2xl"
             />

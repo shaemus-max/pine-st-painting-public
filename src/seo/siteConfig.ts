@@ -5,7 +5,7 @@ export const DEFAULT_TITLE = "Pine St. Painting — Luxury Residential Painting"
 export const DEFAULT_DESCRIPTION =
   "Fully insured residential interior & exterior painting serving Southern Georgian Bay, Simcoe County & Muskoka.";
 export const DEFAULT_OG_IMAGE =
-  "https://vibe.filesafe.space/1782173157380806648/assets/5c309a2d-da66-4a17-8500-0cdc8fdee76d.png";
+  "/images/5c309a2d-da66-4a17-8500-0cdc8fdee76d.webp";
 
 /** NAP details. Keep in sync with Navbar, Footer and Contact. */
 export const PHONE_DISPLAY = "905 995 7015";

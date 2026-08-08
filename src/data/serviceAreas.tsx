@@ -39,8 +39,8 @@ export const serviceAreas: Record<string, ServiceArea> = {
     id: "collingwood",
     name: "Collingwood",
     region: "Southern Georgian Bay",
-    heroImage: "https://vibe.filesafe.space/1782173157380806648/assets/4f2c62f6-8697-4c92-8730-187733209cf4.png",
-    contentImage: "https://vibe.filesafe.space/1782173157380806648/assets/077facfe-5eff-4c32-99bc-e6039750d49a.png",
+    heroImage: "/images/4f2c62f6-8697-4c92-8730-187733209cf4.webp",
+    contentImage: "/images/077facfe-5eff-4c32-99bc-e6039750d49a.webp",
     metaDescription: "Premium residential and commercial painting services in Collingwood, Ontario. Specializing in luxury interiors, exteriors, and historic home restorations.",
     overview: "Elevating Collingwood homes with ultra-premium painting services. From historic downtown century homes to modern waterfront properties, our meticulous craftsmanship ensures a flawless finish that withstands the Georgian Bay climate.",
     localContent: "Collingwood's unique mix of historic architecture, ski chalets, and waterfront estates requires specialized painting knowledge. We understand the local climate challenges—from harsh winter winds off Georgian Bay to intense summer sun. Our team uses premium, weather-resistant coatings for exteriors and low-VOC, durable finishes for interiors, ensuring your Collingwood property looks immaculate year-round.",
@@ -50,27 +50,27 @@ export const serviceAreas: Record<string, ServiceArea> = {
       {
         title: "Setup",
         description: "Furniture and décor are covered and floors are protected before the first tin is opened. Exterior walls are washed down and left to dry properly, which the damp air off the bay can slow.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+        image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
       },
       {
         title: "Preparation",
         description: "Cracks are filled and surfaces are scuff-sanded ready for paint. Older plaster in Collingwood's downtown heritage homes is repaired to match rather than skimmed flat.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+        image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
       },
       {
         title: "Painting",
         description: "Repaired areas are primed, then the topcoat is applied in even passes. Sheen is chosen for how the room is used rather than picked off a chart.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+        image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
       },
       {
         title: "Clean Up",
         description: "Tools and materials are packed away each evening so the house stays liveable. Masking comes off cleanly once the paint has set.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+        image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
       },
       {
         title: "Inspection",
-        description: <>We check the work ourselves and then walk it through with you. Trim, doors and mouldings can be taken further with <Link to="/services/fine-finish" className="text-primary hover:underline">fine finish work</Link>.</>,
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+        description: <>We check the work ourselves and then walk it through with you. Trim, doors and mouldings can be taken further with <Link to="/services/fine-finish" className="text-primary-strong hover:underline">fine finish work</Link>.</>,
+        image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
       }
     ],
     climateArchitecturalDynamics: [
@@ -187,8 +187,8 @@ export const serviceAreas: Record<string, ServiceArea> = {
     id: "blue-mountains",
     name: "The Blue Mountains",
     region: "Southern Georgian Bay",
-    heroImage: "https://vibe.filesafe.space/1782173157380806648/assets/1ba15e40-9c1d-4d51-9ba7-89478a4a87f3.png",
-    contentImage: "https://vibe.filesafe.space/1782173157380806648/assets/c8e10eff-5944-460a-94e0-9badbf47f79b.png",
+    heroImage: "/images/1ba15e40-9c1d-4d51-9ba7-89478a4a87f3.webp",
+    contentImage: "/images/c8e10eff-5944-460a-94e0-9badbf47f79b.webp",
     metaDescription: "Luxury painting services for chalets and estates in The Blue Mountains. Expert interior and exterior painting tailored to resort properties.",
     overview: "Bespoke painting solutions for luxury chalets and estates in The Blue Mountains. We deliver factory-like finishes for cabinetry and flawless interior transformations tailored to premium resort living.",
     localContent: "Properties in The Blue Mountains are exposed to extreme winter conditions and require robust exterior protection. Inside, high-end chalets demand perfect finishes on expansive timber frames, vaulted ceilings, and custom millwork. Our team is highly experienced in delivering ultra-premium results that complement the luxury lifestyle of the Blue Mountains.",
@@ -198,27 +198,27 @@ export const serviceAreas: Record<string, ServiceArea> = {
       {
         title: "Setup",
         description: "Dates are set around your rental calendar so the property is free when it needs to be. Access and snow clearing up in the Blue Mountains are sorted before materials arrive.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+        image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
       },
       {
         title: "Preparation",
         description: "Open joints are cut out and resealed rather than painted over, since freeze-thaw at this elevation opens them up quickly. Interior timber that has dried out over winter is left to settle first.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+        image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
       },
       {
         title: "Painting",
         description: "High ceilings are reached from proper staging rather than ladders, so the finish is laid off evenly. Exposed beams and tongue-and-groove are coated with the grain in continuous passes.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+        image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
       },
       {
         title: "Clean Up",
         description: "Staging is struck between stages so the chalet is never left mid-job over a changeover. Driveways are cleared for arriving guests.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+        image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
       },
       {
         title: "Inspection",
-        description: <>We go over the finished work with you, including the high-level detail nobody usually gets close to. Exposed timber and decking are covered under <Link to="/services/decks" className="text-primary hover:underline">deck restoration</Link>.</>,
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+        description: <>We go over the finished work with you, including the high-level detail nobody usually gets close to. Exposed timber and decking are covered under <Link to="/services/decks" className="text-primary-strong hover:underline">deck restoration</Link>.</>,
+        image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
       }
     ],
     climateArchitecturalDynamics: [
@@ -335,8 +335,8 @@ export const serviceAreas: Record<string, ServiceArea> = {
     id: "wasaga-beach",
     name: "Wasaga Beach",
     region: "Southern Georgian Bay",
-    heroImage: "https://vibe.filesafe.space/1782173157380806648/assets/12be88b2-5190-46f9-b13c-765b40b8b33e.png",
-    contentImage: "https://vibe.filesafe.space/1782173157380806648/assets/6b9b846f-2228-4e0a-92ec-5f2d4fe9bced.png",
+    heroImage: "/images/12be88b2-5190-46f9-b13c-765b40b8b33e.webp",
+    contentImage: "/images/6b9b846f-2228-4e0a-92ec-5f2d4fe9bced.webp",
     metaDescription: "Expert residential painting in Wasaga Beach. Protecting and beautifying waterfront homes and cottages with premium, durable finishes.",
     overview: "Professional painting services for Wasaga Beach homes and cottages. We focus on durable, beautiful finishes that protect your property from sand, sun, and moisture.",
     localContent: "Waterfront and beachfront properties in Wasaga Beach face unique challenges, including windblown sand and high humidity. We utilize specialized primers and ultra-durable topcoats to ensure your exterior paint job lasts. Inside, we create bright, inviting spaces that reflect the relaxed, coastal vibe of the longest freshwater beach in the world.",
@@ -346,27 +346,27 @@ export const serviceAreas: Record<string, ServiceArea> = {
       {
         title: "Setup",
         description: "Windows and tracks are sealed before work starts, since the fine sand in Wasaga Beach gets into anything left open. Furniture is drawn back and floors are covered.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+        image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
       },
       {
         title: "Preparation",
         description: "The sun-facing walls are usually the worst, so those are scraped back harder and primed for a chalky surface. Everything else is filled, sanded and made good in the normal way.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+        image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
       },
       {
         title: "Painting",
         description: "Coatings are picked for fade resistance, because the light coming off the open water is strong through the summer. Interiors are finished in a washable film that copes with sand walked indoors.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+        image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
       },
       {
         title: "Clean Up",
         description: "Sand and spent masking are bagged and taken away rather than swept into the dune grass. Walkways are left clear.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+        image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
       },
       {
         title: "Inspection",
-        description: <>We look at the weather side first, since that wall always tells the truth. Rooms inside are brought up to the same standard with <Link to="/services/interior" className="text-primary hover:underline">interior painting</Link>.</>,
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+        description: <>We look at the weather side first, since that wall always tells the truth. Rooms inside are brought up to the same standard with <Link to="/services/interior" className="text-primary-strong hover:underline">interior painting</Link>.</>,
+        image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
       }
     ],
     climateArchitecturalDynamics: [
@@ -483,8 +483,8 @@ export const serviceAreas: Record<string, ServiceArea> = {
     id: "barrie",
     name: "Barrie",
     region: "Simcoe County",
-    heroImage: "https://vibe.filesafe.space/1782173157380806648/assets/8c9b9f00-4642-4905-8efa-110913314a40.png",
-    contentImage: "https://vibe.filesafe.space/1782173157380806648/assets/706b5358-0e6f-41bc-aa29-15b4ad90b5d8.png",
+    heroImage: "/images/8c9b9f00-4642-4905-8efa-110913314a40.webp",
+    contentImage: "/images/706b5358-0e6f-41bc-aa29-15b4ad90b5d8.webp",
     metaDescription: "Top-rated luxury painters in Barrie, Ontario. Providing flawless interior, exterior, and fine finish painting for residential and commercial properties.",
     overview: "Barrie's premier choice for luxury painting. From modern waterfront condos on Kempenfelt Bay to expansive family homes, we deliver uncompromising quality and precision.",
     localContent: "As Barrie continues to grow, so does the demand for high-end, reliable home improvement. We serve the entire Barrie area, providing meticulous interior repaints, flawless cabinet refinishing, and durable exterior coatings. Whether you're updating a historic home in the city center or a new build in the south end, Pine St. Painting delivers the gold standard.",
@@ -494,27 +494,27 @@ export const serviceAreas: Record<string, ServiceArea> = {
       {
         title: "Setup",
         description: "Rooms are taken out of use in an order that suits the household, and floors and furniture are covered. Barrie exteriors are washed clean of road dust before anything else.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+        image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
       },
       {
         title: "Preparation",
         description: "Drywall repair, crack filling and scuff-sanding are done properly so seams don't show later. Outside, loose paint is scraped and gaps are caulked.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+        image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
       },
       {
         title: "Painting",
         description: "Bare filler is primed, then paint is applied in smooth, even coats. Larger open-plan walls are cut and rolled in one go to keep the sheen consistent.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+        image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
       },
       {
         title: "Clean Up",
         description: "The site is cleaned at the end of each working day so family life carries on around it. Bins and materials are kept off shared driveways.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+        image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
       },
       {
         title: "Inspection",
-        description: <>We do a quality check, then take you round the finished rooms. Shops and offices are handled the same way through <Link to="/services/commercial" className="text-primary hover:underline">commercial painting</Link>, usually outside opening hours.</>,
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+        description: <>We do a quality check, then take you round the finished rooms. Shops and offices are handled the same way through <Link to="/services/commercial" className="text-primary-strong hover:underline">commercial painting</Link>, usually outside opening hours.</>,
+        image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
       }
     ],
     climateArchitecturalDynamics: [
@@ -611,8 +611,8 @@ export const serviceAreas: Record<string, ServiceArea> = {
     id: "orillia",
     name: "Orillia",
     region: "Simcoe County",
-    heroImage: "https://vibe.filesafe.space/1782173157380806648/assets/9dc291af-3cf6-45d6-925c-ae68e0e9b1f7.png",
-    contentImage: "https://vibe.filesafe.space/1782173157380806648/assets/aadc1b40-8d12-417b-a4df-7ee3a7a7278d.png",
+    heroImage: "/images/9dc291af-3cf6-45d6-925c-ae68e0e9b1f7.webp",
+    contentImage: "/images/aadc1b40-8d12-417b-a4df-7ee3a7a7278d.webp",
     metaDescription: "Professional residential painting in Orillia. Enhancing the beauty of Sunshine City homes with premium paints and expert craftsmanship.",
     overview: "Elevating homes in Orillia with precision painting. We bring luxury finishes and meticulous attention to detail to every project in the Sunshine City.",
     localContent: "Orillia's charming neighborhoods and lakefront properties deserve the highest level of care. We specialize in both interior transformations and exterior protection, ensuring your home looks beautiful while standing up to the elements of Lake Couchiching and Lake Simcoe.",
@@ -622,27 +622,27 @@ export const serviceAreas: Record<string, ServiceArea> = {
       {
         title: "Setup",
         description: "Décor is packed away and floors are covered before work begins. Exterior surfaces are washed and given a full day to dry.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+        image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
       },
       {
         title: "Preparation",
         description: "Older homes near the water often have oil paint under later coats, so that is identified and bonded properly instead of painted straight over. Filling and sanding follow as normal.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+        image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
       },
       {
         title: "Painting",
         description: "Coats are spaced out to suit the humidity coming off Lake Couchiching rather than rushed to a schedule. Ceilings and long hallways are laid off in one continuous pass.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+        image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
       },
       {
         title: "Clean Up",
         description: "Equipment is stored inside overnight rather than left out in the damp. The work area is swept and left clear each evening.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+        image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
       },
       {
         title: "Inspection",
-        description: <>We check our own work first, then walk it with you room by room. Docks, rails and outdoor timber come under <Link to="/services/decks" className="text-primary hover:underline">deck and wood restoration</Link>.</>,
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+        description: <>We check our own work first, then walk it with you room by room. Docks, rails and outdoor timber come under <Link to="/services/decks" className="text-primary-strong hover:underline">deck and wood restoration</Link>.</>,
+        image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
       }
     ],
     climateArchitecturalDynamics: [
@@ -739,8 +739,8 @@ export const serviceAreas: Record<string, ServiceArea> = {
     id: "huntsville",
     name: "Huntsville",
     region: "Muskoka",
-    heroImage: "https://vibe.filesafe.space/1782173157380806648/assets/a24c82ae-7c35-4a20-94f7-b913a3bfecd1.png",
-    contentImage: "https://vibe.filesafe.space/1782173157380806648/assets/2080b0a4-f600-431d-abb3-8453616379da.png",
+    heroImage: "/images/a24c82ae-7c35-4a20-94f7-b913a3bfecd1.webp",
+    contentImage: "/images/2080b0a4-f600-431d-abb3-8453616379da.webp",
     metaDescription: "Luxury cottage and home painting in Huntsville, Muskoka. Expert wood restoration, exterior painting, and interior fine finishes.",
     overview: "Unmatched painting excellence for Huntsville's luxury properties. We specialize in preserving and beautifying Muskoka's finest homes and cottages.",
     localContent: "Huntsville's stunning natural environment requires exterior coatings that can withstand intense UV exposure, deep freezes, and high humidity. We are experts in Muskoka wood restoration, solid stains, and premium acrylics that protect your investment. Indoors, we deliver the flawless, high-end finishes expected in luxury cottage country.",
@@ -750,27 +750,27 @@ export const serviceAreas: Record<string, ServiceArea> = {
       {
         title: "Setup",
         description: "Access, keys and water are arranged ahead of time, since a lot of Huntsville properties sit empty between visits. Furniture is covered and floors are protected on arrival.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+        image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
       },
       {
         title: "Preparation",
         description: "Timber is checked for moisture before anything is applied, because coating damp wood traps the problem underneath. Failed clear finishes are taken back to bare wood rather than patched.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+        image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
       },
       {
         title: "Painting",
         description: "Exterior coats are timed to finish well before the temperature drops in the evening. Inside, panelled rooms are lifted with a warm white that suits the dark wood.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+        image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
       },
       {
         title: "Clean Up",
         description: "Solvent, rags and waste leave the property rather than sitting in an outbuilding. Shorelines are left exactly as we found them.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+        image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
       },
       {
         title: "Inspection",
-        description: <>We look closely at the timber joints and end grain, which go long before a flat surface does. Interior joinery is finished under <Link to="/services/fine-finish" className="text-primary hover:underline">fine finish work</Link>.</>,
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+        description: <>We look closely at the timber joints and end grain, which go long before a flat surface does. Interior joinery is finished under <Link to="/services/fine-finish" className="text-primary-strong hover:underline">fine finish work</Link>.</>,
+        image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
       }
     ],
     climateArchitecturalDynamics: [
@@ -867,8 +867,8 @@ export const serviceAreas: Record<string, ServiceArea> = {
     id: "bracebridge",
     name: "Bracebridge",
     region: "Muskoka",
-    heroImage: "https://vibe.filesafe.space/1782173157380806648/assets/87749d1a-43c9-4a0e-ba5b-a0f48c0d19b7.png",
-    contentImage: "https://vibe.filesafe.space/1782173157380806648/assets/ff8d9326-dc20-4419-ad7f-41786fb99f5f.png",
+    heroImage: "/images/87749d1a-43c9-4a0e-ba5b-a0f48c0d19b7.webp",
+    contentImage: "/images/ff8d9326-dc20-4419-ad7f-41786fb99f5f.webp",
     metaDescription: "Premium painting services in Bracebridge. Transforming Muskoka properties with expert interior, exterior, and cabinetry painting.",
     overview: "Bringing ultra-premium painting to the heart of Muskoka. Bracebridge homes and cottages trust Pine St. Painting for flawless, long-lasting results.",
     localContent: "From historic homes near the Bracebridge Falls to expansive lakefront estates on Lake Muskoka, we provide tailored painting solutions. Our rigorous preparation process and use of ultra-premium materials ensure that your property not only looks stunning but is fully protected against the demanding Muskoka climate.",
@@ -878,27 +878,27 @@ export const serviceAreas: Record<string, ServiceArea> = {
       {
         title: "Setup",
         description: "Floors and furnishings are covered and a clear working route is set up through the house. Outside walls are washed and left to dry.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+        image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
       },
       {
         title: "Preparation",
         description: "Damp at the base of the walls is dried out and treated before any decorating starts. Interior millwork is stripped where old paint has filled in the detail.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+        image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
       },
       {
         title: "Painting",
         description: "Paint is applied allowing for the cooler air in the Bracebridge river valley, which slows drying. Built-ins and trim are finished in a harder-wearing product than the walls.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+        image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
       },
       {
         title: "Clean Up",
         description: "Protection is lifted a section at a time so the house is never fully sheeted for long. Turning areas are kept clear for other trades.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+        image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
       },
       {
         title: "Inspection",
-        description: <>We check every mitre and reveal, since good millwork is judged close up. Kitchen doors and fronts are brought up to match with <Link to="/services/cabinetry" className="text-primary hover:underline">cabinet refinishing</Link>.</>,
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+        description: <>We check every mitre and reveal, since good millwork is judged close up. Kitchen doors and fronts are brought up to match with <Link to="/services/cabinetry" className="text-primary-strong hover:underline">cabinet refinishing</Link>.</>,
+        image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
       }
     ],
     climateArchitecturalDynamics: [
@@ -995,8 +995,8 @@ export const serviceAreas: Record<string, ServiceArea> = {
     id: "gravenhurst",
     name: "Gravenhurst",
     region: "Muskoka",
-    heroImage: "https://vibe.filesafe.space/1782173157380806648/assets/8c18df47-1e02-4a66-87cd-6a82e0dabd68.png",
-    contentImage: "https://vibe.filesafe.space/1782173157380806648/assets/78d28bc1-59cb-4ffd-8a74-a07a85d8c730.png",
+    heroImage: "/images/8c18df47-1e02-4a66-87cd-6a82e0dabd68.webp",
+    contentImage: "/images/78d28bc1-59cb-4ffd-8a74-a07a85d8c730.webp",
     metaDescription: "Expert residential and cottage painting in Gravenhurst. Protecting the Gateway to Muskoka with premium, durable paint finishes.",
     overview: "Flawless painting services for Gravenhurst properties. We enhance the beauty and value of homes and boathouses at the Gateway to Muskoka.",
     localContent: "Gravenhurst's waterfront properties, including boathouses and historic cottages, require specialized coatings to resist moisture and sun damage. We are experts in marine-grade finishes and high-durability exterior paints. For interiors, we deliver the smooth, elegant finishes that define luxury Muskoka living.",
@@ -1006,27 +1006,27 @@ export const serviceAreas: Record<string, ServiceArea> = {
       {
         title: "Setup",
         description: "Work in Gravenhurst is booked for the open-water season when access and drying conditions are both better. Materials are staged where they won't block a shared lane.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+        image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
       },
       {
         title: "Preparation",
         description: "Boathouse and dock timber is checked for rot at the waterline before any coating is quoted. Sound wood is sanded back to a clean, open surface.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+        image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
       },
       {
         title: "Painting",
         description: "Lakefront walls take constant spray and reflected light, so the finish is specified for that rather than a sheltered wall. Rooms in seasonal properties get a moisture-tolerant coating.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+        image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
       },
       {
         title: "Clean Up",
         description: "Nothing is rinsed or sanded into the lake, and all waste goes out by road. The site is left tidy at the end of each day.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+        image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
       },
       {
         title: "Inspection",
-        description: <>We check the lake elevation last, since that is the one everybody actually sees. Docks and rails are covered under <Link to="/services/decks" className="text-primary hover:underline">deck restoration</Link>.</>,
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+        description: <>We check the lake elevation last, since that is the one everybody actually sees. Docks and rails are covered under <Link to="/services/decks" className="text-primary-strong hover:underline">deck restoration</Link>.</>,
+        image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
       }
     ],
     climateArchitecturalDynamics: [
@@ -1123,8 +1123,8 @@ export const serviceAreas: Record<string, ServiceArea> = {
     id: "waubaushene",
     name: "Waubaushene",
     region: "North Simcoe",
-    heroImage: "https://vibe.filesafe.space/1782173157380806648/assets/13a26179-e47e-4bad-b3f9-874a4fb647ad.png",
-    contentImage: "https://vibe.filesafe.space/1782173157380806648/assets/c09907e4-c942-48a9-a53a-fdd99f9be2ac.png",
+    heroImage: "/images/13a26179-e47e-4bad-b3f9-874a4fb647ad.webp",
+    contentImage: "/images/c09907e4-c942-48a9-a53a-fdd99f9be2ac.webp",
     metaDescription: "Expert luxury painting in Waubaushene. Specializing in cottage, waterfront, and residential painting with premium finishes.",
     overview: "Premium painting services for Waubaushene properties. We deliver flawless, durable finishes tailored for waterfront homes and cottages.",
     localContent: "Situated on the shores of Georgian Bay, Waubaushene properties require specialized exterior coatings to withstand moisture and weather. Our team provides meticulous preparation and applies ultra-premium, marine-grade paints to protect your investment. Indoors, we create elegant spaces that reflect the beauty of the surrounding landscape.",
@@ -1134,27 +1134,27 @@ export const serviceAreas: Record<string, ServiceArea> = {
       {
         title: "Setup",
         description: "Furniture is moved clear and floors are covered before a brush is picked up. Exteriors are washed and given time to dry out fully.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+        image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
       },
       {
         title: "Preparation",
         description: "Damp near ground level lifts paint first, so those lower courses are cut back further than they look like they need. On the Waubaushene shoreline the fascia and soffit are made good before the walls are touched.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+        image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
       },
       {
         title: "Painting",
         description: "Coats go on during the settled spells rather than being pushed through marginal weather. Interiors are finished in a durable paint suited to a place used hard in summer.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+        image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
       },
       {
         title: "Clean Up",
         description: "Materials leave by road and the shoreline approach is left clear. Window protection comes off the same day so the place looks lived in again.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+        image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
       },
       {
         title: "Inspection",
-        description: <>We start our check at ground level, where shoreline problems show up first. Decking and outdoor timber are handled under <Link to="/services/decks" className="text-primary hover:underline">deck staining</Link>.</>,
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+        description: <>We start our check at ground level, where shoreline problems show up first. Decking and outdoor timber are handled under <Link to="/services/decks" className="text-primary-strong hover:underline">deck staining</Link>.</>,
+        image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
       }
     ],
     climateArchitecturalDynamics: [
@@ -1251,8 +1251,8 @@ export const serviceAreas: Record<string, ServiceArea> = {
     id: "midland",
     name: "Midland",
     region: "North Simcoe",
-    heroImage: "https://vibe.filesafe.space/1782173157380806648/assets/b85f8fd3-b128-4969-9c68-f058b073537b.png",
-    contentImage: "https://vibe.filesafe.space/1782173157380806648/assets/d93ce7d1-49e1-421c-b612-afc4e328de45.png",
+    heroImage: "/images/b85f8fd3-b128-4969-9c68-f058b073537b.webp",
+    contentImage: "/images/d93ce7d1-49e1-421c-b612-afc4e328de45.webp",
     metaDescription: "Top-rated residential and commercial painting in Midland, Ontario. Providing flawless interior, exterior, and fine finish painting.",
     overview: "Midland's premier choice for luxury painting. From historic downtown homes to modern waterfront properties, we deliver uncompromising quality.",
     localContent: "Midland's unique blend of heritage homes and new developments demands versatile painting expertise. We offer specialized services ranging from delicate historic restorations to modern cabinet refinishing. Our use of premium materials ensures your Midland property looks immaculate and is protected against the elements.",
@@ -1262,27 +1262,27 @@ export const serviceAreas: Record<string, ServiceArea> = {
       {
         title: "Setup",
         description: "Work on Midland's main street is scheduled around opening hours so trading carries on. In homes, rooms are phased so part of the house always stays usable.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+        image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
       },
       {
         title: "Preparation",
         description: "Older masonry and timber near the harbour hold damp, so those areas are dried and stabilised first. Heritage detail is repaired in profile rather than filled flat.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+        image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
       },
       {
         title: "Painting",
         description: "Coats are timed against the wind, which carries damp air a fair way inland here. Long walls are cut and rolled in a single pass to keep the sheen even.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+        image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
       },
       {
         title: "Clean Up",
         description: "Frontages are swept and cleared before the working day ends. Equipment is stored off the street overnight.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+        image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
       },
       {
         title: "Inspection",
-        description: <>We sign off with you one elevation at a time, checking the detail at eye level. Retail and office work is quoted through <Link to="/services/commercial" className="text-primary hover:underline">commercial painting</Link>.</>,
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+        description: <>We sign off with you one elevation at a time, checking the detail at eye level. Retail and office work is quoted through <Link to="/services/commercial" className="text-primary-strong hover:underline">commercial painting</Link>.</>,
+        image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
       }
     ],
     climateArchitecturalDynamics: [
@@ -1379,8 +1379,8 @@ export const serviceAreas: Record<string, ServiceArea> = {
     id: "penetanguishene",
     name: "Penetanguishene",
     region: "North Simcoe",
-    heroImage: "https://vibe.filesafe.space/1782173157380806648/assets/fbf100d6-92d4-438a-b3a8-3d7a9ca2a096.png",
-    contentImage: "https://vibe.filesafe.space/1782173157380806648/assets/e6b0945c-1307-4a9d-a1d9-bdccbbec8938.png",
+    heroImage: "/images/fbf100d6-92d4-438a-b3a8-3d7a9ca2a096.webp",
+    contentImage: "/images/e6b0945c-1307-4a9d-a1d9-bdccbbec8938.webp",
     metaDescription: "Expert painting services in Penetanguishene. Enhancing the beauty of historic and waterfront homes with premium paints and craftsmanship.",
     overview: "Elevating homes in Penetanguishene with precision painting. We bring luxury finishes and meticulous attention to detail to every project.",
     localContent: "Penetanguishene's rich history and stunning waterfront location require specialized painting solutions. We understand the local climate challenges and use ultra-premium, weather-resistant coatings for exteriors. Inside, our fine finish painting transforms your spaces with elegance and durability.",
@@ -1390,27 +1390,27 @@ export const serviceAreas: Record<string, ServiceArea> = {
       {
         title: "Setup",
         description: "Access is agreed in advance where frontages are tight, and floors and furniture are covered inside. Exterior walls are washed and left to dry.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+        image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
       },
       {
         title: "Preparation",
         description: "Older homes here carry generations of paint, so adhesion is tested before deciding whether to bond over it or take it back. Loose material is removed to a sound edge.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+        image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
       },
       {
         title: "Painting",
         description: "Recoat times allow for the humidity off Penetanguishene harbour so the paint hardens properly. Colours are chosen to hold up in the cooler north light these rooms get.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+        image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
       },
       {
         title: "Clean Up",
         description: "Frontages are left clear and tidy each evening out of respect for the neighbours. Waste is bagged and removed rather than stored on site.",
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+        image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
       },
       {
         title: "Inspection",
-        description: <>We check the finish in the flat light off the bay, which shows up anything uneven. Rooms inside are brought to the same standard with <Link to="/services/interior" className="text-primary hover:underline">interior painting</Link>.</>,
-        image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+        description: <>We check the finish in the flat light off the bay, which shows up anything uneven. Rooms inside are brought to the same standard with <Link to="/services/interior" className="text-primary-strong hover:underline">interior painting</Link>.</>,
+        image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
       }
     ],
     climateArchitecturalDynamics: [

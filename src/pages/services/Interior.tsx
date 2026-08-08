@@ -21,7 +21,7 @@ export default function Interior() {
             questions: [
               {
                 q: "How much does it cost to paint the interior of a house in Simcoe County or Muskoka?",
-                a: <span>Every home has unique circumstances based on layout, square footage, ceiling heights, trim complexity, and required surface preparation. Pine St. Painting is known across Simcoe County and Muskoka for delivering uncompromising quality at fair, transparent pricing. Each project begins with a <Link to="/contact" className="text-primary hover:underline">free detailed consultation and quote</Link> tailored specifically to your project so you receive an exact, no-surprise proposal.</span>
+                a: <span>Every home has unique circumstances based on layout, square footage, ceiling heights, trim complexity, and required surface preparation. Pine St. Painting is known across Simcoe County and Muskoka for delivering uncompromising quality at fair, transparent pricing. Each project begins with a <Link to="/contact" className="text-primary-strong hover:underline">free detailed consultation and quote</Link> tailored specifically to your project so you receive an exact, no-surprise proposal.</span>
               },
               {
                 q: "How long does a typical interior painting project take in areas like Collingwood or Barrie?",
@@ -37,15 +37,15 @@ export default function Interior() {
               },
               {
                 q: "Can you paint over dark colors with a lighter paint?",
-                a: <span>Yes, absolutely. Going from a dark, heavy color to a light, airy neutral is one of the most impactful transformations. It requires proper technique—typically one coat of a high-hide, premium bonding primer followed by two coats of your chosen finish color. This ensures the dark color doesn't bleed through and you get the true, vibrant color you selected from our <Link to="/design-studio" className="text-primary hover:underline">Design Studio</Link>.</span>
+                a: <span>Yes, absolutely. Going from a dark, heavy color to a light, airy neutral is one of the most impactful transformations. It requires proper technique—typically one coat of a high-hide, premium bonding primer followed by two coats of your chosen finish color. This ensures the dark color doesn't bleed through and you get the true, vibrant color you selected from our <Link to="/design-studio" className="text-primary-strong hover:underline">Design Studio</Link>.</span>
               },
               {
                 q: "What is the best paint finish (sheen) for a living room or bedroom?",
-                a: <span>For most living rooms and bedrooms, an Eggshell or Matte finish is ideal. It provides a soft, elegant look that hides drywall imperfections while still offering washability. For high-moisture or high-traffic areas like kitchens and bathrooms, a Satin or Pearl finish is recommended for superior durability. Learn more in our <Link to="/insights/paint-finish" className="text-primary hover:underline">Guide to Paint Finishes</Link>.</span>
+                a: <span>For most living rooms and bedrooms, an Eggshell or Matte finish is ideal. It provides a soft, elegant look that hides drywall imperfections while still offering washability. For high-moisture or high-traffic areas like kitchens and bathrooms, a Satin or Pearl finish is recommended for superior durability. Learn more in our <Link to="/insights/paint-finish" className="text-primary-strong hover:underline">Guide to Paint Finishes</Link>.</span>
               },
               {
                 q: "Should baseboards and trim be painted the same color as the walls?",
-                a: <span>While painting trim the same color as the walls (color drenching) is a stunning modern trend, the most classic and popular approach is using crisp, clean whites (like Chantilly Lace) for baseboards and doors. This provides a sharp architectural contrast. Regardless of color, trim should always be painted in a durable Pearl or Semi-Gloss finish. For factory-like finishes, explore our <Link to="/services/fine-finish" className="text-primary hover:underline">Fine Finish Painting</Link> services.</span>
+                a: <span>While painting trim the same color as the walls (color drenching) is a stunning modern trend, the most classic and popular approach is using crisp, clean whites (like Chantilly Lace) for baseboards and doors. This provides a sharp architectural contrast. Regardless of color, trim should always be painted in a durable Pearl or Semi-Gloss finish. For factory-like finishes, explore our <Link to="/services/fine-finish" className="text-primary-strong hover:underline">Fine Finish Painting</Link> services.</span>
               },
               {
                 q: "Do you repair drywall damage, nail holes, and cracks before painting?",
@@ -53,7 +53,7 @@ export default function Interior() {
               },
               {
                 q: "What is the difference between builder-grade paint and premium paint?",
-                a: <span>Builder-grade paint is manufactured to be cheap and fast to apply, but it lacks durability, fades quickly, and is difficult to clean without the paint wiping off. Premium paints from brands like Sherwin Williams or Benjamin Moore contain higher quality resins and pigments. They offer superior coverage, washability, scuff resistance, and a much richer, deeper color profile. We only use ultra-premium materials for our <Link to="/services" className="text-primary hover:underline">painting services</Link>.</span>
+                a: <span>Builder-grade paint is manufactured to be cheap and fast to apply, but it lacks durability, fades quickly, and is difficult to clean without the paint wiping off. Premium paints from brands like Sherwin Williams or Benjamin Moore contain higher quality resins and pigments. They offer superior coverage, washability, scuff resistance, and a much richer, deeper color profile. We only use ultra-premium materials for our <Link to="/services" className="text-primary-strong hover:underline">painting services</Link>.</span>
               },
               {
                 q: "Why should I hire professional painters instead of doing it myself?",
@@ -68,7 +68,7 @@ export default function Interior() {
       <SEO
         title="Luxury Interior Painting Services | Pine St. Painting"
         description="Transform your home with our ultra-premium interior painting services. Serving Southern Georgian Bay, Simcoe County, and Muskoka."
-        image="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png"
+        image="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp"
         jsonLd={[
           serviceSchema({
             name: "Interior Painting",
@@ -82,7 +82,7 @@ export default function Interior() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
-            src="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png"
+            src="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp"
             alt="Luxury Interior Painting"
             className="w-full h-full object-cover"
           />
@@ -111,7 +111,7 @@ export default function Interior() {
 
       <WhyInvestSection
         title="5 Reasons to Hire Professional House Painters"
-        image="https://vibe.filesafe.space/1782173157380806648/assets/cc9dedf7-336f-482b-8487-8c7056386e07.png"
+        image="/images/cc9dedf7-336f-482b-8487-8c7056386e07.webp"
         imageAlt="Professionally painted luxury interior living space"
         reasons={[
           { title: "Save Your Valuable Time", description: "If you have a busy schedule, hiring professionals ensures your project is completed cleanly and efficiently, without sacrificing your weekends." },
@@ -145,7 +145,7 @@ export default function Interior() {
             </div>
             <div className="aspect-[4/5] relative">
               <img loading="lazy"
-                src="https://vibe.filesafe.space/1782173157380806648/assets/b82c9867-8c8e-41a2-bff9-41dcce229265.png"
+                src="/images/b82c9867-8c8e-41a2-bff9-41dcce229265.webp"
                 alt="Modern Interior Painting Detail"
                 className="w-full h-full object-cover shadow-2xl"
               />
@@ -162,27 +162,27 @@ export default function Interior() {
           {
             title: "Setup",
             description: "We agree which rooms come out of use and in what order, so you still have a working house. Beds and bookcases are moved to the centre and sheeted, and floors are covered.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+            image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
           },
           {
             title: "Preparation",
             description: "Nail pops are refastened and filler is sanded flat. Any patch or bare spot is spot-primed so it doesn't flash through the topcoat.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+            image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
           },
           {
             title: "Painting",
             description: "Ceilings are done first, then walls, then trim, which keeps the cut lines clean. Two coats are standard unless the colour change calls for more.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+            image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
           },
           {
             title: "Clean Up",
             description: "Switch plates and hardware go back on once the last coat has set. Tape, liner and empty tins leave with us the same day.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+            image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
           },
           {
             title: "Inspection",
-            description: <>We check the cut lines and corners ourselves, then go through each room with you. Trim and built-ins can be taken further with <Link to="/services/fine-finish" className="text-primary hover:underline">fine finish work</Link> if you want that level of detail.</>,
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+            description: <>We check the cut lines and corners ourselves, then go through each room with you. Trim and built-ins can be taken further with <Link to="/services/fine-finish" className="text-primary-strong hover:underline">fine finish work</Link> if you want that level of detail.</>,
+            image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
           }
         ]}
       />

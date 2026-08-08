@@ -22,13 +22,13 @@ const SprayStudio = () => {
       <SEO
         title="Spray Studio | Factory-Quality Sprayed Finishes | Pine St. Painting"
         description="Pine St. Paintshop's dedicated spray studio delivers factory-quality sprayed finishes on cabinetry, doors and millwork — off-site and dust-free."
-        image="https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png"
+        image="/images/91151031-e842-4741-a707-1ff4beae84eb.webp"
       />
       {/* Hero Section */}
       <section className="relative min-h-[80vh] flex items-center justify-center overflow-hidden bg-[#0d0d0d]">
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
-            src="https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png"
+            src="/images/91151031-e842-4741-a707-1ff4beae84eb.webp"
             alt="Fine Finish Spray Studio"
             className="w-full h-full object-cover opacity-40"
           />
@@ -128,7 +128,7 @@ const SprayStudio = () => {
       {/* Fenelon Falls Promotion Section */}
       <section className="py-24 bg-[#0d0d0d] relative overflow-hidden border-t border-primary/20">
         <div className="absolute inset-0 z-0 opacity-20">
-          <div className="absolute inset-0 bg-[url('https://vibe.filesafe.space/1782173157380806648/assets/1f51a75a-a4ee-4dc6-bcd9-baba47f10e51.png')] bg-cover bg-center mix-blend-overlay"></div>
+          <div className="absolute inset-0 bg-[url('/images/1f51a75a-a4ee-4dc6-bcd9-baba47f10e51.webp')] bg-cover bg-center mix-blend-overlay"></div>
           <div className="absolute inset-0 bg-gradient-to-b from-[#0d0d0d] via-transparent to-[#0d0d0d]"></div>
         </div>
 
@@ -221,22 +221,22 @@ const SprayStudio = () => {
           {
             title: "Careful Removal",
             description: "Doors, drawer fronts, and hardware are meticulously cataloged and safely transported to our studio facility.",
-            image: "https://vibe.filesafe.space/1782173157380806648/assets/c3089d72-79a1-40bc-9be1-e16fa0214ff6.png"
+            image: "/images/c3089d72-79a1-40bc-9be1-e16fa0214ff6.webp"
           },
           {
             title: "Studio Preparation",
             description: "Surfaces undergo rigorous degreasing, dustless sanding, and defect repair in our dedicated prep zone.",
-            image: "https://vibe.filesafe.space/1782173157380806648/assets/620826fc-2613-4678-8a69-be1c8fbf0aa6.png"
+            image: "/images/620826fc-2613-4678-8a69-be1c8fbf0aa6.webp"
           },
           {
             title: "Controlled Application",
             description: "Premium industrial coatings are applied in our dust-free spray booth, achieving a flawless, glass-like finish.",
-            image: "https://vibe.filesafe.space/1782173157380806648/assets/43fc911c-b2ad-4500-9161-2ebb86ef3df7.png"
+            image: "/images/43fc911c-b2ad-4500-9161-2ebb86ef3df7.webp"
           },
           {
             title: "Curing & Inspection",
             description: "Pieces are racked in a climate-controlled drying area to properly cure before passing our strict quality inspection.",
-            image: "https://vibe.filesafe.space/1782173157380806648/assets/cfcd28ca-2bda-4ddf-a398-3a01385ba2b3.png"
+            image: "/images/cfcd28ca-2bda-4ddf-a398-3a01385ba2b3.webp"
           }
         ]}
       />

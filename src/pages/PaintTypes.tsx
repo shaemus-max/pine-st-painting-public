@@ -16,21 +16,21 @@ const PaintTypes = () => {
       subtitle: "The Versatile Standard",
       description: "Water-based latex paints are the most common choice for residential painting. They offer fast drying times, low VOCs (volatile organic compounds), and easy soap-and-water cleanup. Latex remains flexible over time, which prevents cracking.",
       bestFor: ["Interior walls & ceilings", "Exterior siding", "Low-traffic areas"],
-      image: "https://vibe.filesafe.space/1782173157380806648/assets/4aa35f9a-8c0b-4fc9-ac10-c4ff7cae14b3.png",
+      image: "/images/4aa35f9a-8c0b-4fc9-ac10-c4ff7cae14b3.webp",
     },
     {
       title: "Oil Paints",
       subtitle: "The Traditional Standard",
       description: "Oil-based paints are known for their incredibly smooth, glass-like finish and exceptional durability. While they take longer to dry and require mineral spirits for cleanup, their hard, protective shell is legendary in the industry.",
       bestFor: ["High-traffic trim", "Baseboards", "Historical restorations"],
-      image: "https://vibe.filesafe.space/1782173157380806648/assets/b9ad0492-e975-4284-af04-885be9caf238.png",
+      image: "/images/b9ad0492-e975-4284-af04-885be9caf238.webp",
     },
     {
       title: "Hybrid Paints",
       subtitle: "The Best of Both Worlds",
       description: "Also known as waterborne alkyds, hybrid paints offer the leveling and hard-wearing durability of an oil paint, but with the low VOCs, non-yellowing properties, and easy water cleanup of a latex. They are the modern professional's choice.",
       bestFor: ["Kitchen cabinets", "Doors & Trim", "Built-in millwork"],
-      image: "https://vibe.filesafe.space/1782173157380806648/assets/00a2305c-8018-4806-ad94-76b2279f8fbe.png",
+      image: "/images/00a2305c-8018-4806-ad94-76b2279f8fbe.webp",
     }
   ];
 
@@ -68,7 +68,7 @@ const PaintTypes = () => {
       questions: [
         {
           q: "What is the primary difference between interior and exterior paint?",
-          a: <span>The main difference lies in the resins and additives used. <Link to="/services/exterior" className="text-primary hover:underline">Exterior paints</Link> use softer resins to expand and contract with Ontario's extreme temperature swings, which is especially important for homes in Muskoka and Southern Georgian Bay, preventing cracking. They also contain heavy-duty UV protectants and mildewcides. <Link to="/services/interior" className="text-primary hover:underline">Interior paints</Link> use harder, more rigid resins for scuff resistance and scrubbability, and are formulated with low or zero VOCs to protect indoor air quality.</span>
+          a: <span>The main difference lies in the resins and additives used. <Link to="/services/exterior" className="text-primary-strong hover:underline">Exterior paints</Link> use softer resins to expand and contract with Ontario's extreme temperature swings, which is especially important for homes in Muskoka and Southern Georgian Bay, preventing cracking. They also contain heavy-duty UV protectants and mildewcides. <Link to="/services/interior" className="text-primary-strong hover:underline">Interior paints</Link> use harder, more rigid resins for scuff resistance and scrubbability, and are formulated with low or zero VOCs to protect indoor air quality.</span>
         },
         {
           q: "Can I use exterior paint inside my house or interior paint outside?",
@@ -84,7 +84,7 @@ const PaintTypes = () => {
         },
         {
           q: "What is the best type of paint for kitchen cabinets and built-ins?",
-          a: <span>For <Link to="/services/cabinetry" className="text-primary hover:underline">cabinetry and millwork</Link>, modern waterborne alkyds (hybrid paints) or specialized cabinet urethanes are the gold standard. They provide the hard, durable, self-leveling finish of a traditional oil paint, but without the strong odors, long dry times, or tendency to yellow over time.</span>
+          a: <span>For <Link to="/services/cabinetry" className="text-primary-strong hover:underline">cabinetry and millwork</Link>, modern waterborne alkyds (hybrid paints) or specialized cabinet urethanes are the gold standard. They provide the hard, durable, self-leveling finish of a traditional oil paint, but without the strong odors, long dry times, or tendency to yellow over time.</span>
         },
         {
           q: "What are low-VOC and zero-VOC paints, and why do they matter?",
@@ -96,7 +96,7 @@ const PaintTypes = () => {
         },
         {
           q: "What type of paint is best for high-moisture areas like bathrooms and kitchens?",
-          a: <span>High-moisture areas require paints formulated with advanced antimicrobial additives to resist mold and mildew. Typically, a premium 100% acrylic latex paint in a <Link to="/insights/paint-finish" className="text-primary hover:underline">Satin or Pearl finish</Link> is recommended, as the tighter resin structure prevents moisture from penetrating the film and makes the walls easier to wipe down.</span>
+          a: <span>High-moisture areas require paints formulated with advanced antimicrobial additives to resist mold and mildew. Typically, a premium 100% acrylic latex paint in a <Link to="/insights/paint-finish" className="text-primary-strong hover:underline">Satin or Pearl finish</Link> is recommended, as the tighter resin structure prevents moisture from penetrating the film and makes the walls easier to wipe down.</span>
         },
         {
           q: "What is DTM (Direct to Metal) paint and when should I use it?",
@@ -104,7 +104,7 @@ const PaintTypes = () => {
         },
         {
           q: "Why are hybrid paints replacing traditional oil paints in residential painting?",
-          a: <span><Link to="/services/fine-finish" className="text-primary hover:underline">Fine finish painting</Link> has evolved. While traditional oil paints offer great durability, they are high in VOCs, take days to cure, require harsh chemical solvents for cleanup, and inevitably yellow over time (especially in dark rooms). Hybrid paints (waterborne alkyds) solve all these issues—they clean up with water, don't yellow, and dry much faster while still providing an incredibly hard, durable shell.</span>
+          a: <span><Link to="/services/fine-finish" className="text-primary-strong hover:underline">Fine finish painting</Link> has evolved. While traditional oil paints offer great durability, they are high in VOCs, take days to cure, require harsh chemical solvents for cleanup, and inevitably yellow over time (especially in dark rooms). Hybrid paints (waterborne alkyds) solve all these issues—they clean up with water, don't yellow, and dry much faster while still providing an incredibly hard, durable shell.</span>
         }
       ]
     }
@@ -115,7 +115,7 @@ const PaintTypes = () => {
       <SEO
         title="The Ultimate Guide to Paint Types | Pine St. Painting"
         description="Understand interior vs exterior paint, latex vs oil bases, specialty coatings and primers so you can choose the right product for your project."
-        image="https://vibe.filesafe.space/1782173157380806648/assets/4aa35f9a-8c0b-4fc9-ac10-c4ff7cae14b3.png"
+        image="/images/4aa35f9a-8c0b-4fc9-ac10-c4ff7cae14b3.webp"
         type="article"
         jsonLd={categorizedFaqSchema(faqs, "/insights/paint-types")}
       />
@@ -124,7 +124,7 @@ const PaintTypes = () => {
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-black/60 mix-blend-multiply z-10" />
           <img loading="eager" fetchPriority="high"
-            src="https://vibe.filesafe.space/1782173157380806648/assets/4aa35f9a-8c0b-4fc9-ac10-c4ff7cae14b3.png"
+            src="/images/4aa35f9a-8c0b-4fc9-ac10-c4ff7cae14b3.webp"
             alt="Different types of paint"
             className="w-full h-full object-cover"
           />
@@ -167,7 +167,7 @@ const PaintTypes = () => {
               </div>
               <div className="relative h-[600px] w-full">
                 <img loading="lazy"
-                  src="https://vibe.filesafe.space/1782173157380806648/assets/f9f6aabd-795a-45c6-8e00-f95caeac5caf.png"
+                  src="/images/f9f6aabd-795a-45c6-8e00-f95caeac5caf.webp"
                   alt="Interior and exterior painting differences"
                   className="absolute inset-0 w-full h-full object-cover shadow-2xl"
                 />
@@ -235,7 +235,7 @@ const PaintTypes = () => {
       {/* Specialty Coatings */}
       <section className="py-24 bg-zinc-900 text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 pointer-events-none">
-           <img loading="lazy" src="https://vibe.filesafe.space/1782173157380806648/assets/8bf14819-4cff-45df-b803-78467aed1e10.png" alt="Texture" className="w-full h-full object-cover" />
+           <img loading="lazy" src="/images/8bf14819-4cff-45df-b803-78467aed1e10.webp" alt="Texture" className="w-full h-full object-cover" />
         </div>
         <div className="container mx-auto px-4 max-w-6xl relative z-10">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeIn} className="mb-16">
@@ -277,7 +277,7 @@ const PaintTypes = () => {
 
             <div className="md:w-2/5 shrink-0">
               <img loading="lazy"
-                src="https://vibe.filesafe.space/1782173157380806648/attachments/3c76d391-66a9-420f-8e62-86c5df339991.jpg"
+                src="/images/3c76d391-66a9-420f-8e62-86c5df339991.webp"
                 alt="Applying primer"
                 className="w-full aspect-square object-cover shadow-xl border-4 border-white dark:border-zinc-800"
               />

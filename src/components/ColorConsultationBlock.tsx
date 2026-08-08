@@ -15,7 +15,7 @@ export const ColorConsultationBlock = () => {
             className="relative aspect-[4/3] w-full overflow-hidden"
           >
             <img loading="lazy"
-              src="https://vibe.filesafe.space/1782173157380806648/assets/08451f76-2786-43ed-ae2d-d442181a0332.png"
+              src="/images/08451f76-2786-43ed-ae2d-d442181a0332.webp"
               alt="Color Consultation"
               className="w-full h-full object-cover"
             />

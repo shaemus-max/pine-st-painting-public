@@ -22,7 +22,7 @@ export default function Exterior() {
             questions: [
               {
                 q: "How much does it cost to paint the exterior of a house in Southern Georgian Bay or Muskoka?",
-                a: <span>Because exterior projects vary depending on home size, siding materials, height, accessibility, and the amount of preparation needed (scraping, sanding, caulking), every quote is custom-crafted. Pine St. Painting is known throughout Southern Georgian Bay and Muskoka for exceptional craftsmanship and fair pricing. We provide a <Link to="/contact" className="text-primary hover:underline">free, detailed consultation and quote</Link> tailored specifically to your home's unique requirements.</span>
+                a: <span>Because exterior projects vary depending on home size, siding materials, height, accessibility, and the amount of preparation needed (scraping, sanding, caulking), every quote is custom-crafted. Pine St. Painting is known throughout Southern Georgian Bay and Muskoka for exceptional craftsmanship and fair pricing. We provide a <Link to="/contact" className="text-primary-strong hover:underline">free, detailed consultation and quote</Link> tailored specifically to your home's unique requirements.</span>
               },
               {
                 q: "When is the best time of year to paint the exterior of a house in Ontario?",
@@ -46,7 +46,7 @@ export default function Exterior() {
               },
               {
                 q: "What is the difference between solid stain and exterior paint?",
-                a: <span>Solid stain penetrates the wood fibers slightly more and leaves a thinner film, which reduces the risk of peeling on rough-sawn surfaces like fences or <Link to="/services/decks" className="text-primary hover:underline">decks</Link>. Paint sits on top of the surface, creating a thicker, more protective film that provides a smoother finish and is available in higher sheens like Satin or Semi-Gloss.</span>
+                a: <span>Solid stain penetrates the wood fibers slightly more and leaves a thinner film, which reduces the risk of peeling on rough-sawn surfaces like fences or <Link to="/services/decks" className="text-primary-strong hover:underline">decks</Link>. Paint sits on top of the surface, creating a thicker, more protective film that provides a smoother finish and is available in higher sheens like Satin or Semi-Gloss.</span>
               },
               {
                 q: "What are elastomeric coatings and when are they used?",
@@ -69,7 +69,7 @@ export default function Exterior() {
       <SEO
         title="Premium Exterior Painting | Pine St. Painting"
         description="Protect and beautify your home's exterior with our premium painting services in Muskoka and Georgian Bay."
-        image="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png"
+        image="/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp"
         jsonLd={[
           serviceSchema({
             name: "Exterior Painting",
@@ -83,7 +83,7 @@ export default function Exterior() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
-            src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png"
+            src="/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp"
             alt="Luxury Exterior Painting"
             className="w-full h-full object-cover"
           />
@@ -133,7 +133,7 @@ export default function Exterior() {
             </div>
             <div className="aspect-[4/5] relative">
               <img loading="lazy"
-                src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png"
+                src="/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp"
                 alt="Exterior Painting Detail"
                 className="w-full h-full object-cover shadow-2xl"
               />
@@ -145,7 +145,7 @@ export default function Exterior() {
 
       <WhyInvestSection
         title="Why Invest in Professional Exterior Painting?"
-        image="https://vibe.filesafe.space/1782173157380806648/assets/7c5d9553-01b9-4478-a073-14d07de3ce25.png"
+        image="/images/7c5d9553-01b9-4478-a073-14d07de3ce25.webp"
         imageAlt="Freshly painted home exterior with premium weather-resistant finish"
         reasons={[
           {
@@ -174,27 +174,27 @@ export default function Exterior() {
           {
             title: "Setup",
             description: "Work is booked around the forecast, since siding needs dry surfaces and a mild overnight temperature. Gardens are covered and light fixtures are unclipped rather than painted around.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+            image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
           },
           {
             title: "Preparation",
             description: "Chalky and failing paint is washed off and scraped back to a sound edge. Bare wood is sanded, and gaps and end grain are caulked before anything is coated.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+            image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
           },
           {
             title: "Painting",
             description: "Primer goes on the same day a surface is opened up so nothing sits exposed overnight. We follow the shade around the house to keep a wet edge and avoid lap marks.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+            image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
           },
           {
             title: "Clean Up",
             description: "Ladders and drop sheets come down as each side is finished rather than stacking up until the end. Beds are uncovered and fixtures are refitted.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+            image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
           },
           {
             title: "Inspection",
-            description: <>We walk the outside with you from the street and again up close. Exposed spots like <Link to="/areas/wasaga-beach" className="text-primary hover:underline">Wasaga Beach</Link> take more sun and wind, so the coating is specified to match.</>,
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+            description: <>We walk the outside with you from the street and again up close. Exposed spots like <Link to="/areas/wasaga-beach" className="text-primary-strong hover:underline">Wasaga Beach</Link> take more sun and wind, so the coating is specified to match.</>,
+            image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
           }
         ]}
       />

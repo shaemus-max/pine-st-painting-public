@@ -20,6 +20,12 @@ All colors MUST be HSL.
     --primary: 44 55% 54%;
     --primary-foreground: 0 0% 10%;
 
+    /* Darker gold for small text on light surfaces. The brand gold is only
+       ~2.2:1 against --card, well under the 4.5:1 WCAG AA threshold; this keeps
+       the same hue and saturation but passes at 5.2:1. Do not use it as a
+       background — --primary remains the fill colour for buttons. */
+    --primary-strong: 44 55% 32%;
+
     --secondary: 36 15% 85%;
     --secondary-foreground: 0 0% 10%;
 
@@ -60,6 +66,9 @@ All colors MUST be HSL.
 
     --primary: 44 55% 54%;
     --primary-foreground: 0 0% 10%;
+
+    /* On dark surfaces the standard gold already exceeds AA, so no darkening. */
+    --primary-strong: 44 55% 54%;
 
     --secondary: 0 0% 15%;
     --secondary-foreground: 45 74% 95%;

@@ -28,7 +28,7 @@ export const PromoBanner = () => {
           to="/spray-studio" 
           className="inline-flex items-center text-primary hover:text-primary/80 transition-colors font-medium ml-1 group"
         >
-          Learn More 
+          Learn More<span className="sr-only"> about the Pine St. Paintshop Spray Studio</span>{" "}
           <ArrowRight className="ml-1 h-3.5 w-3.5 transform group-hover:translate-x-1 transition-transform" />
         </Link>
       </div>

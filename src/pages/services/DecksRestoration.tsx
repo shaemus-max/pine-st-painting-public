@@ -54,11 +54,11 @@ export default function Decks() {
               },
               {
                 q: "What is the difference between deck staining and deck painting?",
-                a: <span>Deck painting uses a thick, opaque coating that completely hides the wood grain. While it offers a uniform look, it is highly prone to peeling on horizontal surfaces where water sits. Deck staining (especially penetrating oils) enhances the natural wood grain and sinks into the pores, offering superior protection against peeling. For more on exterior coatings, see our <Link to="/services/exterior" className="text-primary hover:underline">Exterior Painting</Link> page.</span>
+                a: <span>Deck painting uses a thick, opaque coating that completely hides the wood grain. While it offers a uniform look, it is highly prone to peeling on horizontal surfaces where water sits. Deck staining (especially penetrating oils) enhances the natural wood grain and sinks into the pores, offering superior protection against peeling. For more on exterior coatings, see our <Link to="/services/exterior" className="text-primary-strong hover:underline">Exterior Painting</Link> page.</span>
               },
               {
                 q: "How much does professional deck restoration cost?",
-                a: <span>Deck restoration is customized based on square footage, current stain condition, required sanding or stripping, and intricate railings or spindles. Pine St. Painting is recognized across Southern Georgian Bay and Muskoka for delivering lasting wood protection at fair pricing. We offer a <Link to="/contact" className="text-primary hover:underline">free, detailed consultation and quote</Link> to give you a transparent, exact proposal for your outdoor living space.</span>
+                a: <span>Deck restoration is customized based on square footage, current stain condition, required sanding or stripping, and intricate railings or spindles. Pine St. Painting is recognized across Southern Georgian Bay and Muskoka for delivering lasting wood protection at fair pricing. We offer a <Link to="/contact" className="text-primary-strong hover:underline">free, detailed consultation and quote</Link> to give you a transparent, exact proposal for your outdoor living space.</span>
               }
             ]
           }
@@ -69,7 +69,7 @@ export default function Decks() {
       <SEO
         title="Deck Staining &amp; Painting | Pine St. Painting"
         description="Professional deck staining and painting services to protect and enhance your outdoor living spaces."
-        image="https://vibe.filesafe.space/1782173157380806648/assets/d96946da-1a5f-4865-9f88-978e7bb53df8.png"
+        image="/images/d96946da-1a5f-4865-9f88-978e7bb53df8.webp"
         jsonLd={[
           serviceSchema({
             name: "Deck Staining & Wood Restoration",
@@ -82,7 +82,7 @@ export default function Decks() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
-            src="https://vibe.filesafe.space/1782173157380806648/assets/d96946da-1a5f-4865-9f88-978e7bb53df8.png"
+            src="/images/d96946da-1a5f-4865-9f88-978e7bb53df8.webp"
             alt="Professionally restored wooden deck in suburban backyard"
             className="w-full h-full object-cover"
           />
@@ -131,7 +131,7 @@ export default function Decks() {
             </div>
             <div className="aspect-[4/5] relative">
               <img loading="lazy"
-                src="https://vibe.filesafe.space/1782173157380806648/assets/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.png"
+                src="/images/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.webp"
                 alt="Deck Staining Detail"
                 className="w-full h-full object-cover shadow-2xl"
               />
@@ -143,7 +143,7 @@ export default function Decks() {
 
       <WhyInvestSection
         title="Why Invest in Professional Deck Restoration?"
-        image="https://vibe.filesafe.space/1782173157380806648/assets/3b2bdc2a-0665-4e4d-89b6-6c570c2adeb4.png"
+        image="/images/3b2bdc2a-0665-4e4d-89b6-6c570c2adeb4.webp"
         imageAlt="Restored and freshly stained wooden deck"
         reasons={[
           {
@@ -172,27 +172,27 @@ export default function Decks() {
           {
             title: "Setup & Cleaning",
             description: "Furniture and planters are lifted clear and the planting around the deck is covered before any water is used. Loose boards and fixings are checked while everything is still dry.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+            image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
           },
           {
             title: "Preparation",
             description: "Grey, worn fibre is cleaned off with a wood-safe stripper rather than a harsh caustic. Once the boards are dry they are sanded so the finish can soak in instead of sitting on top.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+            image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
           },
           {
             title: "Staining & Sealing",
             description: "Stain is worked along the length of each board and the excess is wiped back before it goes tacky. Cut ends and end grain get an extra pass, since that is where a deck fails first.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+            image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
           },
           {
             title: "Clean Up",
             description: "Dust is vacuumed out from between the boards rather than blown around the garden. Furniture goes back once the finish is hard enough not to mark.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+            image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
           },
           {
             title: "Inspection",
-            description: <>We check the deck underfoot, along the rails and around the posts. Siding and trim are covered under <Link to="/services/exterior" className="text-primary hover:underline">exterior painting</Link> if the whole outside needs doing at once.</>,
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+            description: <>We check the deck underfoot, along the rails and around the posts. Siding and trim are covered under <Link to="/services/exterior" className="text-primary-strong hover:underline">exterior painting</Link> if the whole outside needs doing at once.</>,
+            image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
           }
         ]}
       />

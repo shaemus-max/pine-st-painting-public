@@ -30,7 +30,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "k1",
     title: "The Accessible Beige Kitchen",
     description: "A warm, inviting kitchen space anchored by soft beige cabinetry and crisp white trim.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/4d527c06-a708-40b7-9055-666f251e6a1b.png",
+    image: "/images/4d527c06-a708-40b7-9055-666f251e6a1b.webp",
     roomType: "Kitchens",
     vibe: "Warm Neutrals",
     palette: [
@@ -44,7 +44,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "k2",
     title: "The Peppercorn Kitchen",
     description: "A dramatic luxury kitchen with charcoal black cabinets, dark wood accents, and moody lighting.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/ba449656-09c4-4924-8332-2a7ee2fa6d21.png",
+    image: "/images/ba449656-09c4-4924-8332-2a7ee2fa6d21.webp",
     roomType: "Kitchens",
     vibe: "Moody & Dark",
     palette: [
@@ -57,7 +57,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "k3",
     title: "The Clary Sage Kitchen",
     description: "An organic modern kitchen with sage green cabinets and natural oak wood textures.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/a9330da6-29cf-422b-9838-34b60085f01e.png",
+    image: "/images/a9330da6-29cf-422b-9838-34b60085f01e.webp",
     roomType: "Kitchens",
     vibe: "Earthy & Organic",
     palette: [
@@ -70,7 +70,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "k4",
     title: "The Chantilly Lace Kitchen",
     description: "A pristine all-white luxury kitchen with bright natural light and white shaker cabinets.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/6a87b7c3-914b-4307-bd60-350a1cc9e654.png",
+    image: "/images/6a87b7c3-914b-4307-bd60-350a1cc9e654.webp",
     roomType: "Kitchens",
     vibe: "Crisp & Clean",
     palette: [
@@ -85,7 +85,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "l1",
     title: "The Edgecomb Gray Lounge",
     description: "A perfectly balanced transitional living room using the ultimate greige for a warm, sophisticated backdrop.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/ec862c5d-3d04-4b98-a0eb-4be0867b21d6.png",
+    image: "/images/ec862c5d-3d04-4b98-a0eb-4be0867b21d6.webp",
     roomType: "Living Rooms",
     vibe: "Warm Neutrals",
     palette: [
@@ -99,7 +99,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "l2",
     title: "The Hale Navy Living Room",
     description: "A dramatic, moody living space featuring deep navy walls paired with stark white ceilings and trim.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/8686c4ec-1299-4bd5-8901-aba6b86eb2b1.png",
+    image: "/images/8686c4ec-1299-4bd5-8901-aba6b86eb2b1.webp",
     roomType: "Living Rooms",
     vibe: "Moody & Dark",
     palette: [
@@ -112,7 +112,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "l3",
     title: "The Rosemary Lounge",
     description: "A natural earthy living room with olive green walls, terracotta accents, and natural wood.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/5c347887-9bcb-48e2-b583-017fb3b81c9c.png",
+    image: "/images/5c347887-9bcb-48e2-b583-017fb3b81c9c.webp",
     roomType: "Living Rooms",
     vibe: "Earthy & Organic",
     palette: [
@@ -125,7 +125,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "l4",
     title: "The Pure White Living Space",
     description: "A bright airy living room with stark white walls, minimalist decor, and large windows.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/1b44d34c-f170-4001-ac67-d061f22c20ce.png",
+    image: "/images/1b44d34c-f170-4001-ac67-d061f22c20ce.webp",
     roomType: "Living Rooms",
     vibe: "Crisp & Clean",
     palette: [
@@ -139,7 +139,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "b1",
     title: "The Agreeable Gray Bedroom",
     description: "A serene bedroom with warm taupe walls, plush beige bedding, and soft morning light.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/6dddca48-bd01-46c8-ae75-2b7f132699d6.png",
+    image: "/images/6dddca48-bd01-46c8-ae75-2b7f132699d6.webp",
     roomType: "Bedrooms",
     vibe: "Warm Neutrals",
     palette: [
@@ -152,7 +152,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "b2",
     title: "The Iron Ore Retreat",
     description: "A luxurious dark bedroom with deep charcoal walls, moody ambient lighting, and rich textiles.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/8bfa82dc-77d9-47c5-84df-9cbe36af03ed.png",
+    image: "/images/8bfa82dc-77d9-47c5-84df-9cbe36af03ed.webp",
     roomType: "Bedrooms",
     vibe: "Moody & Dark",
     palette: [
@@ -165,7 +165,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "b3",
     title: "The Evergreen Fog Retreat",
     description: "An earthy, organic bedroom that brings the outdoors in with soft, muted green tones.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/b58e5a58-38ca-4753-9f86-c922962fc42c.png",
+    image: "/images/b58e5a58-38ca-4753-9f86-c922962fc42c.webp",
     roomType: "Bedrooms",
     vibe: "Earthy & Organic",
     palette: [
@@ -178,7 +178,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "b4",
     title: "The High Reflective White Room",
     description: "A crisp white minimalist bedroom, bright and airy, with clean lines.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/4b0c331a-a63d-4647-80ac-71fe3e0f7b59.png",
+    image: "/images/4b0c331a-a63d-4647-80ac-71fe3e0f7b59.webp",
     roomType: "Bedrooms",
     vibe: "Crisp & Clean",
     palette: [
@@ -192,7 +192,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "e1",
     title: "The Shoji White Exterior",
     description: "A beautiful suburban home exterior painted in warm beige and cream, well-landscaped.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/60f8dd26-c732-4ea2-9c80-c98f6a99ca6f.png",
+    image: "/images/60f8dd26-c732-4ea2-9c80-c98f6a99ca6f.webp",
     roomType: "Exteriors",
     vibe: "Warm Neutrals",
     palette: [
@@ -205,7 +205,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "e2",
     title: "The Kendall Charcoal Modern",
     description: "A modern home exterior painted in dark charcoal and black, striking architecture.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/b2946e8e-2cad-4e83-9a16-b668285a748c.png",
+    image: "/images/b2946e8e-2cad-4e83-9a16-b668285a748c.webp",
     roomType: "Exteriors",
     vibe: "Moody & Dark",
     palette: [
@@ -218,7 +218,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "e3",
     title: "The Retreat Exterior",
     description: "A craftsman home exterior painted in earthy olive green with natural wood accents.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/ada5a9c2-7a48-4b5e-b9ea-78eb27e5cec9.png",
+    image: "/images/ada5a9c2-7a48-4b5e-b9ea-78eb27e5cec9.webp",
     roomType: "Exteriors",
     vibe: "Earthy & Organic",
     palette: [
@@ -231,7 +231,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "e4",
     title: "The Classic White Exterior",
     description: "A crisp, clean exterior presentation with stark white siding and high-contrast black accents.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/cda6ec52-d6c3-412f-8103-372cd4ea7cf3.png",
+    image: "/images/cda6ec52-d6c3-412f-8103-372cd4ea7cf3.webp",
     roomType: "Exteriors",
     vibe: "Crisp & Clean",
     palette: [
@@ -245,7 +245,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "ba1",
     title: "The Natural Choice Bath",
     description: "A spa-like luxury bathroom with warm beige walls, travertine tile, and soft lighting.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/cc2c689f-872b-4ddc-9733-35e03f95fc34.png",
+    image: "/images/cc2c689f-872b-4ddc-9733-35e03f95fc34.webp",
     roomType: "Bathrooms",
     vibe: "Warm Neutrals",
     palette: [
@@ -258,7 +258,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "ba2",
     title: "The Cyberspace Bath",
     description: "A dramatic modern bathroom with dark slate walls, matte black fixtures, and moody lighting.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/b6511e54-eda6-45cb-b1c6-921b2cb8b450.png",
+    image: "/images/b6511e54-eda6-45cb-b1c6-921b2cb8b450.webp",
     roomType: "Bathrooms",
     vibe: "Moody & Dark",
     palette: [
@@ -271,7 +271,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "ba3",
     title: "The Sea Salt Bath",
     description: "A spa-like bathroom oasis featuring soft, coastal green-gray walls and bright white millwork.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/c743bb16-c6f3-495c-8038-21e0bf5682bc.png",
+    image: "/images/c743bb16-c6f3-495c-8038-21e0bf5682bc.webp",
     roomType: "Bathrooms",
     vibe: "Earthy & Organic",
     palette: [
@@ -284,7 +284,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "ba4",
     title: "The Decorator's White Bath",
     description: "A pristine white marble bathroom, bright natural light, crisp white walls.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/caaa4b1f-8780-470a-ae6a-7200e19fa3a8.png",
+    image: "/images/caaa4b1f-8780-470a-ae6a-7200e19fa3a8.webp",
     roomType: "Bathrooms",
     vibe: "Crisp & Clean",
     palette: [
@@ -298,7 +298,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "d1",
     title: "The Shiitake Dining Room",
     description: "An elegant dining room with warm greige walls, oak dining table, and soft lighting.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/141aac03-f9fe-4817-8918-289343eb12e6.png",
+    image: "/images/141aac03-f9fe-4817-8918-289343eb12e6.webp",
     roomType: "Dining Rooms",
     vibe: "Warm Neutrals",
     palette: [
@@ -311,7 +311,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "d2",
     title: "The Brinjal Dining Room",
     description: "A dramatic dining room with deep plum dark walls, modern chandelier, and moody lighting.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/9f0d4431-ad78-4e1d-ac14-0192a81ba21c.png",
+    image: "/images/9f0d4431-ad78-4e1d-ac14-0192a81ba21c.webp",
     roomType: "Dining Rooms",
     vibe: "Moody & Dark",
     palette: [
@@ -324,7 +324,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "d3",
     title: "The Cavern Clay Dining Room",
     description: "A natural dining room with terracotta walls, rustic wood table, and organic textures.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/556ba25e-3fd3-4214-91d8-0c979cda48fd.png",
+    image: "/images/556ba25e-3fd3-4214-91d8-0c979cda48fd.webp",
     roomType: "Dining Rooms",
     vibe: "Earthy & Organic",
     palette: [
@@ -337,7 +337,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "d4",
     title: "The Simply White Dining Room",
     description: "A bright minimalist dining room with crisp white walls, modern furniture, and an airy feel.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/484203cf-298f-4f7d-a6ba-ab6386902475.png",
+    image: "/images/484203cf-298f-4f7d-a6ba-ab6386902475.webp",
     roomType: "Dining Rooms",
     vibe: "Crisp & Clean",
     palette: [
@@ -350,7 +350,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "k5",
     title: "The Canvas Tan Kitchen",
     description: "A welcoming suburban kitchen featuring soft tan cabinetry and inviting neutral tones.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/f998e791-0d06-4203-bc77-9e02be84c5b6.png",
+    image: "/images/f998e791-0d06-4203-bc77-9e02be84c5b6.webp",
     roomType: "Kitchens",
     vibe: "Warm Neutrals",
     palette: [
@@ -363,7 +363,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "k6",
     title: "The Naval Kitchen",
     description: "A striking kitchen design with deep navy blue cabinets against warm wood accents.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/004ec973-be93-4cfc-8c8a-892b0a2423e0.png",
+    image: "/images/004ec973-be93-4cfc-8c8a-892b0a2423e0.webp",
     roomType: "Kitchens",
     vibe: "Moody & Dark",
     palette: [
@@ -376,7 +376,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "k7",
     title: "The Retreat Kitchen",
     description: "An earthy, grounded kitchen featuring muted green tones and natural oak textures.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/3f24f5c4-c318-4b0c-a833-e2350e43d383.png",
+    image: "/images/3f24f5c4-c318-4b0c-a833-e2350e43d383.webp",
     roomType: "Kitchens",
     vibe: "Earthy & Organic",
     palette: [
@@ -389,7 +389,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "k8",
     title: "The High Reflective Kitchen",
     description: "A brilliantly bright kitchen with crisp white shaker cabinets and clean lines.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/979d5990-0674-4c32-b6c3-778f7161527b.png",
+    image: "/images/979d5990-0674-4c32-b6c3-778f7161527b.webp",
     roomType: "Kitchens",
     vibe: "Crisp & Clean",
     palette: [
@@ -402,7 +402,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "l5",
     title: "The Revere Pewter Living Room",
     description: "A comfortable, transitional living space painted in the perfect warm greige.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/ee90f901-0a1e-42b1-86cd-f9154a766896.png",
+    image: "/images/ee90f901-0a1e-42b1-86cd-f9154a766896.webp",
     roomType: "Living Rooms",
     vibe: "Warm Neutrals",
     palette: [
@@ -415,7 +415,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "l6",
     title: "The Wrought Iron Lounge",
     description: "A sophisticated dark living room with deep charcoal walls and cozy ambient lighting.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/9bec37ad-8cef-4aaa-b17e-d75cef441774.png",
+    image: "/images/9bec37ad-8cef-4aaa-b17e-d75cef441774.webp",
     roomType: "Living Rooms",
     vibe: "Moody & Dark",
     palette: [
@@ -428,7 +428,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "l7",
     title: "The Svelte Sage Living Space",
     description: "An inviting living room bringing the outdoors in with soft, earthy green tones.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/16604782-e0ab-442b-8107-3424924e7f75.png",
+    image: "/images/16604782-e0ab-442b-8107-3424924e7f75.webp",
     roomType: "Living Rooms",
     vibe: "Earthy & Organic",
     palette: [
@@ -441,7 +441,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "l8",
     title: "The Extra White Living Room",
     description: "A minimalist, bright living space with pristine white walls and crisp detailing.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/b94f596d-558a-466f-b4c6-abffd8758e81.png",
+    image: "/images/b94f596d-558a-466f-b4c6-abffd8758e81.webp",
     roomType: "Living Rooms",
     vibe: "Crisp & Clean",
     palette: [
@@ -454,7 +454,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "b5",
     title: "The Pale Oak Bedroom",
     description: "A tranquil bedroom retreat featuring soft, warm taupe walls and cozy bedding.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/7e260317-0b27-4546-a2af-348f8284ab7d.png",
+    image: "/images/7e260317-0b27-4546-a2af-348f8284ab7d.webp",
     roomType: "Bedrooms",
     vibe: "Warm Neutrals",
     palette: [
@@ -467,7 +467,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "b6",
     title: "The Slate Tile Bedroom",
     description: "A moody, luxurious bedroom with deep slate walls and rich, layered textiles.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/2ac39e64-5fee-4c85-8e86-be7c5fb5aec9.png",
+    image: "/images/2ac39e64-5fee-4c85-8e86-be7c5fb5aec9.webp",
     roomType: "Bedrooms",
     vibe: "Moody & Dark",
     palette: [
@@ -480,7 +480,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "b7",
     title: "The Soft Fern Retreat",
     description: "A restful bedroom featuring muted sage green walls and natural, organic textures.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/9db43538-c7ec-4c05-80f5-d68e4ba3b70e.png",
+    image: "/images/9db43538-c7ec-4c05-80f5-d68e4ba3b70e.webp",
     roomType: "Bedrooms",
     vibe: "Earthy & Organic",
     palette: [
@@ -493,7 +493,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "b8",
     title: "The Snowbound Bedroom",
     description: "A bright, airy bedroom with crisp white walls that beautifully capture morning light.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/c88dae6e-1ac8-46ad-8261-b19aff914f14.png",
+    image: "/images/c88dae6e-1ac8-46ad-8261-b19aff914f14.webp",
     roomType: "Bedrooms",
     vibe: "Crisp & Clean",
     palette: [
@@ -506,7 +506,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "e5",
     title: "The Accessible Beige Exterior",
     description: "A welcoming suburban home exterior featuring a beautiful warm beige facade.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/a82a52eb-38dc-4ddd-b043-8a40cf74816e.png",
+    image: "/images/a82a52eb-38dc-4ddd-b043-8a40cf74816e.webp",
     roomType: "Exteriors",
     vibe: "Warm Neutrals",
     palette: [
@@ -519,7 +519,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "e6",
     title: "The Iron Ore Modern",
     description: "A striking modern traditional exterior painted in deep, moody charcoal.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/3c9e796e-8433-4b31-93c4-5146d4c2ca34.png",
+    image: "/images/3c9e796e-8433-4b31-93c4-5146d4c2ca34.webp",
     roomType: "Exteriors",
     vibe: "Moody & Dark",
     palette: [
@@ -532,7 +532,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "e7",
     title: "The Mountain Road Exterior",
     description: "An earthy, organic exterior that blends perfectly with natural landscaping.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/a5b15bc9-7d17-4c9a-83cc-f28097a202f0.png",
+    image: "/images/a5b15bc9-7d17-4c9a-83cc-f28097a202f0.webp",
     roomType: "Exteriors",
     vibe: "Earthy & Organic",
     palette: [
@@ -545,7 +545,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "e8",
     title: "The Alabaster Exterior",
     description: "A classic, crisp white exterior with high-contrast black trim and modern details.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/774dad11-9ada-4be6-92b7-329d2277c8f7.png",
+    image: "/images/774dad11-9ada-4be6-92b7-329d2277c8f7.webp",
     roomType: "Exteriors",
     vibe: "Crisp & Clean",
     palette: [
@@ -558,7 +558,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "ba5",
     title: "The Natural Linen Bath",
     description: "A serene, spa-like bathroom featuring warm beige walls and natural stone.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/63221da7-75b6-4c64-a923-beefaa06ae88.png",
+    image: "/images/63221da7-75b6-4c64-a923-beefaa06ae88.webp",
     roomType: "Bathrooms",
     vibe: "Warm Neutrals",
     palette: [
@@ -571,7 +571,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "ba6",
     title: "The Peppercorn Bath",
     description: "A dramatic, modern bathroom showcasing dark slate tiles and matte black fixtures.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/94789c47-f5ac-480d-b696-286243053e90.png",
+    image: "/images/94789c47-f5ac-480d-b696-286243053e90.webp",
     roomType: "Bathrooms",
     vibe: "Moody & Dark",
     palette: [
@@ -584,7 +584,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "ba7",
     title: "The Clary Sage Bath",
     description: "An organic oasis featuring soft green walls and beautiful natural wood elements.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/872185e2-2388-4cc0-bb8b-61940095c72e.png",
+    image: "/images/872185e2-2388-4cc0-bb8b-61940095c72e.webp",
     roomType: "Bathrooms",
     vibe: "Earthy & Organic",
     palette: [
@@ -597,7 +597,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "ba8",
     title: "The Chantilly Lace Bath",
     description: "A pristine, bright bathroom with crisp white marble and brilliant natural light.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/08e467e9-0bb8-4922-9513-a465cb45cf50.png",
+    image: "/images/08e467e9-0bb8-4922-9513-a465cb45cf50.webp",
     roomType: "Bathrooms",
     vibe: "Crisp & Clean",
     palette: [
@@ -610,7 +610,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "d5",
     title: "The Agreeable Gray Dining Room",
     description: "A warm, inviting dining space perfect for family gatherings, painted in a versatile greige.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/d17e311a-5b90-4310-a8f8-2d003b852ceb.png",
+    image: "/images/d17e311a-5b90-4310-a8f8-2d003b852ceb.webp",
     roomType: "Dining Rooms",
     vibe: "Warm Neutrals",
     palette: [
@@ -623,7 +623,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "d6",
     title: "The Hale Navy Dining Room",
     description: "An elegant, moody dining room featuring deep navy walls and sophisticated lighting.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/5ab9f3d9-2057-4a31-a979-da7257c54596.png",
+    image: "/images/5ab9f3d9-2057-4a31-a979-da7257c54596.webp",
     roomType: "Dining Rooms",
     vibe: "Moody & Dark",
     palette: [
@@ -636,7 +636,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "d7",
     title: "The Rosemary Dining Room",
     description: "An earthy, grounded dining space with deep olive walls and rustic table settings.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/cd653c25-ee74-4667-af93-39e66d871710.png",
+    image: "/images/cd653c25-ee74-4667-af93-39e66d871710.webp",
     roomType: "Dining Rooms",
     vibe: "Earthy & Organic",
     palette: [
@@ -649,7 +649,7 @@ const STUDIO_ITEMS: DesignStudioItem[] = [
     id: "d8",
     title: "The Pure White Dining Room",
     description: "A bright, minimalist dining room with crisp white walls and large, airy windows.",
-    image: "https://vibe.filesafe.space/1782173157380806648/assets/8cf8207d-4f0b-491f-823f-bc322b9cf983.png",
+    image: "/images/8cf8207d-4f0b-491f-823f-bc322b9cf983.webp",
     roomType: "Dining Rooms",
     vibe: "Crisp & Clean",
     palette: [
@@ -677,7 +677,7 @@ export default function DesignStudio() {
       <SEO
         title="Design Studio | Colour Palettes &amp; Inspiration | Pine St. Painting"
         description="Explore curated colour palettes and design inspiration for your next painting project, filtered by space and style."
-        image="https://vibe.filesafe.space/1782173157380806648/assets/a9330da6-29cf-422b-9838-34b60085f01e.png"
+        image="/images/a9330da6-29cf-422b-9838-34b60085f01e.webp"
       />
       {/* Hero Section */}
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
@@ -685,7 +685,7 @@ export default function DesignStudio() {
           <div className="absolute inset-0 bg-background/30 mix-blend-multiply z-10" />
           <div className="absolute inset-0 w-full h-full">
             <img loading="eager" fetchPriority="high"
-              src="https://vibe.filesafe.space/1782173157380806648/assets/a9330da6-29cf-422b-9838-34b60085f01e.png"
+              src="/images/a9330da6-29cf-422b-9838-34b60085f01e.webp"
               alt="Design Studio"
               className="w-full h-full object-cover"
             />

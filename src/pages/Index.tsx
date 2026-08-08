@@ -50,7 +50,7 @@ const Index = () => {
       <SEO
         title="Pine St. Painting | Luxury Painters in Georgian Bay, Simcoe &amp; Muskoka"
         description="Fully insured luxury interior and exterior painting across Southern Georgian Bay, Simcoe County and Muskoka. Fine finish, cabinetry, decks and commercial work."
-        image="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png"
+        image="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp"
       />
       {/* Hero Section */}
       <section ref={heroRef} className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
@@ -61,7 +61,7 @@ const Index = () => {
             style={{ y: backgroundY }}
           >
             <img loading="eager" fetchPriority="high"
-              src="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png"
+              src="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp"
               alt="Luxury interior painting"
               className="w-full h-full object-cover"
             />
@@ -126,7 +126,7 @@ const Index = () => {
             >
               <div className="absolute inset-0 bg-primary/20 translate-x-4 translate-y-4 -z-10" />
               <img loading="lazy"
-                src="https://vibe.filesafe.space/1782173157380806648/attachments/ec3931bb-37de-46ca-bac5-067e722d5bd2.png"
+                src="/images/ec3931bb-37de-46ca-bac5-067e722d5bd2.webp"
                 alt="Jacob, Owner of Pine St. Painting"
                 className="w-full h-full object-cover object-top shadow-2xl"
               />
@@ -139,6 +139,7 @@ const Index = () => {
       <section className="py-24 bg-card border-y border-border">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <iframe
+            title="Customer reviews for Pine St. Painting"
             className="lc_reviews_widget"
             src="https://reputationhub.site/reputation/widgets/review_widget/YABGk2rDOh7nDOEG9EYQ?widgetId=6a5ba7372c90db1e4f0aba5d"
             frameBorder="0"
@@ -175,7 +176,7 @@ const Index = () => {
                   className="group relative overflow-hidden aspect-[16/9] md:aspect-auto md:h-[500px] w-full"
                 >
                   <img loading="lazy"
-                    src="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png"
+                    src="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp"
                     alt="Interior Painting"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -184,7 +185,7 @@ const Index = () => {
                     <h3 className="text-3xl font-serif text-white mb-2">Interior Painting</h3>
                     <p className="text-white/90 mb-4 max-w-md">Walls, ceilings, trim, and doors finished to perfection with premium low-VOC paints.</p>
                     <Link to="/services/interior" className="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-colors">
-                      Learn more <ArrowRight className="ml-2 h-4 w-4" />
+                      Learn more<span className="sr-only"> about Interior Painting</span>{" "}<ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </div>
                 </motion.div>
@@ -199,7 +200,7 @@ const Index = () => {
                   className="group relative overflow-hidden aspect-square md:aspect-auto md:h-[500px] w-full"
                 >
                   <img loading="lazy"
-                    src="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png"
+                    src="/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp"
                     alt="Exterior Painting"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -208,7 +209,7 @@ const Index = () => {
                     <h3 className="text-3xl font-serif text-white mb-2">Exterior Painting</h3>
                     <p className="text-white/90 mb-4">Weather-resistant coatings that protect and beautify your home's exterior.</p>
                     <Link to="/services/exterior" className="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-colors">
-                      Learn more <ArrowRight className="ml-2 h-4 w-4" />
+                      Learn more<span className="sr-only"> about Exterior Painting</span>{" "}<ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </div>
                 </motion.div>
@@ -223,7 +224,7 @@ const Index = () => {
                   className="group relative overflow-hidden aspect-[4/3] md:aspect-auto md:h-[500px] w-full"
                 >
                   <img loading="lazy"
-                    src="https://vibe.filesafe.space/1782173157380806648/assets/803563e4-7ea3-41da-866c-7f0531b3ea65.png"
+                    src="/images/803563e4-7ea3-41da-866c-7f0531b3ea65.webp"
                     alt="Fine Finish Painting"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -232,7 +233,7 @@ const Index = () => {
                     <h3 className="text-3xl font-serif text-white mb-2">Fine Finish Painting</h3>
                     <p className="text-white/90 mb-4">Flawless, durable finishes for your most touched surfaces and architectural details.</p>
                     <Link to="/services/fine-finish" className="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-colors">
-                      Learn more <ArrowRight className="ml-2 h-4 w-4" />
+                      Learn more<span className="sr-only"> about Fine Finish Painting</span>{" "}<ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </div>
                 </motion.div>
@@ -247,7 +248,7 @@ const Index = () => {
                   className="group relative overflow-hidden aspect-[4/3] md:aspect-auto md:h-[500px] w-full"
                 >
                   <img loading="lazy"
-                    src="https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png"
+                    src="/images/91151031-e842-4741-a707-1ff4beae84eb.webp"
                     alt="Cabinet Refinishing"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -256,7 +257,7 @@ const Index = () => {
                     <h3 className="text-3xl font-serif text-white mb-2">Cabinetry, Built-Ins & Millwork</h3>
                     <p className="text-white/90 mb-4">Revitalize your kitchen or bathroom with our ultra-premium, factory-like cabinet refinishing.</p>
                     <Link to="/services/cabinetry" className="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-colors">
-                      Learn more <ArrowRight className="ml-2 h-4 w-4" />
+                      Learn more<span className="sr-only"> about Cabinet Refinishing</span>{" "}<ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </div>
                 </motion.div>
@@ -271,7 +272,7 @@ const Index = () => {
                   className="group relative overflow-hidden aspect-[4/3] md:aspect-auto md:h-[500px] w-full"
                 >
                   <img loading="lazy"
-                    src="https://vibe.filesafe.space/1782173157380806648/assets/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.png"
+                    src="/images/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.webp"
                     alt="Deck Staining/Painting"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -280,7 +281,7 @@ const Index = () => {
                     <h3 className="text-3xl font-serif text-white mb-2">Decks, Staining & Wood Restoration</h3>
                     <p className="text-white/90 mb-4">Preserve and enhance your outdoor living areas with professional staining and painting.</p>
                     <Link to="/services/decks" className="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-colors">
-                      Learn more <ArrowRight className="ml-2 h-4 w-4" />
+                      Learn more<span className="sr-only"> about Deck Staining</span>{" "}<ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </div>
                 </motion.div>
@@ -295,7 +296,7 @@ const Index = () => {
                   className="group relative overflow-hidden aspect-[4/3] md:aspect-auto md:h-[500px] w-full"
                 >
                   <img loading="lazy"
-                    src="https://vibe.filesafe.space/1782173157380806648/assets/b5125b98-579b-4cd1-bbdd-dbccbe16e4f7.png"
+                    src="/images/b5125b98-579b-4cd1-bbdd-dbccbe16e4f7.webp"
                     alt="Commercial & Specialty Projects"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
@@ -304,7 +305,7 @@ const Index = () => {
                     <h3 className="text-3xl font-serif text-white mb-2">Commercial & Specialty Projects</h3>
                     <p className="text-white/90 mb-4">Premium commercial painting tailored for luxury boutiques and high-end offices.</p>
                     <Link to="/services/commercial" className="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-colors">
-                      Learn more <ArrowRight className="ml-2 h-4 w-4" />
+                      Learn more<span className="sr-only"> about Commercial & Specialty Projects</span>{" "}<ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </div>
                 </motion.div>
@@ -327,27 +328,27 @@ const Index = () => {
           {
             title: "Setup",
             description: "Furniture is moved back and covered, and floors are protected with drop cloths before anything else begins. Exterior surfaces are washed down and given time to dry.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/0d7a06f0-6a05-4755-9d52-edbf82907d20.jpg"
+            image: "/images/0d7a06f0-6a05-4755-9d52-edbf82907d20.webp"
           },
           {
             title: "Preparation",
             description: "Cracks are filled, stains are sealed so they don't bleed through, and surfaces are scuff-sanded. Outside, loose paint is scraped back and open joints are caulked.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/e1d1a0fa-8596-431e-9c19-1ef020b5b433.jpg"
+            image: "/images/e1d1a0fa-8596-431e-9c19-1ef020b5b433.webp"
           },
           {
             title: "Painting",
             description: "Repairs are primed first, then premium paint is applied in even coats. We stick to the conditions each product needs so the finish cures the way it should.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.jpg"
+            image: "/images/f101b553-c4ab-412e-bf0a-0aa9e9a848ed.webp"
           },
           {
             title: "Clean Up",
             description: "The work area is tidied at the end of every day, not just at the end of the job. Furniture and fixtures go back where they started.",
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/cbb0d77c-97db-4369-a4ae-40e6abc98177.jpg"
+            image: "/images/cbb0d77c-97db-4369-a4ae-40e6abc98177.webp"
           },
           {
             title: "Inspection",
-            description: <>We run our own check before you see anything, then walk the finished work with you. It is the same five steps on every job, in every <Link to="/areas" className="text-primary hover:underline">area we serve</Link>.</>,
-            image: "https://vibe.filesafe.space/1782173157380806648/attachments/21f757f4-672b-4ada-925f-7f65fb650542.jpg"
+            description: <>We run our own check before you see anything, then walk the finished work with you. It is the same five steps on every job, in every <Link to="/areas" className="text-primary-strong hover:underline">area we serve</Link>.</>,
+            image: "/images/21f757f4-672b-4ada-925f-7f65fb650542.webp"
           }
         ]}
       />
@@ -362,7 +363,7 @@ const Index = () => {
               <h2 className="text-4xl md:text-5xl font-serif mb-4">Insights & Inspiration</h2>
               <p className="text-lg text-muted-foreground">An editorial curation of design trends, expert advice, and the art of fine painting.</p>
             </div>
-            <Link to="/insights" className="inline-flex items-center text-primary font-medium hover:text-primary/80 transition-colors uppercase tracking-wider text-sm shrink-0">
+            <Link to="/insights" className="inline-flex items-center text-primary-strong font-medium hover:text-primary-strong/80 transition-colors uppercase tracking-wider text-sm shrink-0">
               See All Articles <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
           </div>
@@ -380,31 +381,31 @@ const Index = () => {
                   id: "psychology-of-color",
                   title: "The Psychology of Color in Luxury Interiors",
                   category: "Design Trends",
-                  image: "https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png",
+                  image: "/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp",
                 },
                 {
                   id: "exterior-preparation",
                   title: "Preparing Your Home for Exterior Painting: A Masterclass",
                   category: "Expert Advice",
-                  image: "https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png",
+                  image: "/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp",
                 },
                 {
                   id: "fine-finish-woodwork",
                   title: "The Resurgence of Fine Finish Woodwork",
                   category: "Architecture",
-                  image: "https://vibe.filesafe.space/1782173157380806648/assets/bfb815c4-a415-4691-85e1-83e78e46d169.png",
+                  image: "/images/bfb815c4-a415-4691-85e1-83e78e46d169.webp",
                 },
                 {
                   id: "choosing-sheen",
                   title: "Choosing the Right Sheen for Every Room",
                   category: "Technical Guide",
-                  image: "https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png",
+                  image: "/images/91151031-e842-4741-a707-1ff4beae84eb.webp",
                 },
                 {
                   id: "cabinet-refinishing",
                   title: "Cabinet Refinishing: The Ultimate Kitchen Transformation",
                   category: "Transformations",
-                  image: "https://vibe.filesafe.space/1782173157380806648/assets/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.png",
+                  image: "/images/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.webp",
                 }
               ].map((article, i) => (
                 <CarouselItem key={i} className="md:basis-1/2 lg:basis-1/3">
