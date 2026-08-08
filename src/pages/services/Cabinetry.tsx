@@ -12,6 +12,7 @@ import { ReasonsSection } from "@/components/ReasonsSection";
 import { DollarSign, Palette, Sparkles, Wrench, TrendingUp, Home, Shield, Recycle } from "lucide-react";
 import { SEO } from "@/seo/SEO";
 import { serviceSchema, categorizedFaqSchema } from "@/seo/schema";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 
 export default function Cabinets() {
@@ -83,6 +84,7 @@ export default function Cabinets() {
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
             src="/images/91151031-e842-4741-a707-1ff4beae84eb.webp"
+          {...imgAttrs("/images/91151031-e842-4741-a707-1ff4beae84eb.webp", SIZES.full)}
             alt="Cabinet Refinishing"
             className="w-full h-full object-cover"
           />
@@ -132,6 +134,7 @@ export default function Cabinets() {
             <div className="aspect-[4/5] relative">
               <img loading="lazy"
                 src="/images/91151031-e842-4741-a707-1ff4beae84eb.webp"
+          {...imgAttrs("/images/91151031-e842-4741-a707-1ff4beae84eb.webp", SIZES.card)}
                 alt="Cabinet Refinishing Detail"
                 className="w-full h-full object-cover shadow-2xl"
               />

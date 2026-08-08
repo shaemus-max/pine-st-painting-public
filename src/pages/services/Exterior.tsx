@@ -12,6 +12,7 @@ import { ReasonsSection } from "@/components/ReasonsSection";
 import { Shield, Sun, Home, DollarSign, Leaf, Wrench, Droplets, Sparkles } from "lucide-react";
 import { SEO } from "@/seo/SEO";
 import { serviceSchema, categorizedFaqSchema } from "@/seo/schema";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 
 export default function Exterior() {
@@ -84,6 +85,7 @@ export default function Exterior() {
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
             src="/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp"
+          {...imgAttrs("/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp", SIZES.full)}
             alt="Luxury Exterior Painting"
             className="w-full h-full object-cover"
           />
@@ -134,6 +136,7 @@ export default function Exterior() {
             <div className="aspect-[4/5] relative">
               <img loading="lazy"
                 src="/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp"
+          {...imgAttrs("/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp", SIZES.card)}
                 alt="Exterior Painting Detail"
                 className="w-full h-full object-cover shadow-2xl"
               />

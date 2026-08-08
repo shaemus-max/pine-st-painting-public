@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { CategorizedFAQ } from "@/components/CategorizedFAQ";
 import { SEO } from "@/seo/SEO";
 import { categorizedFaqSchema } from "@/seo/schema";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 const PaintFinish = () => {
   const fadeIn = {
@@ -117,6 +118,7 @@ const PaintFinish = () => {
           <div className="absolute inset-0 bg-black/50 mix-blend-multiply z-10" />
           <img loading="eager" fetchPriority="high"
             src="/images/fd1698de-a131-4b7a-89b6-8f6eebbd60bf.webp"
+          {...imgAttrs("/images/fd1698de-a131-4b7a-89b6-8f6eebbd60bf.webp", SIZES.full)}
             alt="Beautifully painted interior"
             className="w-full h-full object-cover"
           />
@@ -150,6 +152,7 @@ const PaintFinish = () => {
             <div className="relative w-full max-w-5xl mx-auto rounded-2xl overflow-hidden mix-blend-multiply dark:mix-blend-normal dark:bg-white/5 p-4">
               <img loading="lazy"
                 src="/images/dee57509-e743-4423-8044-dff48c283ce8.webp"
+          {...imgAttrs("/images/dee57509-e743-4423-8044-dff48c283ce8.webp", SIZES.card)}
                 alt="The Sheen Spectrum"
                 className="w-full h-auto object-contain drop-shadow-2xl"
               />
@@ -188,7 +191,8 @@ const PaintFinish = () => {
                   </ul>
                 </div>
                 <div className={"order-1 " + (i % 2 === 0 ? 'md:order-2' : 'md:order-1')}>
-                  <img loading="lazy" src={type.image} alt={type.title} className="w-full aspect-[4/3] object-cover shadow-2xl" />
+                  <img loading="lazy" src={type.image}
+          {...imgAttrs(type.image, SIZES.card)} alt={type.title} className="w-full aspect-[4/3] object-cover shadow-2xl" />
                 </div>
               </motion.div>
             ))}

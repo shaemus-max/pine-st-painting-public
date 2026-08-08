@@ -58,7 +58,8 @@ export default function AreaDetail() {
       return (
         <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden pt-24">
           <div className="absolute inset-0 z-0">
-            <img loading="eager" fetchPriority="high" src={area.heroImage} alt={`Painting services in ${area.name}`} className="w-full h-full object-cover" />
+            <img loading="eager" fetchPriority="high" src={area.heroImage}
+          {...imgAttrs(area.heroImage, SIZES.full)} alt={`Painting services in ${area.name}`} className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-black/60" />
           </div>
           <div className="container relative z-10 px-4 text-center">
@@ -98,7 +99,8 @@ export default function AreaDetail() {
             </div>
           </div>
           <div className="w-full md:w-1/2 relative min-h-[40vh]">
-            <img loading="lazy" src={area.heroImage} alt={`Luxury painting in ${area.name}`} className="absolute inset-0 w-full h-full object-cover" />
+            <img loading="lazy" src={area.heroImage}
+          {...imgAttrs(area.heroImage, SIZES.full)} alt={`Luxury painting in ${area.name}`} className="absolute inset-0 w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-r from-zinc-950 to-transparent md:w-1/3" />
           </div>
         </section>
@@ -107,7 +109,8 @@ export default function AreaDetail() {
       return (
         <section className="relative h-[70vh] min-h-[600px] pt-24 flex items-end">
           <div className="absolute inset-0 z-0">
-            <img loading="lazy" src={area.heroImage} alt={`${area.name} painters`} className="w-full h-full object-cover" />
+            <img loading="lazy" src={area.heroImage}
+          {...imgAttrs(area.heroImage, SIZES.card)} alt={`${area.name} painters`} className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-black/40" />
           </div>
           <div className="container relative z-10 pb-12 px-4">
@@ -167,7 +170,8 @@ export default function AreaDetail() {
           </motion.div>
           <motion.div initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} className="relative aspect-square">
             <div className="absolute inset-0 bg-primary/10 translate-x-4 translate-y-4 -z-10" />
-            <img loading="lazy" src={area.contentImage || area.heroImage} alt={`${area.name} Luxury Painting`} className="w-full h-full object-cover shadow-2xl" />
+            <img loading="lazy" src={area.contentImage || area.heroImage}
+          {...imgAttrs(area.contentImage || area.heroImage, SIZES.card)} alt={`${area.name} Luxury Painting`} className="w-full h-full object-cover shadow-2xl" />
           </motion.div>
         </div>
       );
@@ -175,7 +179,8 @@ export default function AreaDetail() {
       return (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
           <motion.div initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} className="relative aspect-[4/5] order-2 md:order-1">
-            <img loading="lazy" src={area.contentImage || area.heroImage} alt={`${area.name} Luxury Painting`} className="w-full h-full object-cover shadow-2xl" />
+            <img loading="lazy" src={area.contentImage || area.heroImage}
+          {...imgAttrs(area.contentImage || area.heroImage, SIZES.card)} alt={`${area.name} Luxury Painting`} className="w-full h-full object-cover shadow-2xl" />
             <div className="absolute -bottom-8 -right-8 w-48 h-48 bg-primary/10 -z-10 hidden md:block" />
           </motion.div>
           <motion.div initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="order-1 md:order-2">
@@ -198,7 +203,8 @@ export default function AreaDetail() {
             <p className="text-xl text-muted-foreground leading-relaxed mb-12">{area.localContent}</p>
           </motion.div>
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="w-full relative aspect-[21/9] mb-16">
-            <img loading="lazy" src={area.contentImage || area.heroImage} alt={`${area.name} Luxury Painting`} className="w-full h-full object-cover shadow-xl" />
+            <img loading="lazy" src={area.contentImage || area.heroImage}
+          {...imgAttrs(area.contentImage || area.heroImage, SIZES.card)} alt={`${area.name} Luxury Painting`} className="w-full h-full object-cover shadow-xl" />
           </motion.div>
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="w-full text-left bg-card p-8 md:p-12 border border-border">
             <h3 className="text-3xl font-serif mb-6 text-center">Comprehensive Services for {area.name}</h3>

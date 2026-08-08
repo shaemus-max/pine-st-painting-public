@@ -12,6 +12,7 @@ import { ReasonsSection } from "@/components/ReasonsSection";
 import { DollarSign, Palette, Sparkles, Wrench, TrendingUp, Home, Droplets, Sun } from "lucide-react";
 import { SEO } from "@/seo/SEO";
 import { serviceSchema, categorizedFaqSchema } from "@/seo/schema";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 export default function Interior() {
 
@@ -83,6 +84,7 @@ export default function Interior() {
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
             src="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp"
+          {...imgAttrs("/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp", SIZES.full)}
             alt="Luxury Interior Painting"
             className="w-full h-full object-cover"
           />
@@ -146,6 +148,7 @@ export default function Interior() {
             <div className="aspect-[4/5] relative">
               <img loading="lazy"
                 src="/images/b82c9867-8c8e-41a2-bff9-41dcce229265.webp"
+          {...imgAttrs("/images/b82c9867-8c8e-41a2-bff9-41dcce229265.webp", SIZES.card)}
                 alt="Modern Interior Painting Detail"
                 className="w-full h-full object-cover shadow-2xl"
               />

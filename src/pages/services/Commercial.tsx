@@ -12,6 +12,7 @@ import { ReasonsSection } from "@/components/ReasonsSection";
 import { Building, Briefcase, Shield, Clock, TrendingUp, Sparkles, Wrench, DollarSign } from "lucide-react";
 import { SEO } from "@/seo/SEO";
 import { serviceSchema, categorizedFaqSchema } from "@/seo/schema";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 
 export default function Commercial() {
@@ -83,6 +84,7 @@ export default function Commercial() {
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
             src="/images/8ef372fb-0453-444e-aba8-fc4b2b9a804d.webp"
+          {...imgAttrs("/images/8ef372fb-0453-444e-aba8-fc4b2b9a804d.webp", SIZES.full)}
             alt="Bright modern luxury commercial boutique interior"
             className="w-full h-full object-cover"
           />
@@ -132,6 +134,7 @@ export default function Commercial() {
             <div className="aspect-[4/5] relative">
               <img loading="lazy"
                 src="/images/0986b57c-25ac-4c52-878b-8317453e5cfa.webp"
+          {...imgAttrs("/images/0986b57c-25ac-4c52-878b-8317453e5cfa.webp", SIZES.card)}
                 alt="Bright commercial retail space painting detail"
                 className="w-full h-full object-cover shadow-2xl"
               />

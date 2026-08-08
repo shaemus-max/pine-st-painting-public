@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ShieldCheck, Award, Clock } from "lucide-react";
 import { SEO } from "@/seo/SEO";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 const About = () => {
   return (
@@ -40,6 +41,7 @@ const About = () => {
             <div className="absolute inset-0 bg-primary/20 translate-x-4 translate-y-4 -z-10" />
             <img loading="eager" fetchPriority="high"
               src="/images/d19c26c5-3642-4593-8164-401a44d51fdb.webp"
+          {...imgAttrs("/images/d19c26c5-3642-4593-8164-401a44d51fdb.webp", SIZES.full)}
               alt="Jacob, Owner of Pine St. Painting"
               className="w-full h-full object-cover object-top shadow-2xl"
             />

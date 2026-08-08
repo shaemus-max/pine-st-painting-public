@@ -430,6 +430,7 @@ const Index = () => {
                       <div className="aspect-[4/3] overflow-hidden relative">
                         <img loading="lazy"
                           src={article.image}
+          {...imgAttrs(article.image, SIZES.card)}
                           alt={article.title}
                           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                         />

@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Palette } from "lucide-react";
 import { ColorConsultationBlock } from "@/components/ColorConsultationBlock";
 import { SEO } from "@/seo/SEO";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 
 const CATEGORIES = ["All", "Kitchens", "Living Rooms", "Bedrooms", "Exteriors", "Bathrooms", "Dining Rooms"];
@@ -686,6 +687,7 @@ export default function DesignStudio() {
           <div className="absolute inset-0 w-full h-full">
             <img loading="eager" fetchPriority="high"
               src="/images/a9330da6-29cf-422b-9838-34b60085f01e.webp"
+          {...imgAttrs("/images/a9330da6-29cf-422b-9838-34b60085f01e.webp", SIZES.full)}
               alt="Design Studio"
               className="w-full h-full object-cover"
             />
@@ -792,6 +794,7 @@ export default function DesignStudio() {
                   <div className="relative aspect-[4/3] overflow-hidden">
                     <img loading="lazy"
                       src={item.image}
+          {...imgAttrs(item.image, SIZES.card)}
                       alt={item.title}
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />

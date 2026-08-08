@@ -5,6 +5,7 @@ import { articles } from "@/data/articles";
 import { Button } from "@/components/ui/button";
 import { SEO } from "@/seo/SEO";
 import { articleSchema } from "@/seo/schema";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 const MONTHS = [
   "January", "February", "March", "April", "May", "June",
@@ -83,6 +84,7 @@ const ArticleDetail = () => {
       >
         <img loading="lazy"
           src={article.image}
+          {...imgAttrs(article.image, SIZES.card)}
           alt={article.title}
           className="w-full h-full object-cover"
         />
@@ -130,7 +132,8 @@ const ArticleDetail = () => {
         <div className="mt-24 pt-12 border-t border-border flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 rounded-full bg-zinc-200 overflow-hidden">
-              <img loading="lazy" src="/images/ec3931bb-37de-46ca-bac5-067e722d5bd2.webp" alt="Author" className="w-full h-full object-cover object-top" />
+              <img loading="lazy" src="/images/ec3931bb-37de-46ca-bac5-067e722d5bd2.webp"
+          {...imgAttrs("/images/ec3931bb-37de-46ca-bac5-067e722d5bd2.webp", SIZES.card)} alt="Author" className="w-full h-full object-cover object-top" />
             </div>
             <div>
               <p className="text-sm font-medium uppercase tracking-wider">Written by</p>

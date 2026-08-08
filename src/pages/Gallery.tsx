@@ -10,6 +10,7 @@ import {
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { SEO } from "@/seo/SEO";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 const galleryImages = [
   {
@@ -189,6 +190,7 @@ export default function Gallery() {
           >
             <img loading="eager" fetchPriority="high"
               src="/images/953518d7-72c9-4c43-b9fd-db37ec501633.webp"
+          {...imgAttrs("/images/953518d7-72c9-4c43-b9fd-db37ec501633.webp", SIZES.full)}
               alt="Beautifully painted country kitchen"
               className="w-full h-full object-cover"
             />
@@ -246,6 +248,7 @@ export default function Gallery() {
                     >
                       <img loading="lazy"
                         src={project.thumbnail}
+          {...imgAttrs(project.thumbnail, SIZES.card)}
                         alt={project.title}
                         className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
                       />
@@ -294,6 +297,7 @@ export default function Gallery() {
               >
                 <img loading="lazy"
                   src={image.src}
+          {...imgAttrs(image.src, SIZES.card)}
                   alt={image.title}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
@@ -334,6 +338,7 @@ export default function Gallery() {
             >
               <img loading="lazy"
                 src={selectedImage.src}
+          {...imgAttrs(selectedImage.src, SIZES.card)}
                 alt={selectedImage.title}
                 className="w-full h-full object-contain max-h-[80vh]"
               />
@@ -404,6 +409,7 @@ export default function Gallery() {
                   >
                     <img loading="lazy"
                       src={item.url}
+          {...imgAttrs(item.url, SIZES.card)}
                       alt={`${selectedProject.title} - Image ${i + 1}`}
                       className="w-full h-auto object-cover"
                     />

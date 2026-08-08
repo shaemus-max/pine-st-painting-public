@@ -112,7 +112,8 @@ export const Navbar = () => {
                               className="flex h-full w-full select-none flex-col justify-end rounded-none p-6 no-underline outline-none focus:shadow-md relative overflow-hidden group z-0"
                               to="/services"
                             >
-                              <img loading="lazy" src="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp" alt="Services" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
+                              <img loading="lazy" src="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp"
+          {...imgAttrs("/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp", SIZES.full)} alt="Services" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
                               <div className="absolute inset-0 bg-gradient-to-b from-black/10 to-black/80 -z-10" />
                               <div className="mb-2 mt-4 text-lg font-serif text-white">
                                 All Services
@@ -154,7 +155,8 @@ export const Navbar = () => {
                               className="flex h-full w-full select-none flex-col justify-end rounded-none p-6 no-underline outline-none focus:shadow-md relative overflow-hidden group z-0"
                               to="/areas"
                             >
-                              <img loading="lazy" src="/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp" alt="Areas" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
+                              <img loading="lazy" src="/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp"
+          {...imgAttrs("/images/34145292-7a7b-440b-a0b3-5816c43b52ad.webp", SIZES.full)} alt="Areas" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
                               <div className="absolute inset-0 bg-gradient-to-b from-black/10 to-black/80 -z-10" />
                               <div className="mb-2 mt-4 text-lg font-serif text-white">
                                 Coverage Map
@@ -198,7 +200,8 @@ export const Navbar = () => {
                               className="flex h-full w-full select-none flex-col justify-end rounded-none p-6 no-underline outline-none focus:shadow-md relative overflow-hidden group z-0"
                               to="/gallery"
                             >
-                              <img loading="lazy" src="/images/2ffce5be-6e9c-4132-9b67-1341c9a4f94d.webp" alt="Portfolio" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
+                              <img loading="lazy" src="/images/2ffce5be-6e9c-4132-9b67-1341c9a4f94d.webp"
+          {...imgAttrs("/images/2ffce5be-6e9c-4132-9b67-1341c9a4f94d.webp", SIZES.full)} alt="Portfolio" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
                               <div className="absolute inset-0 bg-gradient-to-b from-black/10 to-black/80 -z-10" />
                               <div className="mb-2 mt-4 text-lg font-serif text-white">
                                 Our Work
@@ -249,7 +252,8 @@ export const Navbar = () => {
                               className="flex h-full w-full select-none flex-col justify-end rounded-none p-6 no-underline outline-none focus:shadow-md relative overflow-hidden group z-0"
                               to="/insights"
                             >
-                              <img loading="lazy" src="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp" alt="Insights" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
+                              <img loading="lazy" src="/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp"
+          {...imgAttrs("/images/047f81f0-a329-44d6-97e0-040d2393fdec.webp", SIZES.full)} alt="Insights" className="absolute inset-0 w-full h-full object-cover -z-20 group-hover:scale-105 transition-transform duration-700" />
                               <div className="absolute inset-0 bg-gradient-to-b from-black/10 to-black/80 -z-10" />
                               <div className="mb-2 mt-4 text-lg font-serif text-white">
                                 Expert Advice

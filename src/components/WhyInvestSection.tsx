@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 export interface Reason {
   title: string;
@@ -24,6 +25,7 @@ export const WhyInvestSection = ({ title, reasons, image, imageAlt }: { title: s
             <div className="absolute inset-0 bg-zinc-950/20 z-10" />
             <img
               src={displayImage}
+          {...imgAttrs(displayImage, SIZES.card)}
               alt={displayImageAlt}
               loading="lazy"
               className="w-full h-full object-cover"

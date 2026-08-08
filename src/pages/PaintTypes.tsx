@@ -3,6 +3,7 @@ import { CategorizedFAQ } from "@/components/CategorizedFAQ";
 import { Link } from "react-router-dom";
 import { SEO } from "@/seo/SEO";
 import { categorizedFaqSchema } from "@/seo/schema";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 const PaintTypes = () => {
   const fadeIn = {
@@ -125,6 +126,7 @@ const PaintTypes = () => {
           <div className="absolute inset-0 bg-black/60 mix-blend-multiply z-10" />
           <img loading="eager" fetchPriority="high"
             src="/images/4aa35f9a-8c0b-4fc9-ac10-c4ff7cae14b3.webp"
+          {...imgAttrs("/images/4aa35f9a-8c0b-4fc9-ac10-c4ff7cae14b3.webp", SIZES.full)}
             alt="Different types of paint"
             className="w-full h-full object-cover"
           />
@@ -168,6 +170,7 @@ const PaintTypes = () => {
               <div className="relative h-[600px] w-full">
                 <img loading="lazy"
                   src="/images/f9f6aabd-795a-45c6-8e00-f95caeac5caf.webp"
+          {...imgAttrs("/images/f9f6aabd-795a-45c6-8e00-f95caeac5caf.webp", SIZES.full)}
                   alt="Interior and exterior painting differences"
                   className="absolute inset-0 w-full h-full object-cover shadow-2xl"
                 />
@@ -201,6 +204,7 @@ const PaintTypes = () => {
                 <div className="aspect-[4/3] overflow-hidden relative">
                   <img loading="lazy"
                     src={base.image}
+          {...imgAttrs(base.image, SIZES.card)}
                     alt={base.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
@@ -235,7 +239,8 @@ const PaintTypes = () => {
       {/* Specialty Coatings */}
       <section className="py-24 bg-zinc-900 text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 pointer-events-none">
-           <img loading="lazy" src="/images/8bf14819-4cff-45df-b803-78467aed1e10.webp" alt="Texture" className="w-full h-full object-cover" />
+           <img loading="lazy" src="/images/8bf14819-4cff-45df-b803-78467aed1e10.webp"
+          {...imgAttrs("/images/8bf14819-4cff-45df-b803-78467aed1e10.webp", SIZES.card)} alt="Texture" className="w-full h-full object-cover" />
         </div>
         <div className="container mx-auto px-4 max-w-6xl relative z-10">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeIn} className="mb-16">
@@ -278,6 +283,7 @@ const PaintTypes = () => {
             <div className="md:w-2/5 shrink-0">
               <img loading="lazy"
                 src="/images/3c76d391-66a9-420f-8e62-86c5df339991.webp"
+          {...imgAttrs("/images/3c76d391-66a9-420f-8e62-86c5df339991.webp", SIZES.card)}
                 alt="Applying primer"
                 className="w-full aspect-square object-cover shadow-xl border-4 border-white dark:border-zinc-800"
               />

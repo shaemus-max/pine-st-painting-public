@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 
 import { articles } from "@/data/articles";
 import { SEO } from "@/seo/SEO";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 const Insights = () => {
   const featuredArticle = articles.find(a => a.featured) || articles[0];
@@ -47,6 +48,7 @@ const Insights = () => {
                 <div className="aspect-[16/9] lg:aspect-[21/9] w-full">
                   <img loading="lazy"
                     src={featuredArticle.image}
+          {...imgAttrs(featuredArticle.image, SIZES.card)}
                     alt={featuredArticle.title}
                     className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
                   />
@@ -90,6 +92,7 @@ const Insights = () => {
                 <div className="aspect-[4/5] overflow-hidden mb-6 relative">
                   <img loading="lazy"
                     src={article.image}
+          {...imgAttrs(article.image, SIZES.card)}
                     alt={article.title}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />

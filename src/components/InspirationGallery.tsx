@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 export interface InspirationItem {
   name: string;
@@ -26,7 +27,8 @@ export const InspirationGallery = ({ title, description, items }: { title: strin
               className="group relative overflow-hidden aspect-[4/5] border border-border"
             >
               {item.image ? (
-                <img loading="lazy" src={item.image} alt={item.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                <img loading="lazy" src={item.image}
+          {...imgAttrs(item.image, SIZES.card)} alt={item.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
               ) : (
                 <div className="w-full h-full" style={{ backgroundColor: item.color }}></div>
               )}

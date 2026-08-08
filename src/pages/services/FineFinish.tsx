@@ -12,6 +12,7 @@ import { ReasonsSection } from "@/components/ReasonsSection";
 import { Sparkles, Brush, Home, TrendingUp, Shield, Wrench, Eye, Palette } from "lucide-react";
 import { SEO } from "@/seo/SEO";
 import { serviceSchema, categorizedFaqSchema } from "@/seo/schema";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 
 export default function Detailing() {
@@ -83,6 +84,7 @@ export default function Detailing() {
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
             src="/images/2bcddac2-8539-4ba4-b941-ae2b998561e4.webp"
+          {...imgAttrs("/images/2bcddac2-8539-4ba4-b941-ae2b998561e4.webp", SIZES.full)}
             alt="Fine Finish Painting Trim and Molding"
             className="w-full h-full object-cover"
           />
@@ -130,6 +132,7 @@ export default function Detailing() {
             <div className="aspect-[4/5] relative">
               <img loading="lazy"
                 src="/images/089da56f-549b-49ce-9d26-0f0204d43d97.webp"
+          {...imgAttrs("/images/089da56f-549b-49ce-9d26-0f0204d43d97.webp", SIZES.card)}
                 alt="Fine Finish Staircase and Millwork Detail"
                 className="w-full h-full object-cover shadow-2xl"
               />

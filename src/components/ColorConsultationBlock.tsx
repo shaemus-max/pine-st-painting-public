@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 export const ColorConsultationBlock = () => {
   return (
@@ -16,6 +17,7 @@ export const ColorConsultationBlock = () => {
           >
             <img loading="lazy"
               src="/images/08451f76-2786-43ed-ae2d-d442181a0332.webp"
+          {...imgAttrs("/images/08451f76-2786-43ed-ae2d-d442181a0332.webp", SIZES.card)}
               alt="Color Consultation"
               className="w-full h-full object-cover"
             />

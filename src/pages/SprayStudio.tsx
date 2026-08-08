@@ -14,6 +14,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { SEO } from "@/seo/SEO";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 const SprayStudio = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -29,6 +30,7 @@ const SprayStudio = () => {
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
             src="/images/91151031-e842-4741-a707-1ff4beae84eb.webp"
+          {...imgAttrs("/images/91151031-e842-4741-a707-1ff4beae84eb.webp", SIZES.full)}
             alt="Fine Finish Spray Studio"
             className="w-full h-full object-cover opacity-40"
           />

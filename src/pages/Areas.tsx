@@ -5,6 +5,7 @@ import { MapPin, ChevronRight } from "lucide-react";
 import { serviceAreas } from "@/data/serviceAreas";
 import { TrustBanner } from "@/components/TrustBanner";
 import { SEO } from "@/seo/SEO";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 const Areas = () => {
   // Group the service areas by region
@@ -69,6 +70,7 @@ const Areas = () => {
                     <div className="aspect-[16/9] overflow-hidden relative">
                       <img loading="lazy"
                         src={area.heroImage}
+          {...imgAttrs(area.heroImage, SIZES.card)}
                         alt={area.name}
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                       />

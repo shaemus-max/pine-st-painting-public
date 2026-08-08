@@ -12,6 +12,7 @@ import { ReasonsSection } from "@/components/ReasonsSection";
 import { Shield, Sun, Droplets, Sparkles, DollarSign, Wrench, Leaf, TrendingUp } from "lucide-react";
 import { SEO } from "@/seo/SEO";
 import { serviceSchema, categorizedFaqSchema } from "@/seo/schema";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 
 export default function Decks() {
@@ -83,6 +84,7 @@ export default function Decks() {
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"
             src="/images/d96946da-1a5f-4865-9f88-978e7bb53df8.webp"
+          {...imgAttrs("/images/d96946da-1a5f-4865-9f88-978e7bb53df8.webp", SIZES.full)}
             alt="Professionally restored wooden deck in suburban backyard"
             className="w-full h-full object-cover"
           />
@@ -132,6 +134,7 @@ export default function Decks() {
             <div className="aspect-[4/5] relative">
               <img loading="lazy"
                 src="/images/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.webp"
+          {...imgAttrs("/images/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.webp", SIZES.card)}
                 alt="Deck Staining Detail"
                 className="w-full h-full object-cover shadow-2xl"
               />

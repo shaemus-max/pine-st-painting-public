@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Play } from "lucide-react";
 import { SEO } from "@/seo/SEO";
+import { imgAttrs, SIZES } from "@/lib/images";
 
 const videos = [
   {
@@ -71,6 +72,7 @@ export default function Videos() {
                   ) : (
                     <img loading="lazy"
                       src={video.thumbnail}
+          {...imgAttrs(video.thumbnail, SIZES.card)}
                       alt={video.title}
                       className="w-full h-full object-cover opacity-60 transition-transform duration-700 group-hover:scale-105"
                     />
