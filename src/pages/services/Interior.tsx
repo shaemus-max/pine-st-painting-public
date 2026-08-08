@@ -6,14 +6,63 @@ import { ProcessSection } from "@/components/ProcessSection";
 import { TrustBanner } from "@/components/TrustBanner";
 import { WhyInvestSection } from "@/components/WhyInvestSection";
 import { InspirationGallery } from "@/components/InspirationGallery";
-import { CategorizedFAQ } from "@/components/CategorizedFAQ";
+import { CategorizedFAQ, type FAQCategory } from "@/components/CategorizedFAQ";
 import { ServiceAreaBlock } from "@/components/ServiceAreaBlock";
 import { FactorsToConsider } from "@/components/FactorsToConsider";
 import { ReasonsSection } from "@/components/ReasonsSection";
 import { DollarSign, Palette, Sparkles, Wrench, TrendingUp, Home, Droplets, Sun } from "lucide-react";
 import { SEO } from "@/seo/SEO";
+import { serviceSchema, categorizedFaqSchema } from "@/seo/schema";
 
 export default function Interior() {
+
+  const faqCategories: FAQCategory[] = [
+          {
+            category: "Comprehensive Interior Painting FAQs",
+            questions: [
+              {
+                q: "How much does it cost to paint the interior of a house in Simcoe County or Muskoka?",
+                a: <span>Every home has unique circumstances based on layout, square footage, ceiling heights, trim complexity, and required surface preparation. Pine St. Painting is known across Simcoe County and Muskoka for delivering uncompromising quality at fair, transparent pricing. Each project begins with a <Link to="/contact" className="text-primary hover:underline">free detailed consultation and quote</Link> tailored specifically to your project so you receive an exact, no-surprise proposal.</span>
+              },
+              {
+                q: "How long does a typical interior painting project take in areas like Collingwood or Barrie?",
+                a: "For a professional crew, painting a standard 1,500 to 2,000 sq ft home typically takes 3 to 5 days, whether you're in Collingwood, Barrie, or Orillia. This timeline can extend if the scope includes extensive drywall repairs, popcorn ceiling removal, or detailed trim and wainscoting work. We pride ourselves on working efficiently while maintaining our ultra-premium standards, minimizing disruption to your daily life."
+              },
+              {
+                q: "Do I need to move my furniture before the painters arrive?",
+                a: "We handle the heavy lifting. We ask that you remove small fragile items, electronics, and wall hangings. Our team will carefully move your heavy furniture to the center of the room, wrap it securely in new plastic, and protect all your flooring with premium drop cloths before any prep work begins."
+              },
+              {
+                q: "How often should interior walls be repainted?",
+                a: "Generally, high-traffic areas like hallways, kitchens, and living rooms should be repainted every 3-5 years. Bedrooms and dining rooms can last 5-7 years, while baseboards and trim may need touch-ups every 2-4 years to maintain a crisp, clean look. Using premium, washable paints extends the lifespan of your finish."
+              },
+              {
+                q: "Can you paint over dark colors with a lighter paint?",
+                a: <span>Yes, absolutely. Going from a dark, heavy color to a light, airy neutral is one of the most impactful transformations. It requires proper technique—typically one coat of a high-hide, premium bonding primer followed by two coats of your chosen finish color. This ensures the dark color doesn't bleed through and you get the true, vibrant color you selected from our <Link to="/design-studio" className="text-primary hover:underline">Design Studio</Link>.</span>
+              },
+              {
+                q: "What is the best paint finish (sheen) for a living room or bedroom?",
+                a: <span>For most living rooms and bedrooms, an Eggshell or Matte finish is ideal. It provides a soft, elegant look that hides drywall imperfections while still offering washability. For high-moisture or high-traffic areas like kitchens and bathrooms, a Satin or Pearl finish is recommended for superior durability. Learn more in our <Link to="/insights/paint-finish" className="text-primary hover:underline">Guide to Paint Finishes</Link>.</span>
+              },
+              {
+                q: "Should baseboards and trim be painted the same color as the walls?",
+                a: <span>While painting trim the same color as the walls (color drenching) is a stunning modern trend, the most classic and popular approach is using crisp, clean whites (like Chantilly Lace) for baseboards and doors. This provides a sharp architectural contrast. Regardless of color, trim should always be painted in a durable Pearl or Semi-Gloss finish. For factory-like finishes, explore our <Link to="/services/fine-finish" className="text-primary hover:underline">Fine Finish Painting</Link> services.</span>
+              },
+              {
+                q: "Do you repair drywall damage, nail holes, and cracks before painting?",
+                a: "Yes, meticulous preparation is the foundation of a premium paint job. We fill all nail holes, repair drywall dings and dents, fix settling cracks, and scuff-sand the walls to ensure perfect adhesion. We also re-caulk trim and baseboards where necessary so the final result is seamless and flawless."
+              },
+              {
+                q: "What is the difference between builder-grade paint and premium paint?",
+                a: <span>Builder-grade paint is manufactured to be cheap and fast to apply, but it lacks durability, fades quickly, and is difficult to clean without the paint wiping off. Premium paints from brands like Sherwin Williams or Benjamin Moore contain higher quality resins and pigments. They offer superior coverage, washability, scuff resistance, and a much richer, deeper color profile. We only use ultra-premium materials for our <Link to="/services" className="text-primary hover:underline">painting services</Link>.</span>
+              },
+              {
+                q: "Why should I hire professional painters instead of doing it myself?",
+                a: "While DIY can save on upfront labor costs, professional painters bring speed, flawless technique, commercial-grade equipment, and access to premium contractor-grade materials. We eliminate the stress, the mess, and the weekends lost to prep work. Most importantly, we deliver crisp lines and a smooth, long-lasting finish that is very difficult to achieve without years of experience."
+              }
+            ]
+          }
+        ];
 
   return (
     <div className="pt-24 min-h-screen bg-background">
@@ -21,6 +70,14 @@ export default function Interior() {
         title="Luxury Interior Painting Services | Pine St. Painting"
         description="Transform your home with our ultra-premium interior painting services. Serving Southern Georgian Bay, Simcoe County, and Muskoka."
         image="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png"
+        jsonLd={[
+          serviceSchema({
+            name: "Interior Painting",
+            description: "Transform your home with our ultra-premium interior painting services. Serving Southern Georgian Bay, Simcoe County, and Muskoka.",
+            path: "/services/interior",
+          }),
+          categorizedFaqSchema(faqCategories, "/services/interior"),
+        ]}
       />
       {/* Hero */}
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
@@ -226,53 +283,7 @@ export default function Interior() {
       />
 
       <CategorizedFAQ
-        categories={[
-          {
-            category: "Comprehensive Interior Painting FAQs",
-            questions: [
-              {
-                q: "How much does it cost to paint the interior of a house in Simcoe County or Muskoka?",
-                a: <span>Every home has unique circumstances based on layout, square footage, ceiling heights, trim complexity, and required surface preparation. Pine St. Painting is known across Simcoe County and Muskoka for delivering uncompromising quality at fair, transparent pricing. Each project begins with a <Link to="/contact" className="text-primary hover:underline">free detailed consultation and quote</Link> tailored specifically to your project so you receive an exact, no-surprise proposal.</span>
-              },
-              {
-                q: "How long does a typical interior painting project take in areas like Collingwood or Barrie?",
-                a: "For a professional crew, painting a standard 1,500 to 2,000 sq ft home typically takes 3 to 5 days, whether you're in Collingwood, Barrie, or Orillia. This timeline can extend if the scope includes extensive drywall repairs, popcorn ceiling removal, or detailed trim and wainscoting work. We pride ourselves on working efficiently while maintaining our ultra-premium standards, minimizing disruption to your daily life."
-              },
-              {
-                q: "Do I need to move my furniture before the painters arrive?",
-                a: "We handle the heavy lifting. We ask that you remove small fragile items, electronics, and wall hangings. Our team will carefully move your heavy furniture to the center of the room, wrap it securely in new plastic, and protect all your flooring with premium drop cloths before any prep work begins."
-              },
-              {
-                q: "How often should interior walls be repainted?",
-                a: "Generally, high-traffic areas like hallways, kitchens, and living rooms should be repainted every 3-5 years. Bedrooms and dining rooms can last 5-7 years, while baseboards and trim may need touch-ups every 2-4 years to maintain a crisp, clean look. Using premium, washable paints extends the lifespan of your finish."
-              },
-              {
-                q: "Can you paint over dark colors with a lighter paint?",
-                a: <span>Yes, absolutely. Going from a dark, heavy color to a light, airy neutral is one of the most impactful transformations. It requires proper technique—typically one coat of a high-hide, premium bonding primer followed by two coats of your chosen finish color. This ensures the dark color doesn't bleed through and you get the true, vibrant color you selected from our <Link to="/design-studio" className="text-primary hover:underline">Design Studio</Link>.</span>
-              },
-              {
-                q: "What is the best paint finish (sheen) for a living room or bedroom?",
-                a: <span>For most living rooms and bedrooms, an Eggshell or Matte finish is ideal. It provides a soft, elegant look that hides drywall imperfections while still offering washability. For high-moisture or high-traffic areas like kitchens and bathrooms, a Satin or Pearl finish is recommended for superior durability. Learn more in our <Link to="/insights/paint-finish" className="text-primary hover:underline">Guide to Paint Finishes</Link>.</span>
-              },
-              {
-                q: "Should baseboards and trim be painted the same color as the walls?",
-                a: <span>While painting trim the same color as the walls (color drenching) is a stunning modern trend, the most classic and popular approach is using crisp, clean whites (like Chantilly Lace) for baseboards and doors. This provides a sharp architectural contrast. Regardless of color, trim should always be painted in a durable Pearl or Semi-Gloss finish. For factory-like finishes, explore our <Link to="/services/fine-finish" className="text-primary hover:underline">Fine Finish Painting</Link> services.</span>
-              },
-              {
-                q: "Do you repair drywall damage, nail holes, and cracks before painting?",
-                a: "Yes, meticulous preparation is the foundation of a premium paint job. We fill all nail holes, repair drywall dings and dents, fix settling cracks, and scuff-sand the walls to ensure perfect adhesion. We also re-caulk trim and baseboards where necessary so the final result is seamless and flawless."
-              },
-              {
-                q: "What is the difference between builder-grade paint and premium paint?",
-                a: <span>Builder-grade paint is manufactured to be cheap and fast to apply, but it lacks durability, fades quickly, and is difficult to clean without the paint wiping off. Premium paints from brands like Sherwin Williams or Benjamin Moore contain higher quality resins and pigments. They offer superior coverage, washability, scuff resistance, and a much richer, deeper color profile. We only use ultra-premium materials for our <Link to="/services" className="text-primary hover:underline">painting services</Link>.</span>
-              },
-              {
-                q: "Why should I hire professional painters instead of doing it myself?",
-                a: "While DIY can save on upfront labor costs, professional painters bring speed, flawless technique, commercial-grade equipment, and access to premium contractor-grade materials. We eliminate the stress, the mess, and the weekends lost to prep work. Most importantly, we deliver crisp lines and a smooth, long-lasting finish that is very difficult to achieve without years of experience."
-              }
-            ]
-          }
-        ]}
+        categories={faqCategories}
       />
 
       <ServiceAreaBlock serviceName="Interior Painting" />

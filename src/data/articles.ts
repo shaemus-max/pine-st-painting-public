@@ -12,6 +12,18 @@ export interface Article {
   image: string;
   featured: boolean;
   content: ArticleSection[];
+  /**
+   * ISO-8601 publish date, e.g. "2026-06-01".
+   *
+   * Flows into the BlogPosting JSON-LD built by src/seo/schema.ts, which omits
+   * the field entirely when it is absent rather than inventing one.
+   */
+  datePublished?: string;
+  /**
+   * ISO-8601 date of the last substantive revision. Currently equal to
+   * datePublished for every article; bump it when an article's copy is edited.
+   */
+  dateModified?: string;
 }
 
 export const articles: Article[] = [
@@ -23,6 +35,8 @@ export const articles: Article[] = [
     readTime: "5 min read",
     image: "https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png",
     featured: true,
+    datePublished: "2026-06-01",
+    dateModified: "2026-06-01",
     content: [
       {
         paragraphs: [
@@ -61,6 +75,8 @@ export const articles: Article[] = [
     readTime: "7 min read",
     image: "https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png",
     featured: false,
+    datePublished: "2026-06-07",
+    dateModified: "2026-06-07",
     content: [
       {
         paragraphs: [
@@ -106,6 +122,8 @@ export const articles: Article[] = [
     readTime: "4 min read",
     image: "https://vibe.filesafe.space/1782173157380806648/assets/bfb815c4-a415-4691-85e1-83e78e46d169.png",
     featured: false,
+    datePublished: "2026-06-12",
+    dateModified: "2026-06-12",
     content: [
       {
         paragraphs: [
@@ -144,6 +162,8 @@ export const articles: Article[] = [
     readTime: "6 min read",
     image: "https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png",
     featured: false,
+    datePublished: "2026-06-18",
+    dateModified: "2026-06-18",
     content: [
       {
         paragraphs: [
@@ -182,6 +202,8 @@ export const articles: Article[] = [
     readTime: "5 min read",
     image: "https://vibe.filesafe.space/1782173157380806648/assets/52b54dae-fc0c-4713-acad-fdd31f8c9f6d.png",
     featured: false,
+    datePublished: "2026-06-23",
+    dateModified: "2026-06-23",
     content: [
       {
         paragraphs: [
@@ -220,6 +242,8 @@ export const articles: Article[] = [
     readTime: "4 min read",
     image: "https://vibe.filesafe.space/1782173157380806648/assets/85330d4b-5301-439c-b2dc-06011315b4ab.png",
     featured: false,
+    datePublished: "2026-06-29",
+    dateModified: "2026-06-29",
     content: [
       {
         paragraphs: [
@@ -258,6 +282,8 @@ export const articles: Article[] = [
     readTime: "6 min read",
     image: "https://vibe.filesafe.space/1782173157380806648/assets/c3089d72-79a1-40bc-9be1-e16fa0214ff6.png",
     featured: false,
+    datePublished: "2026-07-05",
+    dateModified: "2026-07-05",
     content: [
       {
         paragraphs: [
@@ -296,6 +322,8 @@ export const articles: Article[] = [
     readTime: "5 min read",
     image: "https://vibe.filesafe.space/1782173157380806648/assets/620826fc-2613-4678-8a69-be1c8fbf0aa6.png",
     featured: false,
+    datePublished: "2026-07-10",
+    dateModified: "2026-07-10",
     content: [
       {
         paragraphs: [
@@ -334,6 +362,8 @@ export const articles: Article[] = [
     readTime: "6 min read",
     image: "https://vibe.filesafe.space/1782173157380806648/assets/43fc911c-b2ad-4500-9161-2ebb86ef3df7.png",
     featured: false,
+    datePublished: "2026-07-16",
+    dateModified: "2026-07-16",
     content: [
       {
         paragraphs: [
@@ -372,6 +402,8 @@ export const articles: Article[] = [
     readTime: "5 min read",
     image: "https://vibe.filesafe.space/1782173157380806648/assets/2656decf-be60-4775-9f29-8ca9c5d1ec70.png",
     featured: false,
+    datePublished: "2026-07-21",
+    dateModified: "2026-07-21",
     content: [
       {
         paragraphs: [
@@ -410,6 +442,8 @@ export const articles: Article[] = [
     readTime: "7 min read",
     image: "https://vibe.filesafe.space/1782173157380806648/assets/cfcd28ca-2bda-4ddf-a398-3a01385ba2b3.png",
     featured: false,
+    datePublished: "2026-07-27",
+    dateModified: "2026-07-27",
     content: [
       {
         paragraphs: [
@@ -450,6 +484,8 @@ export const articles: Article[] = [
     readTime: "5 min read",
     image: "https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png",
     featured: false,
+    datePublished: "2026-08-01",
+    dateModified: "2026-08-01",
     content: [
       {
         paragraphs: [
@@ -489,6 +525,8 @@ export const articles: Article[] = [
     readTime: "6 min read",
     image: "https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png",
     featured: false,
+    datePublished: "2026-08-07",
+    dateModified: "2026-08-07",
     content: [
       {
         paragraphs: [

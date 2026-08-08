@@ -3,6 +3,7 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { HelmetProvider } from "react-helmet-async";
+import { GlobalSEO } from "@/seo/GlobalSEO";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -44,6 +45,7 @@ const queryClient = new QueryClient();
 export const AppShell = () => (
   <>
     <ScrollRestoration />
+    <GlobalSEO />
     <div className="min-h-screen flex flex-col font-sans">
       <PromoBanner />
       <Navbar />

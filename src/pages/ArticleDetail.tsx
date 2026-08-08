@@ -4,6 +4,7 @@ import { ArrowLeft, Clock } from "lucide-react";
 import { articles } from "@/data/articles";
 import { Button } from "@/components/ui/button";
 import { SEO } from "@/seo/SEO";
+import { articleSchema } from "@/seo/schema";
 
 const ArticleDetail = () => {
   const { articleId } = useParams();
@@ -21,6 +22,7 @@ const ArticleDetail = () => {
         path={`/insights/${article.id}`}
         image={article.image}
         type="article"
+        jsonLd={articleSchema(article)}
       />
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
 

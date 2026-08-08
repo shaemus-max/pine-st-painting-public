@@ -7,6 +7,16 @@ import {
   absoluteUrl,
 } from "./siteConfig";
 
+/**
+ * Serialize a JSON-LD payload for embedding in a <script> block.
+ *
+ * Escaping "<" means a stray "</script>" inside any string value can never
+ * terminate the block early, which is the standard XSS/breakage guard for
+ * inline JSON-LD. The escape is transparent to JSON parsers.
+ */
+const ldJson = (value: unknown) =>
+  JSON.stringify(value).replace(/</g, "\\u003c");
+
 export interface SEOProps {
   title: string;
   description?: string;
@@ -15,6 +25,8 @@ export interface SEOProps {
   image?: string;
   type?: "website" | "article";
   noindex?: boolean;
+  /** One or more JSON-LD nodes, baked into the prerendered HTML at build time. */
+  jsonLd?: object | object[];
 }
 
 /**
@@ -32,9 +44,11 @@ export function SEO({
   image = DEFAULT_OG_IMAGE,
   type = "website",
   noindex = false,
+  jsonLd,
 }: SEOProps) {
   const { pathname } = useLocation();
   const canonical = absoluteUrl(path ?? pathname);
+  const ldBlocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
   return (
     <Helmet prioritizeSeoTags>
@@ -62,6 +76,12 @@ export function SEO({
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={image} />
+
+      {ldBlocks.map((block, i) => (
+        <script key={i} type="application/ld+json">
+          {ldJson(block)}
+        </script>
+      ))}
     </Helmet>
   );
 }

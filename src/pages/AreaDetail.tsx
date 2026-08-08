@@ -2,6 +2,7 @@ import { useParams, Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { useRef } from "react";
 import { SEO } from "@/seo/SEO";
+import { faqSchema } from "@/seo/schema";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, MapPin, Palette, ShieldCheck, ArrowRight, Building2, Sparkles, Navigation } from "lucide-react";
 import { serviceAreas } from "@/data/serviceAreas";
@@ -214,6 +215,7 @@ export default function AreaDetail() {
         description={area.metaDescription}
         path={`/areas/${area.id}`}
         image={area.heroImage}
+        jsonLd={faqSchema(area.faqs, `/areas/${area.id}`)}
       />
       {renderHero()}
       <TrustBanner />

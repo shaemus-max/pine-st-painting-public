@@ -6,15 +6,64 @@ import { ProcessSection } from "@/components/ProcessSection";
 import { TrustBanner } from "@/components/TrustBanner";
 import { WhyInvestSection } from "@/components/WhyInvestSection";
 import { InspirationGallery } from "@/components/InspirationGallery";
-import { CategorizedFAQ } from "@/components/CategorizedFAQ";
+import { CategorizedFAQ, type FAQCategory } from "@/components/CategorizedFAQ";
 import { ServiceAreaBlock } from "@/components/ServiceAreaBlock";
 import { FactorsToConsider } from "@/components/FactorsToConsider";
 import { ReasonsSection } from "@/components/ReasonsSection";
 import { DollarSign, Palette, Sparkles, Wrench, TrendingUp, Home, Shield, Recycle } from "lucide-react";
 import { SEO } from "@/seo/SEO";
+import { serviceSchema, categorizedFaqSchema } from "@/seo/schema";
 
 
 export default function Cabinets() {
+
+  const faqCategories: FAQCategory[] = [
+          {
+            category: "Comprehensive Cabinet Refinishing FAQs",
+            questions: [
+              {
+                q: "How much does it cost to paint kitchen cabinets in Barrie or Muskoka?",
+                a: <span>Cabinet refinishing investment depends on kitchen size, door and drawer count, layout, oak grain filling requirements, and custom finishes. Cabinet refinishing remains one of the most cost-effective ways to transform your kitchen compared to a full replacement. Pine St. Painting is known for factory-grade quality at fair, transparent pricing. Contact us today for a <Link to="/contact" className="text-primary hover:underline">free, detailed consultation and quote</Link> specific to your kitchen.</span>
+              },
+              {
+                q: "How long does the cabinet refinishing process take?",
+                a: <span>A typical kitchen takes about 1.5 to 2 weeks from start to finish. However, we are only in your home for 3-4 days to prep, mask, and spray the fixed cabinet boxes (frames). We take all your doors and drawer fronts to our <Link to="/spray-studio" className="text-primary hover:underline">Fine Finish Spray Studio</Link> to be prepped and sprayed in a controlled environment. This means you have full access to your kitchen for most of the project duration.</span>
+              },
+              {
+                q: "Do I need to empty my cabinets completely?",
+                a: "No, you do not need to empty the main cabinet boxes. You only need to empty the drawers (since we remove the drawer faces) and clear off your countertops completely. The items inside the cabinet boxes can remain, as we typically do not paint the interiors and will mask the openings off entirely with plastic."
+              },
+              {
+                q: "Can you change my cabinet hardware to a different size?",
+                a: "Absolutely. If you want to upgrade from single-hole knobs to modern 5-inch pulls, we can accommodate that. We fill the old holes with a specialized two-part wood epoxy, sand them perfectly flush, and drill new holes using precise templates. Once primed and painted, the old holes will be completely invisible."
+              },
+              {
+                q: "Why shouldn't I just paint my cabinets myself?",
+                a: "While DIY painting might work for walls, DIY cabinet painting usually results in peeling, heavy brush marks, and a finish that chips around the handles within months. Kitchens endure grease, moisture, and constant impact. Professional cabinet refinishing requires commercial-grade spray equipment, meticulous degreasing, bonding primers, and specialized polyurethanes to achieve a durable, factory-grade finish."
+              },
+              {
+                q: "What kind of paint do you use on cabinets?",
+                a: <span>We do not use standard wall or trim paint. We utilize specialized 1K and 2K polyurethane enamels and waterborne alkyds that meet or exceed KCMA (Kitchen Cabinet Manufacturers Association) standards. These coatings are engineered specifically for cabinetry to provide extreme chemical, moisture, and scratch resistance. Read more in our <Link to="/insights/paint-types" className="text-primary hover:underline">Guide to Paint Types</Link>.</span>
+              },
+              {
+                q: "How do you handle heavy oak grain texture?",
+                a: "If you have 90s heavily grained oak cabinets, simply painting over them will leave the deep grain texture visible. We offer an optional, specialized 'grain-filling' process. We apply multiple coats of a high-build grain filler, sand it perfectly smooth, and then prime. This completely hides the deep oak texture, giving you a sleek, modern, MDF-like appearance."
+              },
+              {
+                q: "Do you spray or brush the cabinet boxes in my home?",
+                a: "We exclusively spray the cabinet boxes (frames) in your home, just as we spray the doors in our shop. Brushing or rolling leaves stipple texture and brush marks. By setting up a negative-pressure spray booth right in your kitchen, we deliver a flawless, glass-smooth factory finish on every visible surface."
+              },
+              {
+                q: "Will the new cabinet finish chip or peel?",
+                a: "No. Peeling and chipping are the result of poor preparation (failing to remove grease) or using the wrong primer. We utilize a rigorous multi-step degreasing and scuff-sanding process followed by high-adhesion bonding primers. When paired with our premium polyurethane topcoats, the finish chemically bonds to the wood, ensuring it will not peel."
+              },
+              {
+                q: "Can you paint thermofoil or laminate cabinets?",
+                a: "Yes, we can successfully refinish thermofoil, melamine, and laminate cabinets. However, the existing coating must be intact and not peeling. We use specialized extreme-bond primers that adhere to glossy, non-porous surfaces, allowing us to apply our premium topcoats with guaranteed adhesion."
+              }
+            ]
+          }
+        ];
 
   return (
     <div className="pt-24 min-h-screen bg-background">
@@ -22,6 +71,14 @@ export default function Cabinets() {
         title="Cabinet Refinishing | Pine St. Painting"
         description="Ultra-premium cabinet refinishing for kitchens and bathrooms. Factory-like finish without the cost of replacement."
         image="https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png"
+        jsonLd={[
+          serviceSchema({
+            name: "Cabinet Refinishing",
+            description: "Ultra-premium cabinet refinishing for kitchens and bathrooms. Factory-like finish without the cost of replacement.",
+            path: "/services/cabinetry",
+          }),
+          categorizedFaqSchema(faqCategories, "/services/cabinetry"),
+        ]}
       />
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
@@ -203,53 +260,7 @@ export default function Cabinets() {
       />
 
       <CategorizedFAQ
-        categories={[
-          {
-            category: "Comprehensive Cabinet Refinishing FAQs",
-            questions: [
-              {
-                q: "How much does it cost to paint kitchen cabinets in Barrie or Muskoka?",
-                a: <span>Cabinet refinishing investment depends on kitchen size, door and drawer count, layout, oak grain filling requirements, and custom finishes. Cabinet refinishing remains one of the most cost-effective ways to transform your kitchen compared to a full replacement. Pine St. Painting is known for factory-grade quality at fair, transparent pricing. Contact us today for a <Link to="/contact" className="text-primary hover:underline">free, detailed consultation and quote</Link> specific to your kitchen.</span>
-              },
-              {
-                q: "How long does the cabinet refinishing process take?",
-                a: <span>A typical kitchen takes about 1.5 to 2 weeks from start to finish. However, we are only in your home for 3-4 days to prep, mask, and spray the fixed cabinet boxes (frames). We take all your doors and drawer fronts to our <Link to="/spray-studio" className="text-primary hover:underline">Fine Finish Spray Studio</Link> to be prepped and sprayed in a controlled environment. This means you have full access to your kitchen for most of the project duration.</span>
-              },
-              {
-                q: "Do I need to empty my cabinets completely?",
-                a: "No, you do not need to empty the main cabinet boxes. You only need to empty the drawers (since we remove the drawer faces) and clear off your countertops completely. The items inside the cabinet boxes can remain, as we typically do not paint the interiors and will mask the openings off entirely with plastic."
-              },
-              {
-                q: "Can you change my cabinet hardware to a different size?",
-                a: "Absolutely. If you want to upgrade from single-hole knobs to modern 5-inch pulls, we can accommodate that. We fill the old holes with a specialized two-part wood epoxy, sand them perfectly flush, and drill new holes using precise templates. Once primed and painted, the old holes will be completely invisible."
-              },
-              {
-                q: "Why shouldn't I just paint my cabinets myself?",
-                a: "While DIY painting might work for walls, DIY cabinet painting usually results in peeling, heavy brush marks, and a finish that chips around the handles within months. Kitchens endure grease, moisture, and constant impact. Professional cabinet refinishing requires commercial-grade spray equipment, meticulous degreasing, bonding primers, and specialized polyurethanes to achieve a durable, factory-grade finish."
-              },
-              {
-                q: "What kind of paint do you use on cabinets?",
-                a: <span>We do not use standard wall or trim paint. We utilize specialized 1K and 2K polyurethane enamels and waterborne alkyds that meet or exceed KCMA (Kitchen Cabinet Manufacturers Association) standards. These coatings are engineered specifically for cabinetry to provide extreme chemical, moisture, and scratch resistance. Read more in our <Link to="/insights/paint-types" className="text-primary hover:underline">Guide to Paint Types</Link>.</span>
-              },
-              {
-                q: "How do you handle heavy oak grain texture?",
-                a: "If you have 90s heavily grained oak cabinets, simply painting over them will leave the deep grain texture visible. We offer an optional, specialized 'grain-filling' process. We apply multiple coats of a high-build grain filler, sand it perfectly smooth, and then prime. This completely hides the deep oak texture, giving you a sleek, modern, MDF-like appearance."
-              },
-              {
-                q: "Do you spray or brush the cabinet boxes in my home?",
-                a: "We exclusively spray the cabinet boxes (frames) in your home, just as we spray the doors in our shop. Brushing or rolling leaves stipple texture and brush marks. By setting up a negative-pressure spray booth right in your kitchen, we deliver a flawless, glass-smooth factory finish on every visible surface."
-              },
-              {
-                q: "Will the new cabinet finish chip or peel?",
-                a: "No. Peeling and chipping are the result of poor preparation (failing to remove grease) or using the wrong primer. We utilize a rigorous multi-step degreasing and scuff-sanding process followed by high-adhesion bonding primers. When paired with our premium polyurethane topcoats, the finish chemically bonds to the wood, ensuring it will not peel."
-              },
-              {
-                q: "Can you paint thermofoil or laminate cabinets?",
-                a: "Yes, we can successfully refinish thermofoil, melamine, and laminate cabinets. However, the existing coating must be intact and not peeling. We use specialized extreme-bond primers that adhere to glossy, non-porous surfaces, allowing us to apply our premium topcoats with guaranteed adhesion."
-              }
-            ]
-          }
-        ]}
+        categories={faqCategories}
       />
 
       <ServiceAreaBlock serviceName="Cabinet Refinishing" />
