@@ -2,6 +2,7 @@ import { useState, useMemo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Palette } from "lucide-react";
 import { ColorConsultationBlock } from "@/components/ColorConsultationBlock";
+import { SEO } from "@/seo/SEO";
 
 
 const CATEGORIES = ["All", "Kitchens", "Living Rooms", "Bedrooms", "Exteriors", "Bathrooms", "Dining Rooms"];
@@ -673,6 +674,11 @@ export default function DesignStudio() {
 
   return (
     <div className="pt-24 min-h-screen bg-background">
+      <SEO
+        title="Design Studio | Colour Palettes &amp; Inspiration | Pine St. Painting"
+        description="Explore curated colour palettes and design inspiration for your next painting project, filtered by space and style."
+        image="https://vibe.filesafe.space/1782173157380806648/assets/a9330da6-29cf-422b-9838-34b60085f01e.png"
+      />
       {/* Hero Section */}
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">

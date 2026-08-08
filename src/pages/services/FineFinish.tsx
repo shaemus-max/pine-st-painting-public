@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2 } from "lucide-react";
-import { useEffect } from "react";
 import { ProcessSection } from "@/components/ProcessSection";
 import { TrustBanner } from "@/components/TrustBanner";
 import { WhyInvestSection } from "@/components/WhyInvestSection";
@@ -12,17 +11,18 @@ import { ServiceAreaBlock } from "@/components/ServiceAreaBlock";
 import { FactorsToConsider } from "@/components/FactorsToConsider";
 import { ReasonsSection } from "@/components/ReasonsSection";
 import { Sparkles, Brush, Home, TrendingUp, Shield, Wrench, Eye, Palette } from "lucide-react";
+import { SEO } from "@/seo/SEO";
 
 
 export default function Detailing() {
-  useEffect(() => {
-    document.title = "Fine Detailing & Trim Painting | Pine St. Painting";
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", "Expert fine detailing, trim, and built-in cabinetry painting services for luxury homes.");
-  }, []);
 
   return (
     <div className="pt-24 min-h-screen bg-background">
+      <SEO
+        title="Fine Detailing &amp; Trim Painting | Pine St. Painting"
+        description="Expert fine detailing, trim, and built-in cabinetry painting services for luxury homes."
+        image="https://vibe.filesafe.space/1782173157380806648/assets/2bcddac2-8539-4ba4-b941-ae2b998561e4.png"
+      />
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"

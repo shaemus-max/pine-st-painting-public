@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from "framer-motion";
-import { useEffect, useState, useRef } from "react";
+import { useState, useRef } from "react";
 import { X, ArrowRight } from "lucide-react";
 import {
   Carousel,
@@ -9,6 +9,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
+import { SEO } from "@/seo/SEO";
 
 const galleryImages = [
   {
@@ -166,12 +167,14 @@ export default function Gallery() {
     Autoplay({ delay: 3000, stopOnInteraction: false, stopOnMouseEnter: true })
   );
 
-  useEffect(() => {
-    document.title = "Project Gallery | Pine St. Painting";
-  }, []);
 
   return (
     <div className="pt-32 min-h-screen bg-background">
+      <SEO
+        title="Project Gallery | Pine St. Painting"
+        description="Browse completed interior, exterior, cabinetry and deck restoration projects by Pine St. Painting across Georgian Bay, Simcoe County and Muskoka."
+        image="https://vibe.filesafe.space/1782173157380806648/assets/953518d7-72c9-4c43-b9fd-db37ec501633.png"
+      />
       <section className="py-20">
         <div className="container mx-auto px-4">
       {/* Hero Section */}

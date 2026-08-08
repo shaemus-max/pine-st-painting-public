@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { MapPin, ChevronRight } from "lucide-react";
 import { serviceAreas } from "@/data/serviceAreas";
 import { TrustBanner } from "@/components/TrustBanner";
+import { SEO } from "@/seo/SEO";
 
 const Areas = () => {
   // Group the service areas by region
@@ -24,6 +25,10 @@ const Areas = () => {
 
   return (
     <div className="w-full pt-24 bg-background">
+      <SEO
+        title="Service Areas | Painters in Georgian Bay, Simcoe County &amp; Muskoka"
+        description="Pine St. Painting serves Collingwood, Blue Mountains, Wasaga Beach, Barrie, Orillia, Midland, Huntsville, Bracebridge and more across Central Ontario."
+      />
       <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

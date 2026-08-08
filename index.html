@@ -3,21 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pine St. Painting — Luxury Residential Painting</title>
-    <meta name="description" content="Fully insured residential interior & exterior painting serving Southern Georgian Bay, Simcoe County & Muskoka." />
     <meta name="author" content="Pine St. Painting" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
+    <!--
+      Fallback head tags for `vite dev` and for any route the prerender pass
+      did not emit. scripts/prerender.mjs strips everything between the two
+      markers below and substitutes the route's own tags, so a prerendered page
+      never ends up with a duplicated title or description element.
+    -->
+    <!--seo-default-start-->
+    <title>Pine St. Painting — Luxury Residential Painting</title>
+    <meta name="description" content="Fully insured residential interior & exterior painting serving Southern Georgian Bay, Simcoe County & Muskoka." />
+
+    <meta property="og:site_name" content="Pine St. Painting" />
     <meta property="og:title" content="Pine St. Painting — Luxury Residential Painting" />
     <meta property="og:description" content="Fully insured residential interior & exterior painting serving Southern Georgian Bay, Simcoe County & Muskoka." />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://vibe.filesafe.space/1782173157380806648/assets/5c309a2d-da66-4a17-8500-0cdc8fdee76d.png" />
     <meta property="og:url" content="https://www.pinestpainting.com/" />
+    <meta property="og:locale" content="en_CA" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Pine St. Painting — Luxury Residential Painting" />
     <meta name="twitter:description" content="Fully insured residential interior & exterior painting serving Southern Georgian Bay, Simcoe County & Muskoka." />
     <meta name="twitter:image" content="https://vibe.filesafe.space/1782173157380806648/assets/5c309a2d-da66-4a17-8500-0cdc8fdee76d.png" />
+    <!--seo-default-end-->
+    <!--app-head-->
+
+    <!--
+      Prerendered markup comes from react-dom/server, which serializes
+      framer-motion's `initial` values as inline styles. With JS enabled those
+      animate to full opacity on mount; without JS they would stay invisible.
+      This rule applies only in the no-JS case, so nothing is ever hidden text.
+    -->
+    <noscript><style>#root [style*="opacity:0"]{opacity:1!important;transform:none!important}</style></noscript>
   </head>
 
 

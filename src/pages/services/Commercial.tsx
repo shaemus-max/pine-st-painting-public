@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2 } from "lucide-react";
-import { useEffect } from "react";
 import { ProcessSection } from "@/components/ProcessSection";
 import { TrustBanner } from "@/components/TrustBanner";
 import { WhyInvestSection } from "@/components/WhyInvestSection";
@@ -12,17 +11,18 @@ import { ServiceAreaBlock } from "@/components/ServiceAreaBlock";
 import { FactorsToConsider } from "@/components/FactorsToConsider";
 import { ReasonsSection } from "@/components/ReasonsSection";
 import { Building, Briefcase, Shield, Clock, TrendingUp, Sparkles, Wrench, DollarSign } from "lucide-react";
+import { SEO } from "@/seo/SEO";
 
 
 export default function Commercial() {
-  useEffect(() => {
-    document.title = "Commercial & Specialty Projects | Pine St. Painting";
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", "Premium commercial and specialty painting services tailored for high-end businesses, boutiques, and large-scale luxury projects.");
-  }, []);
 
   return (
     <div className="pt-24 min-h-screen bg-background">
+      <SEO
+        title="Commercial &amp; Specialty Projects | Pine St. Painting"
+        description="Premium commercial and specialty painting services tailored for high-end businesses, boutiques, and large-scale luxury projects."
+        image="https://vibe.filesafe.space/1782173157380806648/assets/8ef372fb-0453-444e-aba8-fc4b2b9a804d.png"
+      />
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"

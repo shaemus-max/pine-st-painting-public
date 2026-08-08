@@ -5,6 +5,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { MapPin, Phone, Mail } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useToast } from "@/hooks/use-toast";
+import { SEO } from "@/seo/SEO";
 
 const Contact = () => {
   const { toast } = useToast();
@@ -85,6 +86,11 @@ const Contact = () => {
 
   return (
     <div className="w-full pt-24 bg-background">
+      <SEO
+        title="Contact Pine St. Painting | Request a Free Painting Quote"
+        description="Request a free painting quote from Pine St. Painting. Serving Southern Georgian Bay, Simcoe County and Muskoka. Call 905 995 7015."
+        image="https://api.leadconnectorhq.com/widget/booking/H48JJuFcCz6xsVfKM34y"
+      />
       <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}

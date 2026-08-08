@@ -13,11 +13,17 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { SEO } from "@/seo/SEO";
 
 const SprayStudio = () => {
   const [isOpen, setIsOpen] = useState(false);
   return (
     <div className="w-full">
+      <SEO
+        title="Spray Studio | Factory-Quality Sprayed Finishes | Pine St. Painting"
+        description="Pine St. Paintshop's dedicated spray studio delivers factory-quality sprayed finishes on cabinetry, doors and millwork — off-site and dust-free."
+        image="https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png"
+      />
       {/* Hero Section */}
       <section className="relative min-h-[80vh] flex items-center justify-center overflow-hidden bg-[#0d0d0d]">
         <div className="absolute inset-0 z-0">

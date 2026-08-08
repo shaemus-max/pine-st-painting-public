@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { ArrowLeft, Clock } from "lucide-react";
 import { articles } from "@/data/articles";
 import { Button } from "@/components/ui/button";
+import { SEO } from "@/seo/SEO";
 
 const ArticleDetail = () => {
   const { articleId } = useParams();
@@ -14,6 +15,13 @@ const ArticleDetail = () => {
 
   return (
     <div className="w-full pt-32 bg-background min-h-screen">
+      <SEO
+        title={`${article.title} | Pine St. Painting`}
+        description={article.excerpt}
+        path={`/insights/${article.id}`}
+        image={article.image}
+        type="article"
+      />
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
 
         {/* Back Link */}

@@ -1,5 +1,5 @@
 import { motion, Variants, useScroll, useTransform } from "framer-motion";
-import { useRef, useEffect } from "react";
+import { useRef } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Star } from "lucide-react";
@@ -15,6 +15,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
+import { SEO } from "@/seo/SEO";
 
 const Index = () => {
   const autoplayPlugin = useRef(
@@ -46,6 +47,11 @@ const Index = () => {
 
   return (
     <div className="w-full">
+      <SEO
+        title="Pine St. Painting | Luxury Painters in Georgian Bay, Simcoe &amp; Muskoka"
+        description="Fully insured luxury interior and exterior painting across Southern Georgian Bay, Simcoe County and Muskoka. Fine finish, cabinetry, decks and commercial work."
+        image="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png"
+      />
       {/* Hero Section */}
       <section ref={heroRef} className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">

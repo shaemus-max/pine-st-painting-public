@@ -11,6 +11,7 @@ import {
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { TrustBanner } from "@/components/TrustBanner";
+import { SEO } from "@/seo/SEO";
 
 const services = [
   {
@@ -70,6 +71,11 @@ export default function Services() {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title="Painting Services | Interior, Exterior &amp; Fine Finish | Pine St. Painting"
+        description="Interior, exterior, fine finish, cabinetry, deck restoration and commercial painting services across Southern Georgian Bay, Simcoe County and Muskoka."
+        image="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png"
+      />
       {/* Hero Section */}
       <section className="relative min-h-[70vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">

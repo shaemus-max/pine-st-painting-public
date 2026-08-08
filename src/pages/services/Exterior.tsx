@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2 } from "lucide-react";
-import { useEffect } from "react";
 import { ProcessSection } from "@/components/ProcessSection";
 import { TrustBanner } from "@/components/TrustBanner";
 import { WhyInvestSection } from "@/components/WhyInvestSection";
@@ -12,17 +11,18 @@ import { ServiceAreaBlock } from "@/components/ServiceAreaBlock";
 import { FactorsToConsider } from "@/components/FactorsToConsider";
 import { ReasonsSection } from "@/components/ReasonsSection";
 import { Shield, Sun, Home, DollarSign, Leaf, Wrench, Droplets, Sparkles } from "lucide-react";
+import { SEO } from "@/seo/SEO";
 
 
 export default function Exterior() {
-  useEffect(() => {
-    document.title = "Premium Exterior Painting | Pine St. Painting";
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", "Protect and beautify your home's exterior with our premium painting services in Muskoka and Georgian Bay.");
-  }, []);
 
   return (
     <div className="pt-24 min-h-screen bg-background">
+      <SEO
+        title="Premium Exterior Painting | Pine St. Painting"
+        description="Protect and beautify your home's exterior with our premium painting services in Muskoka and Georgian Bay."
+        image="https://vibe.filesafe.space/1782173157380806648/assets/34145292-7a7b-440b-a0b3-5816c43b52ad.png"
+      />
       {/* Hero */}
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">

@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { CategorizedFAQ } from "@/components/CategorizedFAQ";
 import { Link } from "react-router-dom";
+import { SEO } from "@/seo/SEO";
 
 const PaintTypes = () => {
   const fadeIn = {
@@ -110,6 +111,12 @@ const PaintTypes = () => {
 
   return (
     <div className="w-full bg-background">
+      <SEO
+        title="The Ultimate Guide to Paint Types | Pine St. Painting"
+        description="Understand interior vs exterior paint, latex vs oil bases, specialty coatings and primers so you can choose the right product for your project."
+        image="https://vibe.filesafe.space/1782173157380806648/assets/4aa35f9a-8c0b-4fc9-ac10-c4ff7cae14b3.png"
+        type="article"
+      />
       {/* Hero Section */}
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">

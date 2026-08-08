@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
-import { useEffect } from "react";
 import { ProcessSection } from "@/components/ProcessSection";
 import { TrustBanner } from "@/components/TrustBanner";
 import { WhyInvestSection } from "@/components/WhyInvestSection";
@@ -12,16 +11,17 @@ import { ServiceAreaBlock } from "@/components/ServiceAreaBlock";
 import { FactorsToConsider } from "@/components/FactorsToConsider";
 import { ReasonsSection } from "@/components/ReasonsSection";
 import { DollarSign, Palette, Sparkles, Wrench, TrendingUp, Home, Droplets, Sun } from "lucide-react";
+import { SEO } from "@/seo/SEO";
 
 export default function Interior() {
-  useEffect(() => {
-    document.title = "Luxury Interior Painting Services | Pine St. Painting";
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", "Transform your home with our ultra-premium interior painting services. Serving Southern Georgian Bay, Simcoe County, and Muskoka.");
-  }, []);
 
   return (
     <div className="pt-24 min-h-screen bg-background">
+      <SEO
+        title="Luxury Interior Painting Services | Pine St. Painting"
+        description="Transform your home with our ultra-premium interior painting services. Serving Southern Georgian Bay, Simcoe County, and Muskoka."
+        image="https://vibe.filesafe.space/1782173157380806648/assets/047f81f0-a329-44d6-97e0-040d2393fdec.png"
+      />
       {/* Hero */}
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">

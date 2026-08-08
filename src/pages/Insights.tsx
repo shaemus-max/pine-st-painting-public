@@ -4,6 +4,7 @@ import { ArrowRight, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 import { articles } from "@/data/articles";
+import { SEO } from "@/seo/SEO";
 
 const Insights = () => {
   const featuredArticle = articles.find(a => a.featured) || articles[0];
@@ -11,6 +12,10 @@ const Insights = () => {
 
   return (
     <div className="w-full pt-24 bg-background min-h-screen">
+      <SEO
+        title="Painting Insights &amp; Inspiration | Pine St. Painting"
+        description="Expert painting guides on colour, sheen, primer, cabinet refinishing and exterior preparation from the team at Pine St. Painting."
+      />
       <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
 
         {/* Header */}

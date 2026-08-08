@@ -22,4 +22,10 @@ export default defineConfig(({ mode }) => ({
       "@": path.resolve(__dirname, "./src"),
     },
   },
+  ssr: {
+    // react-helmet-async ships CommonJS; left external, Node's ESM loader
+    // cannot pick up its named exports in the prerender build. Bundling it
+    // into dist-ssr sidesteps the interop problem.
+    noExternal: ["react-helmet-async"],
+  },
 }));

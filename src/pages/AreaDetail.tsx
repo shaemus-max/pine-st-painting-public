@@ -1,6 +1,7 @@
 import { useParams, Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
+import { SEO } from "@/seo/SEO";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, MapPin, Palette, ShieldCheck, ArrowRight, Building2, Sparkles, Navigation } from "lucide-react";
 import { serviceAreas } from "@/data/serviceAreas";
@@ -30,17 +31,14 @@ export default function AreaDetail() {
     Autoplay({ delay: 3000, stopOnInteraction: false, stopOnMouseEnter: true })
   );
 
-  useEffect(() => {
-    if (area) {
-      document.title = `${area.name} Painters | Luxury Painting in ${area.name} | Pine St. Painting`;
-      const metaDesc = document.querySelector('meta[name="description"]');
-      if (metaDesc) metaDesc.setAttribute("content", area.metaDescription);
-    }
-  }, [area]);
-
   if (!area) {
     return (
       <div className="pt-32 pb-20 text-center min-h-[60vh] flex flex-col items-center justify-center">
+        <SEO
+          title="Service Area Not Found | Pine St. Painting"
+          description="This service area page does not exist. Browse all areas served by Pine St. Painting across Southern Georgian Bay, Simcoe County and Muskoka."
+          noindex
+        />
         <h1 className="text-4xl font-serif mb-4">Area Not Found</h1>
         <p className="text-muted-foreground mb-8">We couldn't find the specific service area you're looking for.</p>
         <Button asChild className="bg-primary text-primary-foreground rounded-none">
@@ -211,6 +209,12 @@ export default function AreaDetail() {
 
   return (
     <div className="w-full bg-background">
+      <SEO
+        title={`${area.name} Painters | Luxury Painting in ${area.name} | Pine St. Painting`}
+        description={area.metaDescription}
+        path={`/areas/${area.id}`}
+        image={area.heroImage}
+      />
       {renderHero()}
       <TrustBanner />
 

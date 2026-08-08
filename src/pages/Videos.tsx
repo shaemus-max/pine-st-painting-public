@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Play } from "lucide-react";
-import { useEffect } from "react";
+import { SEO } from "@/seo/SEO";
 
 const videos = [
   {
@@ -15,12 +15,13 @@ const videos = [
 ];
 
 export default function Videos() {
-  useEffect(() => {
-    document.title = "Work in Action | Pine St. Painting";
-  }, []);
 
   return (
     <div className="pt-32 min-h-screen bg-background">
+      <SEO
+        title="Work in Action | Pine St. Painting"
+        description="Watch Pine St. Painting at work — process videos and project walkthroughs from across Southern Georgian Bay, Simcoe County and Muskoka."
+      />
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">

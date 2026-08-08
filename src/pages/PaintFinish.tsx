@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { CategorizedFAQ } from "@/components/CategorizedFAQ";
+import { SEO } from "@/seo/SEO";
 
 const PaintFinish = () => {
   const fadeIn = {
@@ -102,6 +103,12 @@ const PaintFinish = () => {
 
   return (
     <div className="w-full bg-background">
+      <SEO
+        title="How to Choose a Paint Finish | Sheen Guide | Pine St. Painting"
+        description="A complete guide to paint sheen — matte, eggshell, satin, semi-gloss and high gloss — and which finish suits each room in your home."
+        image="https://vibe.filesafe.space/1782173157380806648/assets/fd1698de-a131-4b7a-89b6-8f6eebbd60bf.png"
+        type="article"
+      />
       {/* Hero Section */}
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">

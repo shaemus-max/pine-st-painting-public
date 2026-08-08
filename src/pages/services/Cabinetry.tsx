@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2 } from "lucide-react";
-import { useEffect } from "react";
 import { ProcessSection } from "@/components/ProcessSection";
 import { TrustBanner } from "@/components/TrustBanner";
 import { WhyInvestSection } from "@/components/WhyInvestSection";
@@ -12,17 +11,18 @@ import { ServiceAreaBlock } from "@/components/ServiceAreaBlock";
 import { FactorsToConsider } from "@/components/FactorsToConsider";
 import { ReasonsSection } from "@/components/ReasonsSection";
 import { DollarSign, Palette, Sparkles, Wrench, TrendingUp, Home, Shield, Recycle } from "lucide-react";
+import { SEO } from "@/seo/SEO";
 
 
 export default function Cabinets() {
-  useEffect(() => {
-    document.title = "Cabinet Refinishing | Pine St. Painting";
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", "Ultra-premium cabinet refinishing for kitchens and bathrooms. Factory-like finish without the cost of replacement.");
-  }, []);
 
   return (
     <div className="pt-24 min-h-screen bg-background">
+      <SEO
+        title="Cabinet Refinishing | Pine St. Painting"
+        description="Ultra-premium cabinet refinishing for kitchens and bathrooms. Factory-like finish without the cost of replacement."
+        image="https://vibe.filesafe.space/1782173157380806648/assets/91151031-e842-4741-a707-1ff4beae84eb.png"
+      />
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img loading="eager" fetchPriority="high"

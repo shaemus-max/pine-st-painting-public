@@ -2,10 +2,16 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ShieldCheck, Award, Clock } from "lucide-react";
+import { SEO } from "@/seo/SEO";
 
 const About = () => {
   return (
     <div className="w-full pt-24 bg-background">
+      <SEO
+        title="About Pine St. Painting | Fully Insured Painters in Central Ontario"
+        description="Meet Pine St. Painting — a fully insured, detail-obsessed painting team serving luxury homes across Southern Georgian Bay, Simcoe County and Muskoka."
+        image="https://vibe.filesafe.space/1782173157380806648/attachments/d19c26c5-3642-4593-8164-401a44d51fdb.png"
+      />
       <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
           <motion.div
