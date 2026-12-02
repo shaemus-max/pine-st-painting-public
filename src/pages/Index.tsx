@@ -129,9 +129,9 @@ const Index = () => {
             >
               <div className="absolute inset-0 bg-primary/20 translate-x-4 translate-y-4 -z-10" />
               <img loading="lazy"
-                src="/images/ec3931bb-37de-46ca-bac5-067e722d5bd2.webp"
-                      {...imgAttrs("/images/ec3931bb-37de-46ca-bac5-067e722d5bd2.webp", SIZES.card)}
-                alt="Jacob, Owner of Pine St. Painting"
+                src="/images/jacob-homepage.webp"
+                      {...imgAttrs("/images/jacob-homepage.webp", SIZES.card)}
+                alt="Jacob, owner of Pine St. Painting"
                 className="w-full h-full object-cover object-top shadow-2xl"
               />
             </motion.div>

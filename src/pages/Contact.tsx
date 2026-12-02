@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -135,22 +136,35 @@ const Contact = () => {
               </div>
             </div>
 
-            <h2 className="text-3xl font-serif mb-6">Schedule a free quote</h2>
-            <div className="bg-card border border-border w-full overflow-hidden">
-              <iframe
-                src="https://api.leadconnectorhq.com/widget/booking/H48JJuFcCz6xsVfKM34y"
-                style={{ width: "100%", minHeight: "600px", border: "none", overflow: "hidden" }}
-                scrolling="no"
-                id="H48JJuFcCz6xsVfKM34y"
-              ></iframe>
+            {/* HIDDEN FOR A2P REVIEW - unhide after approval */}
+            <div style={{ display: "none" }}>
+              <h2 className="text-3xl font-serif mb-6">Schedule a free quote</h2>
+              <div className="bg-card border border-border w-full overflow-hidden">
+                <iframe
+                  src="https://api.leadconnectorhq.com/widget/booking/H48JJuFcCz6xsVfKM34y"
+                  style={{ width: "100%", minHeight: "600px", border: "none", overflow: "hidden" }}
+                  scrolling="no"
+                  id="H48JJuFcCz6xsVfKM34y"
+                ></iframe>
+              </div>
             </div>
+            {/* HIDDEN FOR A2P REVIEW - unhide after approval */}
+            <p className="text-xs text-muted-foreground leading-relaxed mt-3" style={{ display: "none" }}>
+              By booking an appointment, you consent to receive text message reminders and project updates from Pine St. Painting. Message &amp; data rates may apply. Message frequency varies. Reply STOP to unsubscribe or HELP for help. View our{" "}
+              <Link to="/privacy-policy" className="text-primary hover:text-primary/80 transition-colors">
+                Privacy Policy
+              </Link>
+              .
+            </p>
           </motion.div>
 
-          <motion.div 
+          {/* HIDDEN FOR A2P REVIEW - unhide after approval */}
+          <motion.div
             initial={{ opacity: 0, x: 30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
             className="bg-card border border-border p-8 md:p-12"
+            style={{ display: "none" }}
           >
             <h2 className="text-3xl font-serif mb-6">Request a Quote</h2>
             <form onSubmit={handleSubmit} className="space-y-6">
@@ -173,8 +187,15 @@ const Contact = () => {
               <div className="space-y-2">
                 <label htmlFor="phone" className="text-sm font-medium">Phone Number</label>
                 <Input id="phone" name="phone" type="tel" placeholder="(555) 123-4567" className="bg-background rounded-none border-border focus-visible:ring-primary" />
+                <p className="text-xs text-muted-foreground leading-relaxed">
+                  By providing your phone number, you consent to receive text messages from Pine St. Painting regarding your quote request, appointment reminders, and project updates. Message &amp; data rates may apply. Message frequency varies. Reply STOP to unsubscribe or HELP for help. View our{" "}
+                  <Link to="/privacy-policy" className="text-primary hover:text-primary/80 transition-colors">
+                    Privacy Policy
+                  </Link>
+                  .
+                </p>
               </div>
-              
+
               <div className="space-y-2">
                 <label htmlFor="project" className="text-sm font-medium">Project Details</label>
                 <Textarea 

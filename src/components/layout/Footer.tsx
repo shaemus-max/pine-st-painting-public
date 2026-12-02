@@ -76,6 +76,10 @@ export const Footer = () => {
         <div className="border-t border-white/10 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-white/50">
             &copy; {new Date().getFullYear()} Pine St. Painting. All rights reserved.
+            <span className="mx-2 text-white/30">|</span>
+            <Link to="/privacy-policy" className="hover:text-primary transition-colors">Privacy Policy</Link>
+            <span className="mx-2 text-white/30">|</span>
+            <Link to="/terms" className="hover:text-primary transition-colors">Terms of Service</Link>
           </p>
           <div className="text-sm text-white/50">
             Built with precision and care.

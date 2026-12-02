@@ -31,6 +31,8 @@ import SprayStudio from "./pages/SprayStudio";
 import DesignStudio from "./pages/DesignStudio";
 import PaintFinish from "./pages/PaintFinish";
 import PaintTypes from "./pages/PaintTypes";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import Terms from "./pages/Terms";
 
 const queryClient = new QueryClient();
 
@@ -73,6 +75,8 @@ export const AppShell = () => (
           <Route path="/insights/:articleId" element={<ArticleDetail />} />
           <Route path="/spray-studio" element={<SprayStudio />} />
           <Route path="/design-studio" element={<DesignStudio />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms" element={<Terms />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
